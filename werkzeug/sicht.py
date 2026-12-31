@@ -10,7 +10,7 @@ def run(a, lods=False, **k):
         al = [f.replace('lod0', f'lod{i}') for f in fs[:1] for i in range(3) if os.path.exists(os.path.join(ROOT, f.replace('lod0', f'lod{i}')))]
         blend.preview(os.path.relpath(f'/tmp/w/lod_{a}.jpg', ROOT), al, **{**OPT.get(a, {}), 'person': False, 'spp': 6, 'w': 560, 'h': 280, **k})
 def job(a, lods, fin):
-    blend.THREADS = 1; run(a, lods, **(dict(spp=14) if fin else {} if lods else dict(spp=10, w=OPT.get(a, {}).get('w', 1160)*6//10, h=OPT.get(a, {}).get('h', 580)*6//10)))
+    blend.THREADS = 1; blend.PRUEF = not fin; run(a, lods, **(dict(spp=14) if fin else {} if lods else dict(spp=10, w=OPT.get(a, {}).get('w', 1160)*6//10, h=OPT.get(a, {}).get('h', 580)*6//10)))
 def bogen(ids, out, cols=3, lods=False, w=640):
     ims = []
     from PIL import ImageDraw

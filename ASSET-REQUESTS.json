@@ -1,6 +1,6 @@
 {
   "schema": "inselrunde-asset-requests",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "stand": "2026-12-31",
   "three": "r160",
   "bezug": {
@@ -85,7 +85,7 @@
       "gemeinsamerAtlas": null,
       "bestand": {
         "geliefert": {
-          "version": "2.0.0",
+          "version": "3.0.0",
           "manifestStatus": "ready"
         },
         "erstimport": [
@@ -94,8 +94,8 @@
       },
       "aenderungswunsch": {
         "wunsch": "rundere, kompakte Zweigbüschel für Eiche und Ahorn in Gold, Braun, Gelbgrün",
-        "art": "ueberarbeiten",
-        "hinweis": "Bezieht sich auf die gelieferte Version 2.0.0. Bitte als neue Version liefern."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 3.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -178,8 +178,8 @@
       },
       "aenderungswunsch": {
         "wunsch": "Eichenstamm mit Wurzelanlauf, Astpunkte entlang der Äste",
-        "art": "erst-pruefen",
-        "hinweis": "Bezieht sich auf den Erstimport. Version 2.0.0 kam danach (Commit 037b5ed) und ist im Spiel noch nicht beurteilt."
+        "art": "umgesetzt",
+        "hinweis": "Geprüft: Version 2.0.0 erfüllt den Wunsch, belaubt zu sehen in GE-011. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -341,8 +341,8 @@
       },
       "aenderungswunsch": {
         "wunsch": "dichte Fichte in drei Formen für den Nahbereich",
-        "art": "erst-pruefen",
-        "hinweis": "Vor der Lieferung von Version 1.0.0 (Commit 037b5ed) formuliert. Diese ist im Spiel noch nicht beurteilt."
+        "art": "umgesetzt",
+        "hinweis": "Geprüft: Version 1.0.0 erfüllt den Wunsch, belaubt zu sehen in GE-011. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -370,7 +370,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "experimental"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -398,15 +401,15 @@
       "gemeinsamerAtlas": null,
       "bestand": {
         "geliefert": {
-          "version": "1.0.0",
+          "version": "2.0.0",
           "manifestStatus": "ready"
         },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "niedrige, dichte Almpolster, trockene Halme weniger orange, feine Wiesenblumen",
-        "art": "ueberarbeiten",
-        "hinweis": "Bezieht sich auf die gelieferte Version 1.0.0. Bitte als neue Version liefern."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -431,7 +434,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "experimental"
+        },
         "erstimport": [
           "stelvio.panorama.stelvio_near",
           "stelvio.panorama.stelvio_mid",
@@ -440,8 +446,8 @@
       },
       "aenderungswunsch": {
         "wunsch": "klarere, schneebedeckte Gipfel",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -472,15 +478,15 @@
       "gemeinsamerAtlas": null,
       "bestand": {
         "geliefert": {
-          "version": "1.0.0",
+          "version": "2.0.0",
           "manifestStatus": "ready"
         },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "mehr Kontrast, senkrechte Klüfte",
-        "art": "ueberarbeiten",
-        "hinweis": "Bezieht sich auf die gelieferte Version 1.0.0. Bitte als neue Version liefern."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -511,7 +517,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "stelvio.rocks.cliff_1",
           "stelvio.rocks.cliff_2",
@@ -520,8 +529,8 @@
       },
       "aenderungswunsch": {
         "wunsch": "Felswand als lange Module, etwa 20 × 10 m, flache Rückseite für 45°-Hänge, Bänder und tiefe Klüfte. Dazu ein Wandfuß mit Schutt",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -552,7 +561,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "stelvio.rocks.boulder_1",
           "stelvio.rocks.boulder_2",
@@ -587,7 +599,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -620,7 +635,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.facade.window_open_green",
           "hafenstadt.facade.window_open_blue"
@@ -658,7 +676,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.facade.window_closed_green",
           "hafenstadt.facade.window_closed_blue"
@@ -697,7 +718,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.facade.balcony_iron"
         ]
@@ -735,7 +759,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -768,7 +795,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.facade.door_stone"
         ]
@@ -803,15 +833,18 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.facade.arch"
         ]
       },
       "aenderungswunsch": {
         "wunsch": "Ladenfront mit Innenraum und warmem Glas",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -842,15 +875,18 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.facade.shop"
         ]
       },
       "aenderungswunsch": {
         "wunsch": "Ladenfront mit Innenraum und warmem Glas",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -883,7 +919,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.facade.awning_plain",
           "hafenstadt.facade.awning_striped"
@@ -891,8 +930,8 @@
       },
       "aenderungswunsch": {
         "wunsch": "Markise in Blauweiß oder einfärbbar",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -924,7 +963,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.facade.eaves"
         ]
@@ -959,7 +1001,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -992,7 +1037,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.facade.chimney"
         ]
@@ -1167,13 +1215,16 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "Bordstein",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -1243,13 +1294,16 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "Kaikante",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -1311,7 +1365,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -1345,7 +1402,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -1375,13 +1435,16 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "grauer Kalkschutt (Platzhalter: `rocky_trail`)",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -1408,7 +1471,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -1441,13 +1507,16 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "buschige Latschenkiefer",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -1472,7 +1541,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "gemeinsam.ground"
         ]
@@ -1505,7 +1577,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "stelvio.rail.rail"
         ]
@@ -1539,7 +1614,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "stelvio.rail.post"
         ]
@@ -1572,7 +1650,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -1607,13 +1688,16 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "knorrige Stämme, dichtere Oliven- und Zitruskronen",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -1646,7 +1730,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -1680,13 +1767,16 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "knorrige Stämme, dichtere Oliven- und Zitruskronen",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -1719,13 +1809,16 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "dichte, hängende Bougainvillea",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -1756,7 +1849,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -1787,15 +1883,18 @@
       "verwandt": [],
       "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.street.oleander"
         ]
       },
       "aenderungswunsch": {
         "wunsch": "Oleander rund, mit echten Blüten",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -1827,7 +1926,10 @@
       ],
       "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -1858,7 +1960,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.street.lantern"
         ]
@@ -1891,7 +1996,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.street.bench"
         ]
@@ -1928,7 +2036,10 @@
       ],
       "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.street.planter"
         ]
@@ -1963,7 +2074,10 @@
       ],
       "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.street.cafe_set"
         ]
@@ -1998,15 +2112,18 @@
       ],
       "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.street.parasol"
         ]
       },
       "aenderungswunsch": {
         "wunsch": "gelber Sonnenschirm",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -2034,7 +2151,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.street.bollard"
         ]
@@ -2067,7 +2187,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "hafenstadt.boats.fishing",
           "hafenstadt.boats.sailing",
@@ -2076,8 +2199,8 @@
       },
       "aenderungswunsch": {
         "wunsch": "Segelboot mit gewölbtem oder gerafftem Segel",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -2106,13 +2229,16 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "Farn und Strauch als räumliche Form statt Rosette",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -2141,13 +2267,16 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "Farn und Strauch als räumliche Form statt Rosette",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -2174,13 +2303,16 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "Laubstreu als Atlas",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -2207,7 +2339,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2234,13 +2369,16 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "Laubstreu als Atlas",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -2269,7 +2407,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": "Waldatlas (1024x1024)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "herbstwald.forest.moss_1",
           "herbstwald.forest.moss_2",
@@ -2305,7 +2446,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": "Waldatlas (1024x1024)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "herbstwald.forest.stump",
           "herbstwald.forest.fallen_log"
@@ -2335,7 +2479,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "experimental"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2362,7 +2509,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2394,7 +2544,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2427,7 +2580,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2457,7 +2613,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2488,13 +2647,16 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "experimental"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "Schneeoberfläche",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -2525,7 +2687,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2556,7 +2721,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2587,7 +2755,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2618,7 +2789,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2649,7 +2823,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2683,7 +2860,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2714,13 +2894,16 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "experimental"
+        },
         "erstimport": []
       },
       "aenderungswunsch": {
         "wunsch": "Baumscheibe",
-        "art": "bei-lieferung-beachten",
-        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+        "art": "umgesetzt",
+        "hinweis": "Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt."
       }
     },
     {
@@ -2751,7 +2934,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2782,7 +2968,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2813,7 +3002,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2840,7 +3032,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2873,7 +3068,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2906,7 +3104,10 @@
       ],
       "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2937,7 +3138,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -2968,7 +3172,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3000,7 +3207,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3034,7 +3244,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3065,7 +3278,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3099,7 +3315,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3130,7 +3349,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": "Waldatlas (1024x1024)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3157,7 +3379,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": [
           "gemeinsam.ground"
         ]
@@ -3186,7 +3411,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3225,7 +3453,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3259,7 +3490,10 @@
       ],
       "gemeinsamerAtlas": "Waldatlas (1024x1024)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3290,7 +3524,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3317,7 +3554,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "experimental"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3344,7 +3584,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "experimental"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3375,7 +3618,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3409,7 +3655,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3440,7 +3689,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3471,7 +3723,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3502,7 +3757,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3533,7 +3791,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3564,7 +3825,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "experimental"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3595,7 +3859,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3627,7 +3894,10 @@
       ],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3658,7 +3928,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": "Waldatlas (1024x1024)",
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null
@@ -3689,7 +3962,10 @@
       "verwandt": [],
       "gemeinsamerAtlas": null,
       "bestand": {
-        "geliefert": null,
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
         "erstimport": []
       },
       "aenderungswunsch": null

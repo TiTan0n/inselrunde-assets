@@ -14,32 +14,32 @@ Aus dem Einbau der drei Pilotlandschaften (Asset-Stand `b145ac7`).
 
 | ID | Name | Wunsch | Bezug |
 |---|---|---|---|
-| HE-001 | Laub-Atlas Herbst | rundere, kompakte Zweigbüschel für Eiche und Ahorn in Gold, Braun, Gelbgrün | Bezieht sich auf die gelieferte Version 2.0.0. Bitte als neue Version liefern. |
-| GE-012 | Gras-Atlas | niedrige, dichte Almpolster, trockene Halme weniger orange, feine Wiesenblumen | Bezieht sich auf die gelieferte Version 1.0.0. Bitte als neue Version liefern. |
-| ST-002 | Kalkfels-Kachel | mehr Kontrast, senkrechte Klüfte | Bezieht sich auf die gelieferte Version 1.0.0. Bitte als neue Version liefern. |
-| HE-010 | Alte Eiche, Stamm und Äste | Eichenstamm mit Wurzelanlauf, Astpunkte entlang der Äste | Bezieht sich auf den Erstimport. Version 2.0.0 kam danach (Commit 037b5ed) und ist im Spiel noch nicht beurteilt. |
-| GE-010 | Fichte, Stamm und Äste | dichte Fichte in drei Formen für den Nahbereich | Vor der Lieferung von Version 1.0.0 (Commit 037b5ed) formuliert. Diese ist im Spiel noch nicht beurteilt. |
-| ST-001 | Fernes Bergpanorama | klarere, schneebedeckte Gipfel | Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen. |
-| ST-003 | Felswand-Stücke | Felswand als lange Module, etwa 20 × 10 m, flache Rückseite für 45°-Hänge, Bänder und tiefe Klüfte. Dazu ein Wandfuß mit Schutt | Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen. |
-| HA-006 | Rundbogen-Durchgang | Ladenfront mit Innenraum und warmem Glas | Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen. |
-| HA-007 | Ladenfront mit Glas | Ladenfront mit Innenraum und warmem Glas | Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen. |
-| HA-008 | Markise | Markise in Blauweiß oder einfärbbar | Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen. |
-| HA-016 | Bordstein und Randstein | Bordstein | Noch nicht geliefert. Ergänzt die Spezifikation. |
-| HA-021 | Hafenmauer | Kaikante | Noch nicht geliefert. Ergänzt die Spezifikation. |
-| ST-007 | Schutt- und Schotterboden | grauer Kalkschutt (Platzhalter: `rocky_trail`) | Noch nicht geliefert. Ergänzt die Spezifikation. |
-| ST-020 | Latschenkiefer | buschige Latschenkiefer | Noch nicht geliefert. Ergänzt die Spezifikation. |
-| HA-030 | Olivenbaum | knorrige Stämme, dichtere Oliven- und Zitruskronen | Noch nicht geliefert. Ergänzt die Spezifikation. |
-| HA-032 | Zitrusbaum im Topf | knorrige Stämme, dichtere Oliven- und Zitruskronen | Noch nicht geliefert. Ergänzt die Spezifikation. |
-| HA-033 | Bougainvillea | dichte, hängende Bougainvillea | Noch nicht geliefert. Ergänzt die Spezifikation. |
-| HA-040 | Terrakottatopf mit Oleander | Oleander rund, mit echten Blüten | Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen. |
-| HA-046 | Sonnenschirm | gelber Sonnenschirm | Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen. |
-| HA-060 | Boote | Segelboot mit gewölbtem oder gerafftem Segel | Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen. |
-| HE-020 | Farn | Farn und Strauch als räumliche Form statt Rosette | Noch nicht geliefert. Ergänzt die Spezifikation. |
-| HE-021 | Rotes Unterholz | Farn und Strauch als räumliche Form statt Rosette | Noch nicht geliefert. Ergänzt die Spezifikation. |
-| HE-022 | Waldboden mit Laub | Laubstreu als Atlas | Noch nicht geliefert. Ergänzt die Spezifikation. |
-| HE-024 | Laub am Straßenrand | Laubstreu als Atlas | Noch nicht geliefert. Ergänzt die Spezifikation. |
-| ST-040 | Schneefelder | Schneeoberfläche | Noch nicht geliefert. Ergänzt die Spezifikation. |
-| HA-017 | Baumscheibe und Pflasterdetails | Baumscheibe | Noch nicht geliefert. Ergänzt die Spezifikation. |
+| HE-001 | Laub-Atlas Herbst | rundere, kompakte Zweigbüschel für Eiche und Ahorn in Gold, Braun, Gelbgrün | Umgesetzt in Version 3.0.0. Im Spiel noch nicht beurteilt. |
+| GE-012 | Gras-Atlas | niedrige, dichte Almpolster, trockene Halme weniger orange, feine Wiesenblumen | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| ST-002 | Kalkfels-Kachel | mehr Kontrast, senkrechte Klüfte | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| HE-010 | Alte Eiche, Stamm und Äste | Eichenstamm mit Wurzelanlauf, Astpunkte entlang der Äste | Geprüft: Version 2.0.0 erfüllt den Wunsch, belaubt zu sehen in GE-011. Im Spiel noch nicht beurteilt. |
+| GE-010 | Fichte, Stamm und Äste | dichte Fichte in drei Formen für den Nahbereich | Geprüft: Version 1.0.0 erfüllt den Wunsch, belaubt zu sehen in GE-011. Im Spiel noch nicht beurteilt. |
+| ST-001 | Fernes Bergpanorama | klarere, schneebedeckte Gipfel | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| ST-003 | Felswand-Stücke | Felswand als lange Module, etwa 20 × 10 m, flache Rückseite für 45°-Hänge, Bänder und tiefe Klüfte. Dazu ein Wandfuß mit Schutt | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| HA-006 | Rundbogen-Durchgang | Ladenfront mit Innenraum und warmem Glas | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| HA-007 | Ladenfront mit Glas | Ladenfront mit Innenraum und warmem Glas | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| HA-008 | Markise | Markise in Blauweiß oder einfärbbar | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| HA-016 | Bordstein und Randstein | Bordstein | Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt. |
+| HA-021 | Hafenmauer | Kaikante | Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt. |
+| ST-007 | Schutt- und Schotterboden | grauer Kalkschutt (Platzhalter: `rocky_trail`) | Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt. |
+| ST-020 | Latschenkiefer | buschige Latschenkiefer | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| HA-030 | Olivenbaum | knorrige Stämme, dichtere Oliven- und Zitruskronen | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| HA-032 | Zitrusbaum im Topf | knorrige Stämme, dichtere Oliven- und Zitruskronen | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| HA-033 | Bougainvillea | dichte, hängende Bougainvillea | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| HA-040 | Terrakottatopf mit Oleander | Oleander rund, mit echten Blüten | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| HA-046 | Sonnenschirm | gelber Sonnenschirm | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| HA-060 | Boote | Segelboot mit gewölbtem oder gerafftem Segel | Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt. |
+| HE-020 | Farn | Farn und Strauch als räumliche Form statt Rosette | Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt. |
+| HE-021 | Rotes Unterholz | Farn und Strauch als räumliche Form statt Rosette | Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt. |
+| HE-022 | Waldboden mit Laub | Laubstreu als Atlas | Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt. |
+| HE-024 | Laub am Straßenrand | Laubstreu als Atlas | Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt. |
+| ST-040 | Schneefelder | Schneeoberfläche | Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt. |
+| HA-017 | Baumscheibe und Pflasterdetails | Baumscheibe | Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt. |
 
 ## Allgemeine Regeln
 
@@ -117,7 +117,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** Nadeln aus GE-001
 - **Benötigt:** GE-001
 - **Bestand:** Version 1.0.0 geliefert (ready)
-- **Änderungswunsch:** dichte Fichte in drei Formen für den Nahbereich. Vor der Lieferung von Version 1.0.0 (Commit 037b5ed) formuliert. Diese ist im Spiel noch nicht beurteilt.
+- **Änderungswunsch:** dichte Fichte in drei Formen für den Nahbereich. Geprüft: Version 1.0.0 erfüllt den Wunsch, belaubt zu sehen in GE-011. Im Spiel noch nicht beurteilt.
 
 #### GE-011 · Fernbilder der Bäume
 
@@ -135,7 +135,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** Farben müssen zu HE-001 und GE-001 passen, sonst springt das Bild beim Wechsel
 - **Benötigt:** keine anderen Assets
 - **Passt zu:** HE-001, GE-001
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (experimental)
 
 #### GE-012 · Gras-Atlas
 
@@ -152,8 +152,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** frontal, Halme unten geschlossen, oben locker auslaufend
 - **Integration:** wird tausendfach gezeichnet, deshalb wenig leere Fläche je Feld
 - **Benötigt:** keine anderen Assets
-- **Bestand:** Version 1.0.0 geliefert (ready)
-- **Änderungswunsch:** niedrige, dichte Almpolster, trockene Halme weniger orange, feine Wiesenblumen. Bezieht sich auf die gelieferte Version 1.0.0. Bitte als neue Version liefern.
+- **Bestand:** Version 2.0.0 geliefert (ready)
+- **Änderungswunsch:** niedrige, dichte Almpolster, trockene Halme weniger orange, feine Wiesenblumen. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 ### P0 · Stelvio
 
@@ -172,8 +172,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** links und rechts nahtlos, diffuse Beleuchtung, kein Himmel, kein Dunst
 - **Integration:** Dunst und Tageszeit macht das Spiel
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `stelvio.panorama.stelvio_near`, `stelvio.panorama.stelvio_mid`, `stelvio.panorama.stelvio_far`
-- **Änderungswunsch:** klarere, schneebedeckte Gipfel. Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen.
+- **Bestand:** Version 2.0.0 geliefert (experimental), Erstimport: `stelvio.panorama.stelvio_near`, `stelvio.panorama.stelvio_mid`, `stelvio.panorama.stelvio_far`
+- **Änderungswunsch:** klarere, schneebedeckte Gipfel. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 #### ST-002 · Kalkfels-Kachel
 
@@ -191,8 +191,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** für ST-003 bis ST-006
 - **Benötigt:** keine anderen Assets
 - **Passt zu:** ST-003, ST-004, ST-005, ST-006
-- **Bestand:** Version 1.0.0 geliefert (ready)
-- **Änderungswunsch:** mehr Kontrast, senkrechte Klüfte. Bezieht sich auf die gelieferte Version 1.0.0. Bitte als neue Version liefern.
+- **Bestand:** Version 2.0.0 geliefert (ready)
+- **Änderungswunsch:** mehr Kontrast, senkrechte Klüfte. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 #### ST-003 · Felswand-Stücke
 
@@ -209,8 +209,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Rückseite offen, Ränder laufen unregelmäßig aus
 - **Integration:** überlappend gesetzt, bis 30 Grad gedreht und 0,7 bis 1,6-fach skaliert
 - **Benötigt:** ST-002
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `stelvio.rocks.cliff_1`, `stelvio.rocks.cliff_2`, `stelvio.rocks.cliff_3`
-- **Änderungswunsch:** Felswand als lange Module, etwa 20 × 10 m, flache Rückseite für 45°-Hänge, Bänder und tiefe Klüfte. Dazu ein Wandfuß mit Schutt. Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen.
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `stelvio.rocks.cliff_1`, `stelvio.rocks.cliff_2`, `stelvio.rocks.cliff_3`
+- **Änderungswunsch:** Felswand als lange Module, etwa 20 × 10 m, flache Rückseite für 45°-Hänge, Bänder und tiefe Klüfte. Dazu ein Wandfuß mit Schutt. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 #### ST-004 · Felsbrocken alpin
 
@@ -227,7 +227,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** von allen Seiten geschlossen, frei drehbar
 - **Integration:** steckt 10 bis 30 % im Boden
 - **Benötigt:** ST-002
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `stelvio.rocks.boulder_1`, `stelvio.rocks.boulder_2`, `stelvio.rocks.boulder_3`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `stelvio.rocks.boulder_1`, `stelvio.rocks.boulder_2`, `stelvio.rocks.boulder_3`
 
 #### ST-005 · Große Felstürme und Grate
 
@@ -244,7 +244,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Sockel läuft flach aus, Rückseite einfach geschlossen
 - **Integration:** sitzt auf dem vorhandenen Gelände, Strecke bleibt unverändert
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 ### P0 · Hafenstadt
 
@@ -263,7 +263,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Laibung mindestens 0,15 m tief, Glas als eigener UV-Bereich
 - **Integration:** Glas leuchtet nachts über die Maske E
 - **Benötigt:** HA-012
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.facade.window_open_green`, `hafenstadt.facade.window_open_blue`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.facade.window_open_green`, `hafenstadt.facade.window_open_blue`
 
 #### HA-002 · Fenster mit geschlossenen Läden
 
@@ -281,7 +281,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** tauscht 1:1 mit HA-001
 - **Benötigt:** HA-012
 - **Passt zu:** HA-001
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.facade.window_closed_green`, `hafenstadt.facade.window_closed_blue`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.facade.window_closed_green`, `hafenstadt.facade.window_closed_blue`
 
 #### HA-003 · Balkon mit Eisengeländer
 
@@ -299,7 +299,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** sitzt vor HA-004, Blumenkästen HA-041 passen auf das Geländer
 - **Benötigt:** HA-012
 - **Passt zu:** HA-004, HA-041
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.facade.balcony_iron`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.facade.balcony_iron`
 
 #### HA-004 · Balkontür
 
@@ -317,7 +317,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** zusammen mit HA-003
 - **Benötigt:** HA-012
 - **Passt zu:** HA-001, HA-003
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-005 · Haustür mit Steinrahmen
 
@@ -334,7 +334,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Laibung 0,25 m tief
 - **Integration:** Erdgeschossraster
 - **Benötigt:** HA-012
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.facade.door_stone`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.facade.door_stone`
 
 #### HA-006 · Rundbogen-Durchgang
 
@@ -351,8 +351,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** seitlich aneinanderreihbar
 - **Integration:** Erdgeschoss, warmes Licht dahinter
 - **Benötigt:** HA-012
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.facade.arch`
-- **Änderungswunsch:** Ladenfront mit Innenraum und warmem Glas. Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen.
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.facade.arch`
+- **Änderungswunsch:** Ladenfront mit Innenraum und warmem Glas. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 #### HA-007 · Ladenfront mit Glas
 
@@ -369,8 +369,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** keine Schrift, Schildfläche als eigener UV-Bereich
 - **Integration:** Innenraum zeichnet das Spiel per Shader
 - **Benötigt:** HA-012
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.facade.shop`
-- **Änderungswunsch:** Ladenfront mit Innenraum und warmem Glas. Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen.
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.facade.shop`
+- **Änderungswunsch:** Ladenfront mit Innenraum und warmem Glas. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 #### HA-008 · Markise
 
@@ -388,8 +388,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** hängt über HA-007 auf 2,8 m
 - **Benötigt:** HA-012
 - **Passt zu:** HA-007
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.facade.awning_plain`, `hafenstadt.facade.awning_striped`
-- **Änderungswunsch:** Markise in Blauweiß oder einfärbbar. Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen.
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.facade.awning_plain`, `hafenstadt.facade.awning_striped`
+- **Änderungswunsch:** Markise in Blauweiß oder einfärbbar. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 #### HA-009 · Dachrand mit Ziegelreihe
 
@@ -406,7 +406,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** seitlich nahtlos aneinanderreihbar
 - **Integration:** an Dachflächen mit HA-013
 - **Benötigt:** HA-012, HA-013
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.facade.eaves`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.facade.eaves`
 
 #### HA-010 · Dachfirst und Gratziegel
 
@@ -423,7 +423,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** aneinanderreihbar
 - **Integration:** Farbe wie HA-013
 - **Benötigt:** HA-013
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-011 · Schornstein
 
@@ -440,7 +440,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Fuß 0,5 m länger zum Versenken
 - **Integration:** 1 bis 3 je Dach
 - **Benötigt:** HA-012
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.facade.chimney`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.facade.chimney`
 
 #### HA-012 · Fassaden-Atlas
 
@@ -528,8 +528,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** aneinanderreihbar, folgt leichten Kurven
 - **Integration:** Straßenbreite bleibt gleich
 - **Benötigt:** HA-015
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** Bordstein. Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 1.0.0 geliefert (ready)
+- **Änderungswunsch:** Bordstein. Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt.
 
 #### HA-020 · Dattelpalme
 
@@ -564,8 +564,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** steht auf HA-023
 - **Benötigt:** HA-022
 - **Passt zu:** HA-023
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** Kaikante. Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 1.0.0 geliefert (ready)
+- **Änderungswunsch:** Kaikante. Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt.
 
 #### HA-022 · Bruchstein-Mauerwerk
 
@@ -600,7 +600,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Wasserlinie bei 1,2 m unter Oberkante
 - **Integration:** aneinanderreihbar
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 ### P0 · Herbstwald
 
@@ -620,8 +620,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** wird auf die Astpunkte von HE-010 bis HE-013 gesetzt
 - **Benötigt:** keine anderen Assets
 - **Passt zu:** HE-010, HE-011, HE-012, HE-013
-- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `herbstwald.autumn`
-- **Änderungswunsch:** rundere, kompakte Zweigbüschel für Eiche und Ahorn in Gold, Braun, Gelbgrün. Bezieht sich auf die gelieferte Version 2.0.0. Bitte als neue Version liefern.
+- **Bestand:** Version 3.0.0 geliefert (ready), Erstimport: `herbstwald.autumn`
+- **Änderungswunsch:** rundere, kompakte Zweigbüschel für Eiche und Ahorn in Gold, Braun, Gelbgrün. Umgesetzt in Version 3.0.0. Im Spiel noch nicht beurteilt.
 
 #### HE-010 · Alte Eiche, Stamm und Äste
 
@@ -639,7 +639,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** Laub aus HE-001. Unterste Äste mindestens 4,5 m über Boden
 - **Benötigt:** HE-001
 - **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `herbstwald.trees.oak.oak_1`, `herbstwald.trees.oak.oak_2`
-- **Änderungswunsch:** Eichenstamm mit Wurzelanlauf, Astpunkte entlang der Äste. Bezieht sich auf den Erstimport. Version 2.0.0 kam danach (Commit 037b5ed) und ist im Spiel noch nicht beurteilt.
+- **Änderungswunsch:** Eichenstamm mit Wurzelanlauf, Astpunkte entlang der Äste. Geprüft: Version 2.0.0 erfüllt den Wunsch, belaubt zu sehen in GE-011. Im Spiel noch nicht beurteilt.
 
 #### HE-011 · Ahorn, Stamm und Äste
 
@@ -714,7 +714,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Rand läuft unregelmäßig aus
 - **Integration:** folgt Hängen bis 40 Grad, überlappend
 - **Benötigt:** ST-002, ST-007
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### ST-007 · Schutt- und Schotterboden
 
@@ -732,8 +732,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** blendet in ST-008 über
 - **Benötigt:** keine anderen Assets
 - **Passt zu:** ST-002, ST-008
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** grauer Kalkschutt (Platzhalter: `rocky_trail`). Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 1.0.0 geliefert (ready)
+- **Änderungswunsch:** grauer Kalkschutt (Platzhalter: `rocky_trail`). Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt.
 
 #### ST-008 · Alpenwiese
 
@@ -751,7 +751,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** Gras GE-012 steht darauf
 - **Benötigt:** keine anderen Assets
 - **Passt zu:** GE-012
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### ST-020 · Latschenkiefer
 
@@ -768,8 +768,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Zweigkarten strahlenförmig, Unterseite dunkler per Vertexfarbe
 - **Integration:** Gruppen am Hang
 - **Benötigt:** GE-001
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** buschige Latschenkiefer. Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 2.0.0 geliefert (ready)
+- **Änderungswunsch:** buschige Latschenkiefer. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 #### ST-021 · Alpenblumen-Atlas
 
@@ -786,7 +786,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Pflanzen frontal mit Stiel und Blättern
 - **Integration:** Teil von ALT-11, darf auch im bisherigen Atlas bleiben
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `gemeinsam.ground`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `gemeinsam.ground`
 
 #### ST-030 · Leitplanke
 
@@ -803,7 +803,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** aneinanderreihbar, kleine Lücke in Kurven erlaubt
 - **Integration:** steht außerhalb der Fahrbahn
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `stelvio.rail.rail`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `stelvio.rail.rail`
 
 #### ST-031 · Leitpfosten
 
@@ -820,7 +820,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Reflektor als eigener UV-Bereich
 - **Integration:** alle 25 bis 50 m
 - **Benötigt:** ST-030
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `stelvio.rail.post`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `stelvio.rail.post`
 
 #### ST-032 · Stützmauer Naturstein
 
@@ -837,7 +837,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** aneinanderreihbar, Fuß 1 m verlängert
 - **Integration:** entlang vorhandener Strecke
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 ### P1 · Hafenstadt
 
@@ -857,8 +857,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** Laub aus GE-001
 - **Benötigt:** GE-001
 - **Passt zu:** HE-010
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** knorrige Stämme, dichtere Oliven- und Zitruskronen. Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 2.0.0 geliefert (ready)
+- **Änderungswunsch:** knorrige Stämme, dichtere Oliven- und Zitruskronen. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 #### HA-031 · Schirmpinie
 
@@ -876,7 +876,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** Nadeln aus GE-001
 - **Benötigt:** GE-001
 - **Passt zu:** HA-030
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 2.0.0 geliefert (ready)
 
 #### HA-032 · Zitrusbaum im Topf
 
@@ -893,8 +893,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Topf wie HA-040
 - **Integration:** einzeln und paarweise
 - **Benötigt:** GE-001, HA-040
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** knorrige Stämme, dichtere Oliven- und Zitruskronen. Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 2.0.0 geliefert (ready)
+- **Änderungswunsch:** knorrige Stämme, dichtere Oliven- und Zitruskronen. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 #### HA-033 · Bougainvillea
 
@@ -912,8 +912,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** passt um HA-006
 - **Benötigt:** GE-001
 - **Passt zu:** HA-006
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** dichte, hängende Bougainvillea. Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 2.0.0 geliefert (ready)
+- **Änderungswunsch:** dichte, hängende Bougainvillea. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 #### HA-034 · Junger Platanen-Straßenbaum
 
@@ -930,7 +930,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Laub: grüne Felder aus GE-001
 - **Integration:** alle 10 bis 14 m
 - **Benötigt:** GE-001
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-040 · Terrakottatopf mit Oleander
 
@@ -948,8 +948,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** Gruppen von 1 bis 3
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Möbel-Atlas (1024x1024, F+A, N, R, E)
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.street.oleander`
-- **Änderungswunsch:** Oleander rund, mit echten Blüten. Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen.
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.street.oleander`
+- **Änderungswunsch:** Oleander rund, mit echten Blüten. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 #### HA-041 · Blumenkasten
 
@@ -968,7 +968,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Möbel-Atlas (1024x1024, F+A, N, R, E)
 - **Passt zu:** HA-001, HA-003
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 2.0.0 geliefert (ready)
 
 #### HA-042 · Laterne im alten Stil
 
@@ -986,7 +986,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** Leuchtfarbe steuert das Spiel
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Möbel-Atlas (1024x1024, F+A, N, R, E)
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.street.lantern`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.street.lantern`
 
 #### HA-043 · Holzbank
 
@@ -1004,7 +1004,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** alle 15 bis 25 m
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Möbel-Atlas (1024x1024, F+A, N, R, E)
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.street.bench`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.street.bench`
 
 #### HA-044 · Steinernes Hochbeet
 
@@ -1023,7 +1023,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Benötigt:** HA-022
 - **Gemeinsamer Atlas:** Möbel-Atlas (1024x1024, F+A, N, R, E)
 - **Passt zu:** HA-030
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.street.planter`
+- **Bestand:** Version 1.0.0 geliefert (ready), Erstimport: `hafenstadt.street.planter`
 
 #### HA-045 · Café-Tisch mit 2 Stühlen
 
@@ -1042,7 +1042,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Möbel-Atlas (1024x1024, F+A, N, R, E)
 - **Passt zu:** HA-046
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.street.cafe_set`
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.street.cafe_set`
 
 #### HA-046 · Sonnenschirm
 
@@ -1061,8 +1061,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Möbel-Atlas (1024x1024, F+A, N, R, E)
 - **Passt zu:** HA-045
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.street.parasol`
-- **Änderungswunsch:** gelber Sonnenschirm. Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen.
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.street.parasol`
+- **Änderungswunsch:** gelber Sonnenschirm. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 #### HA-047 · Hafenpoller
 
@@ -1080,7 +1080,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** alle 8 bis 12 m
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Möbel-Atlas (1024x1024, F+A, N, R, E)
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.street.bollard`
+- **Bestand:** Version 1.0.0 geliefert (ready), Erstimport: `hafenstadt.street.bollard`
 
 #### HA-060 · Boote
 
@@ -1097,8 +1097,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Ursprung auf der Wasserlinie, Bug in Richtung +Z
 - **Integration:** schaukelt im Spiel
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `hafenstadt.boats.fishing`, `hafenstadt.boats.sailing`, `hafenstadt.boats.motor`
-- **Änderungswunsch:** Segelboot mit gewölbtem oder gerafftem Segel. Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen.
+- **Bestand:** Version 2.0.0 geliefert (ready), Erstimport: `hafenstadt.boats.fishing`, `hafenstadt.boats.sailing`, `hafenstadt.boats.motor`
+- **Änderungswunsch:** Segelboot mit gewölbtem oder gerafftem Segel. Umgesetzt in Version 2.0.0. Im Spiel noch nicht beurteilt.
 
 ### P1 · Herbstwald
 
@@ -1117,8 +1117,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Wedel beidseitig, Windstärke in Vertexfarbe Rot
 - **Integration:** Gruppen am Stammfuß
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** Farn und Strauch als räumliche Form statt Rosette. Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 1.0.0 geliefert (ready)
+- **Änderungswunsch:** Farn und Strauch als räumliche Form statt Rosette. Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt.
 
 #### HE-021 · Rotes Unterholz
 
@@ -1135,8 +1135,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** unregelmäßiger Umriss, keine Kugeln
 - **Integration:** dichter Waldrand
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** Farn und Strauch als räumliche Form statt Rosette. Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 1.0.0 geliefert (ready)
+- **Änderungswunsch:** Farn und Strauch als räumliche Form statt Rosette. Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt.
 
 #### HE-022 · Waldboden mit Laub
 
@@ -1154,8 +1154,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** Übergang in HE-023
 - **Benötigt:** keine anderen Assets
 - **Passt zu:** HE-023
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** Laubstreu als Atlas. Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 1.0.0 geliefert (ready)
+- **Änderungswunsch:** Laubstreu als Atlas. Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt.
 
 #### HE-023 · Herbstwiese
 
@@ -1173,7 +1173,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** GE-012 steht darauf
 - **Benötigt:** keine anderen Assets
 - **Passt zu:** GE-012
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HE-024 · Laub am Straßenrand
 
@@ -1190,8 +1190,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** links und rechts nahtlos
 - **Integration:** liegt flach auf Bankett und Fahrbahnrand
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** Laubstreu als Atlas. Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 1.0.0 geliefert (ready)
+- **Änderungswunsch:** Laubstreu als Atlas. Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt.
 
 #### HE-030 · Moosige Waldsteine
 
@@ -1209,7 +1209,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** zu einem Fünftel im Boden
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Waldatlas (1024x1024)
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `herbstwald.forest.moss_1`, `herbstwald.forest.moss_2`, `herbstwald.forest.moss_3`, `herbstwald.forest.moss_4`
+- **Bestand:** Version 1.0.0 geliefert (ready), Erstimport: `herbstwald.forest.moss_1`, `herbstwald.forest.moss_2`, `herbstwald.forest.moss_3`, `herbstwald.forest.moss_4`
 
 #### HE-031 · Baumstumpf und liegender Stamm
 
@@ -1227,7 +1227,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** Lichtungen, Waldrand
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Waldatlas (1024x1024)
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `herbstwald.forest.stump`, `herbstwald.forest.fallen_log`
+- **Bestand:** Version 1.0.0 geliefert (ready), Erstimport: `herbstwald.forest.stump`, `herbstwald.forest.fallen_log`
 
 ## P2 · Zusätzliche Details und Atmosphäre
 
@@ -1248,7 +1248,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** weich auslaufende Ränder
 - **Integration:** flach auf der Fahrbahn, sparsam
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (experimental)
 
 #### GE-021 · Straßenbankett
 
@@ -1265,7 +1265,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** in Längsrichtung nahtlos
 - **Integration:** entlang jeder Straße außerorts
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### GE-022 · Kleine Steine und Kies
 
@@ -1282,7 +1282,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** flache Unterseite
 - **Integration:** wird eingefärbt
 - **Benötigt:** ST-002
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### GE-023 · Niedriger grüner Busch
 
@@ -1299,7 +1299,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** unregelmäßiger Umriss
 - **Integration:** wird je Landschaft eingefärbt
 - **Benötigt:** GE-001
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### GE-024 · Vogelschwarm und Einzelvögel
 
@@ -1316,7 +1316,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Flügel als getrennte Netze mit Drehpunkt am Körper
 - **Integration:** Bewegung macht das Spiel
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 ### P2 · Stelvio
 
@@ -1335,8 +1335,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Rand transparent auslaufend
 - **Integration:** folgt dem Hang
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** Schneeoberfläche. Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 1.0.0 geliefert (experimental)
+- **Änderungswunsch:** Schneeoberfläche. Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt.
 
 #### ST-041 · Lärche
 
@@ -1354,7 +1354,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** einzeln und in kleinen Gruppen
 - **Benötigt:** keine anderen Assets
 - **Passt zu:** GE-010
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### ST-042 · Kehrentafel und Passschild
 
@@ -1371,7 +1371,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** keine Schrift, Schildfläche mit eigenem UV-Bereich
 - **Integration:** Zahlen schreibt das Spiel
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### ST-043 · Berghütte
 
@@ -1388,7 +1388,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Sockel 1 m verlängert
 - **Integration:** 1 bis 3 entlang der Strecke
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### ST-044 · Weidezaun aus Holz
 
@@ -1405,7 +1405,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** aneinanderreihbar
 - **Integration:** folgt dem Hang
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### ST-045 · Weidetiere
 
@@ -1422,7 +1422,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** ruhige Haltung, keine Animation nötig
 - **Integration:** nur abseits der Straße
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### ST-046 · Bergbach
 
@@ -1439,7 +1439,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** ohne Wasserfläche
 - **Integration:** Wasser macht das Spiel
 - **Benötigt:** ST-002, ST-007
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 ### P2 · Hafenstadt
 
@@ -1459,8 +1459,8 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** um HA-020 und HA-034
 - **Benötigt:** keine anderen Assets
 - **Passt zu:** HA-015, HA-020, HA-034
-- **Bestand:** noch nicht unter dieser ID geliefert
-- **Änderungswunsch:** Baumscheibe. Noch nicht geliefert. Ergänzt die Spezifikation.
+- **Bestand:** Version 1.0.0 geliefert (experimental)
+- **Änderungswunsch:** Baumscheibe. Umgesetzt in Version 1.0.0. Im Spiel noch nicht beurteilt.
 
 #### HA-018 · Holzsteg
 
@@ -1478,7 +1478,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** aneinanderreihbar, mit HA-060
 - **Benötigt:** keine anderen Assets
 - **Passt zu:** HA-060
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-024 · Uferfelsen
 
@@ -1495,7 +1495,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** frei drehbar
 - **Integration:** halb im Wasser
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-035 · Zypresse
 
@@ -1512,7 +1512,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Zweigkarten rundum
 - **Integration:** Gruppen von 2 bis 5
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-036 · Kletterpflanzen an der Wand
 
@@ -1529,7 +1529,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Wuchs von unten nach oben
 - **Integration:** 3 cm vor der Wand
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-037 · Agave und Aloe
 
@@ -1547,7 +1547,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** in HA-044
 - **Benötigt:** keine anderen Assets
 - **Passt zu:** HA-044
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-048 · Restaurant-Details
 
@@ -1566,7 +1566,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Möbel-Atlas (1024x1024, F+A, N, R, E)
 - **Passt zu:** HA-045
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-049 · Stadtmöbel klein
 
@@ -1584,7 +1584,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** sparsam
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Möbel-Atlas (1024x1024, F+A, N, R, E)
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-050 · Lichterkette
 
@@ -1602,7 +1602,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** zwischen Fassaden und Masten
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Möbel-Atlas (1024x1024, F+A, N, R, E)
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-051 · Fassadendetails
 
@@ -1619,7 +1619,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** wie Gruppe Fassade
 - **Integration:** zufällig je Haus
 - **Benötigt:** HA-012
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-052 · Dachgaube und Dachterrasse
 
@@ -1636,7 +1636,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Dachneigung 22 Grad
 - **Integration:** höchstens 1 je Haus
 - **Benötigt:** HA-012, HA-013
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-061 · Hafendetails
 
@@ -1653,7 +1653,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Boje mit Ursprung auf der Wasserlinie
 - **Integration:** kleine Gruppen am Kai
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 ### P2 · Herbstwald
 
@@ -1672,7 +1672,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** 20 bis 40 Astpunkte
 - **Integration:** Laub aus HE-001
 - **Benötigt:** HE-011, HE-001
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HE-015 · Toter Baum
 
@@ -1690,7 +1690,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** selten
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Waldatlas (1024x1024)
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HE-025 · Heidekraut und Heidelbeere
 
@@ -1707,7 +1707,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** frontal
 - **Integration:** darf im bisherigen Atlas ALT-11 bleiben
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert, Erstimport: `gemeinsam.ground`
+- **Bestand:** Version 1.0.0 geliefert (ready), Erstimport: `gemeinsam.ground`
 
 #### HE-026 · Moos-Kachel
 
@@ -1724,7 +1724,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** gleichmäßig
 - **Integration:** wird von oben eingeblendet
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HE-027 · Laubhaufen
 
@@ -1742,7 +1742,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** um HE-010 bis HE-013
 - **Benötigt:** HE-022, HE-024
 - **Passt zu:** HE-010, HE-011, HE-012, HE-013
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HE-028 · Wurzeln am Stammfuß
 
@@ -1761,7 +1761,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Waldatlas (1024x1024)
 - **Passt zu:** HE-010, HE-013
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HE-032 · Reh und Hirsch
 
@@ -1778,7 +1778,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** natürliche Haltung, keine Animation nötig
 - **Integration:** mindestens 15 m neben der Straße
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 ## P3 · Optionaler Feinschliff
 
@@ -1799,7 +1799,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** von oben gesehen
 - **Integration:** Partikel im Spiel
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (experimental)
 
 #### GE-031 · Schmetterlinge
 
@@ -1816,7 +1816,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** symmetrisch, Körper in der Feldmitte
 - **Integration:** Flügelschlag macht das Spiel
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (experimental)
 
 ### P3 · Stelvio
 
@@ -1835,7 +1835,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Sockel 1 m verlängert
 - **Integration:** ein fester Ort
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### ST-051 · Steinmännchen und Wanderweg
 
@@ -1852,7 +1852,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** keine besonderen
 - **Integration:** 1 bis 2 je Aussichtspunkt
 - **Benötigt:** ST-002, ST-044
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### ST-052 · Murmeltier und Gämse
 
@@ -1869,7 +1869,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** ruhige Haltung
 - **Integration:** selten und mit Abstand
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 ### P3 · Hafenstadt
 
@@ -1888,7 +1888,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** keine Schrift
 - **Integration:** höchstens 3 je Platz
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-054 · Brunnen
 
@@ -1905,7 +1905,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** ohne Wasser
 - **Integration:** Wasser macht das Spiel
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-055 · Abgestellte Fahrzeuge
 
@@ -1922,7 +1922,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** keine realen Modelle nachbauen
 - **Integration:** nie auf der Fahrbahn
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HA-062 · Leuchtturm an der Mole
 
@@ -1939,7 +1939,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** Glas als eigenes Material
 - **Integration:** ein fester Ort
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (experimental)
 
 #### HA-063 · Katze und Möwe sitzend
 
@@ -1956,7 +1956,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** ruhige Haltung
 - **Integration:** auf Mauern und Pollern
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 ### P3 · Herbstwald
 
@@ -1976,7 +1976,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** am Stammfuß und an HE-031
 - **Benötigt:** keine anderen Assets
 - **Passt zu:** HE-031
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HE-033 · Holzstapel und Hochsitz
 
@@ -1994,7 +1994,7 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Integration:** 1 bis 2 je Strecke
 - **Benötigt:** keine anderen Assets
 - **Gemeinsamer Atlas:** Waldatlas (1024x1024)
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)
 
 #### HE-034 · Eichhörnchen und Fuchs
 
@@ -2011,4 +2011,4 @@ Nicht nötig: Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung,
 - **Technik:** ruhige Haltung
 - **Integration:** selten
 - **Benötigt:** keine anderen Assets
-- **Bestand:** noch nicht unter dieser ID geliefert
+- **Bestand:** Version 1.0.0 geliefert (ready)

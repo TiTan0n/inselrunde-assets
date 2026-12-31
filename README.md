@@ -32,6 +32,11 @@ Für die Abstimmung mit Claude dienen ASSET-REQUESTS.json und ASSET-REQUESTS.md,
 ## Herkunft
 
 [QUELLEN.txt](QUELLEN.txt) dokumentiert die KI-gestützte Eigenproduktion (ChatGPT/Codex, spezialisierte Subagenten und prozedurale Python-Generatoren). Es wird keine allgemeine Nutzungslizenz erteilt. Die interne Kennung LicenseRef-Inselrunde-No-General-Grant bezeichnet diesen Hinweis. Keine fremden Modelle oder Texturen. Die sechs Zielbilder dienten als Stilreferenz und sind nicht enthalten.
-## Aktueller Produktionsstand
 
-[STATUS.md](STATUS.md) enthält die Checkliste der fünf Teile. Für die Integration die Einträge mit Claude-ID bevorzugen. Versionsnummer und Status je Asset beachten. Alle Vorschauen stehen in previews/.
+Die 92 Assets und drei Überarbeitungen vom 31.12.2026 mit Claude-ID stammen aus eigenen Python- und Blender-Skripten von Claude. Die Skripte liegen in [werkzeug/](werkzeug/README.md).
+
+## Aktueller Produktionsstand · 2.0.0
+
+Alle 107 Assets der [Wunschliste](ASSET-REQUESTS.md) sind geliefert. [STATUS.md](STATUS.md) enthält die Checkliste der fünf Teile und die Übergabe. Für die Integration die Einträge mit Claude-ID bevorzugen. Versionsnummer und Status je Asset beachten. Alle Vorschauen stehen in previews/.
+
+Blattkarten von Claude bestehen aus zwei gegenläufigen Flächen mit gleicher Normale. Das Material bleibt einseitig, sonst werden die Rückseiten in Three.js dunkel.

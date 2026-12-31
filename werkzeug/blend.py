@@ -3,6 +3,7 @@ import logging; logging.disable(logging.INFO)
 import bpy, numpy as np, os, math
 from kit import *
 THREADS = 0
+PRUEF = True  # Rueckseiten magenta; fuer endgueltige Vorschauen aus
 def reset():
     bpy.ops.wm.read_factory_settings(use_empty=True); s = bpy.context.scene; s.render.engine = 'CYCLES'; s.cycles.device = 'CPU'; s.view_settings.view_transform = 'Standard'
     s.cycles.use_denoising = False; s.render.threads_mode = 'FIXED' if THREADS else 'AUTO'; s.render.threads = THREADS or 4; s.render.image_settings.file_format = 'PNG'; return s
@@ -113,7 +114,7 @@ def preview(rel, files, cols=None, w=1160, h=580, gap=.25, az=28, el=14, person=
         for o in new:
             for ms in o.material_slots:
                 mt = ms.material
-                if mt and mt.use_backface_culling and not mt.get('chk'):  # falsch gedrehte Flaechen magenta zeigen
+                if mt and mt.use_backface_culling and not mt.get('chk') and (PRUEF or any(x.type == 'BSDF_PRINCIPLED' and x.inputs['Alpha'].is_linked for x in mt.node_tree.nodes)):  # falsch gedrehte Flaechen magenta zeigen
                     mt['chk'] = 1; nt = mt.node_tree; ou = [n for n in nt.nodes if n.type == 'OUTPUT_MATERIAL'][0]; sr = ou.inputs[0].links[0].from_socket
                     mx = nt.nodes.new('ShaderNodeMixShader'); em = nt.nodes.new('ShaderNodeEmission'); em.inputs[0].default_value = (1, 0, 1, 1); ge = nt.nodes.new('ShaderNodeNewGeometry'); lp = nt.nodes.new('ShaderNodeLightPath'); mu = nt.nodes.new('ShaderNodeMath'); mu.operation = 'MULTIPLY'; bs = next((x for x in nt.nodes if x.type == 'BSDF_PRINCIPLED'), None); msk = bs is not None and bs.inputs['Alpha'].is_linked
                     if msk: em = nt.nodes.new('ShaderNodeBsdfTransparent')  # Blattkarten mit zwei Seiten

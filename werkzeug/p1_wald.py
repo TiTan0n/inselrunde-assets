@@ -81,8 +81,9 @@ def he028():
         def f(d):
             m = Mesh(); rng = np.random.default_rng(280+i); R = D/2
             for k in range(nw if d < 2 else 4):
-                a = 2*np.pi*(k+rng.uniform(-.2, .2))/(nw if d < 2 else 4); e = V(np.cos(a), 0, np.sin(a)); x = V(-np.sin(a), 0, np.cos(a)); w = rng.uniform(-.30, .30)*R; n = (5, 3 if nw < 7 else 2, 1)[d]; t = np.linspace(0, 1, n+1); l = rng.uniform(.8, 1.0); P = np.array([e*lerp(ri*.92, R*l, u)+x*w*np.sin(u*2.4)*u+V(0, .24*ri/.36*(1-u)**1.8-.07*u+.035*np.sin(u*9+k)*(1-u)*(d == 0), 0) for u in t]); r0 = .15*ri/.36*rng.uniform(.8, 1.15); r = r0*(1-.97*t**1.4); s = (6, 3 if nw < 7 else 4, 3)[d]; stamm(m, P, r, s, U_['ROOT'], 'moos', wob=.05, seed=k)
-                if d == 0 and k % 2 == 0: j = 3; q = P[j]; g = unit(P[j+1]-P[j]+x*rng.choice([-1, 1])*.35*R); stamm(m, [q, q+g*R*.22+(0, .0, 0), q+g*R*.40-(0, .04, 0)], [r[j]*.7, r[j]*.45, .012], 4, U_['ROOT'], 'moos', wob=0)
+                a = 2*np.pi*(k+rng.uniform(-.2, .2))/(nw if d < 2 else 4); e = V(np.cos(a), 0, np.sin(a)); x = V(-np.sin(a), 0, np.cos(a)); w = rng.uniform(-.30, .30)*R; n = (5, 3 if nw < 7 else 2, 1)[d]; t = np.linspace(0, 1, n+1); l = rng.uniform(.8, 1.0); P = np.array([e*lerp(ri*.92, R*l, u)+x*w*np.sin(u*2.4)*u+V(0, .24*ri/.36*(1-u)**1.8-.07*u+.035*np.sin(u*9+k)*(1-u)*(d == 0), 0) for u in t]); r0 = .15*ri/.36*rng.uniform(.8, 1.15); r = r0*(1-.97*t**1.4); s = (6, 3 if nw < 7 else 4, 3)[d]; Q = stamm(m, P, r, s, U_['ROOT'], 'moos', wob=.05, seed=k); q = Q[0][:-1]; g = U_['ROOT']; h = (q[:, 1]-q[:, 1].min())/np.ptp(q[:, 1]); uv = np.c_[lerp(g[0], g[2], .05+.1*np.arange(s)/s), lerp(g[3], g[1], .1+.8*h)]
+                if d == 0 or d == 1 and (nw < 7 or k < 4): m.add(q, [[0, j, j+1] for j in range(1, s-1)], uv)  # Schnittflaeche am Stamm schliessen
+                if d == 0 and k % 2 == 0 and (nw < 7 or k): j = 3; q = P[j]; g = unit(P[j+1]-P[j]+x*rng.choice([-1, 1])*.35*R); stamm(m, [q, q+g*R*.22+(0, .0, 0), q+g*R*.40-(0, .04, 0)], [r[j]*.7, r[j]*.45, .012], 4, U_['ROOT'], 'moos', wob=0)
             return m
         emit('HE-028', f'roots_{"abc"[i]}', 1, f, M, (500, 120, 24))
 def he033():

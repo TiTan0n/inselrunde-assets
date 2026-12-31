@@ -255,9 +255,13 @@ def eave(d):
         x = -w+(i+.5)*2*w/n; barrel(m, x, .13, D, .13+D*s, 0, .092, .075, d, i); 
         xc = -w+i*2*w/n
         barrel(m, xc+.0, .145, D-.03, .145+(D-.03)*s, 0, .07, .062, d, i+9, 3, False, False) if False else m.quad((x-.125, .125, D-.02), (x+.125, .125, D-.02), (x+.125, .125+(D-.02)*s, 0), (x-.125, .125+(D-.02)*s, 0), tileuv(i+3), C=G(.55), mat=1)
-    m.b(-w, 0, 0, w, .07, .16, IVORY, 1.6, skip='zxX'); m.b(-w, .07, 0, w, .13, .24, IVORY, 1.6, skip='zxX'); m.quad((-w, .118, .24), (w, .118, .24), (w, .118, D-.02), (-w, .118, D-.02), TIMBER, C=G(.7))
-    a = np.linspace(np.pi*.5, np.pi*1.5, 6)+np.pi/2; g0 = lambda x, r: np.stack([np.full(6, x), .115+r*np.cos(a)*1., D+.05+r*np.sin(a)], 1)
+    m.b(-w, 0, 0, w, .07, .16, IVORY, 1.6, skip='z'); m.b(-w, .07, 0, w, .13, .24, IVORY, 1.6, skip='z'); m.quad((-w, .118, .24), (w, .118, .24), (w, .118, D-.02), (-w, .118, D-.02), TIMBER, C=G(.7))
+    a = np.linspace(np.pi*.5, np.pi*1.5, 6); g0 = lambda x, r: np.stack([np.full(6, x), .115+r*np.cos(a)*1., D+.05+r*np.sin(a)], 1)
     m.grid(np.stack([g0(-w, .06), g0(w, .06)]), np.stack([np.stack([np.full(6, u), np.linspace(IRON[1], IRON[3], 6)], 1) for u in (IRON[0], IRON[2])]), crease=70, mat=0); m.grid(np.stack([g0(-w, .053), g0(w, .053)]), np.stack([np.stack([np.full(6, u), np.linspace(IRON[1], IRON[3], 6)], 1) for u in (IRON[0], IRON[2])]), flip=True, crease=70, mat=0, C=G(.6))
+    for z0, z1 in ((D+.103, D+.11), (D-.03, D-.003)): m.quad((-w, .115, z1), (w, .115, z1), (w, .115, z0), (-w, .115, z0), IRON)  # Rinnenrand
+    for sx in (-1, 1):  # Endkappen der Rinne und der Gesimse
+        T = np.array([(sx*w, .118, D-.02), (sx*w, .118, 0), (sx*w, .125+(D-.02)*s, 0)]); m.add(T, [[0, 1, 2] if sx > 0 else [0, 2, 1]], [[TIMBER[0], TIMBER[1]], [TIMBER[2], TIMBER[1]], [TIMBER[2], TIMBER[3]]], mat=0)
+        q = g0(sx*w, .06); F = [[0, k, k+1] for k in range(1, 5)]; uv = np.stack([lerp(IRON[0], IRON[2], (q[:, 2]-q[:, 2].min())/.13), lerp(IRON[1], IRON[3], (q[:, 1]-q[:, 1].min())/.13)], 1); F += [f[::-1] for f in F]; m.add(np.r_[q], F[:4], uv, mat=0); m.add(np.r_[q], F[4:], uv, mat=0)
     for x in (-.375, .375): m.b(x-.012, .04, D-.02, x+.012, .13, D+.125, IRON, .6, C=G(.8)) if False else None
     return m
 def verge(d):
