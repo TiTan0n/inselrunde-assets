@@ -133,7 +133,7 @@ def frond(rng, cols, L=1., n=26, w=.135, droop=0):
     return cat(ml(m)+o)
 def he020():
     rng = np.random.default_rng(20); I = [('green', frond(rng, ['5f8a34', '6f9a3c', '527a2e'])), ('yellow-green', frond(rng, ['a3a83c', 'b8b048', '8f9a38'])), ('autumn-brown', frond(rng, ['b0702c', '9a5a28', 'c48a3c'])), ('young', frond(rng, ['7fa844', '8fb450', '6a9438'], 1, 22, .115))]
-    F, N, c = atlas(I, 1024, 1024, 4, 1, 10, base=.012); put('HE-020', 'fronds', 1, F, N, c)
+    F, N, c = atlas(I, 1024, 1024, 4, 1, 10, base=.012); g_ = F[..., :3].mean(-1, keepdims=True); F[..., :3] = np.clip(g_+(F[..., :3]-g_)*.70, 0, 1)*.90; put('HE-020', 'fronds', 1, F, N, c)
 def he021():
     rng = np.random.default_rng(22); R_ = ['c43a22', 'd8552a', 'a82c1c', 'e07832']
     I = [('dogwood-red', branch(rng, 1, .42, ['laurel', 'round'], R_, .12, 190, bark='7a2c24')), ('bilberry', branch(rng, 1, .40, ['round'], ['b8341f', 'cc5a2c', '92301e', 'b86a2c'], .075, 330, bark='5a4030', nb=12)), ('maple-young', branch(rng, 1, .42, ['maple'], ['d8602a', 'e08a34', 'c4441f', 'd8a03c'], .17, 120)), ('hazel-orange', branch(rng, 1, .42, ['beech', 'round'], ['d08a34', 'c4702c', 'b88a3c', 'a8602a'], .12, 200))]

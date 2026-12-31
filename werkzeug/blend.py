@@ -37,7 +37,7 @@ def ortho(P, F, C, x0, x1, y0, y1, w, h, view='front', spp=48, passes=('color', 
     s = reset(); Q = np.asarray(P, float) if view == 'front' else np.stack([P[:, 0], -P[:, 2], P[:, 1]], 1)
     o = add_mesh(Q, F, s2l(C), vcol_mat('diffuse'), smooth)
     cam = bpy.data.cameras.new('c'); cam.type = 'ORTHO'; cam.ortho_scale = max(x1-x0, y1-y0); cam.clip_end = 1e4; co = bpy.data.objects.new('c', cam); bpy.context.collection.objects.link(co); s.camera = co
-    co.location = ((x0+x1)/2, (y0+y1)/2, Q[:, 2].max()+5); s.render.resolution_x = w; s.render.resolution_y = h; s.render.film_transparent = True; s.cycles.samples = spp; s.cycles.pixel_filter_type = 'BLACKMAN_HARRIS'; s.cycles.max_bounces = 4
+    co.location = ((x0+x1)/2, (y0+y1)/2, Q[:, 2].max()+5); s.render.resolution_x = w; s.render.resolution_y = h; s.render.film_transparent = True; s.cycles.transparent_max_bounces = 48; s.cycles.samples = spp; s.cycles.pixel_filter_type = 'BLACKMAN_HARRIS'; s.cycles.max_bounces = 4
     wd = bpy.data.worlds.new('w'); s.world = wd; wd.use_nodes = True; wd.node_tree.nodes['Background'].inputs[0].default_value = (sky, sky, sky, 1)
     if sun:
         l = bpy.data.lights.new('s', 'SUN'); l.energy = sun; l.angle = 1.2; lo = bpy.data.objects.new('s', l); bpy.context.collection.objects.link(lo)
@@ -48,11 +48,37 @@ def ortho(P, F, C, x0, x1, y0, y1, w, h, view='front', spp=48, passes=('color', 
     s.render.image_settings.file_format = 'OPEN_EXR'; s.render.image_settings.color_depth = '32'
     for ps in ('normal', 'height'):
         if ps in passes:
-            o.data.materials.clear(); o.data.materials.append(vcol_mat(ps)); s.cycles.samples = 8; s.render.filepath = f'/tmp/w/o{os.getpid()}.exr'; bpy.ops.render.render(write_still=True); a = read_img(s.render.filepath).astype(float)
+            o.data.materials.clear(); o.data.materials.append(vcol_mat(ps)); s.cycles.transparent_max_bounces = 48; s.cycles.samples = 8; s.render.filepath = f'/tmp/w/o{os.getpid()}.exr'; bpy.ops.render.render(write_still=True); a = read_img(s.render.filepath).astype(float)
             if ps == 'normal':
                 al = np.maximum(a[..., 3:4], 1e-4); n = a[..., :3]/al*2-1; n[..., 2] = np.abs(n[..., 2])+.15; n = unit(n)*.5+.5; out['normal'] = np.where(a[..., 3:4] > .02, n, [.5, .5, 1])
             else: out['height'] = a[..., 0]/np.maximum(a[..., 3], 1e-4)
     return out
+def billboard(files, px, W, y0, yaw=0, spp=48):
+    """Belaubten Baum frontal und neutral beleuchtet zeichnen; W Meter Feldbreite, y0 Meter unter dem Stammfuss."""
+    from mathutils import Vector
+    s = reset()
+    for f in files: bpy.ops.import_scene.gltf(filepath=os.path.join(ROOT, f))
+    e = bpy.data.objects.new('dreh', None); bpy.context.collection.objects.link(e)
+    for o in bpy.data.objects:
+        if o.parent is None and o is not e: o.parent = e
+    e.rotation_euler = (0, 0, math.radians(yaw))
+    def cull(em_n):
+        for mt in bpy.data.materials:
+            nt = mt.node_tree
+            if not nt or mt.users == 0: continue
+            ou = [n for n in nt.nodes if n.type == 'OUTPUT_MATERIAL'][0]; bs = [n for n in nt.nodes if n.type == 'BSDF_PRINCIPLED'][0]; msk = bs.inputs['Alpha'].is_linked; sr = bs.outputs[0]
+            if em_n:
+                e = nt.nodes.new('ShaderNodeEmission'); g = nt.nodes.new('ShaderNodeNewGeometry'); v = nt.nodes.new('ShaderNodeVectorMath'); v.operation = 'MULTIPLY_ADD'; v.inputs[1].default_value = (.5, .5, .5); v.inputs[2].default_value = (.5, .5, .5); nn = bs.inputs['Normal']; nt.links.new(nn.links[0].from_socket if nn.is_linked and not msk else g.outputs['Normal'], v.inputs[0]); nt.links.new(v.outputs[0], e.inputs[0]); sr = e.outputs[0]
+                if msk: t = nt.nodes.new('ShaderNodeBsdfTransparent'); x = nt.nodes.new('ShaderNodeMixShader'); nt.links.new(bs.inputs['Alpha'].links[0].from_socket, x.inputs[0]); nt.links.new(t.outputs[0], x.inputs[1]); nt.links.new(sr, x.inputs[2]); sr = x.outputs[0]
+            else: bs.inputs['Specular IOR Level'].default_value = 0
+            if msk: t = nt.nodes.new('ShaderNodeBsdfTransparent'); g = nt.nodes.new('ShaderNodeNewGeometry'); x = nt.nodes.new('ShaderNodeMixShader'); nt.links.new(g.outputs['Backfacing'], x.inputs[0]); nt.links.new(sr, x.inputs[1]); nt.links.new(t.outputs[0], x.inputs[2]); sr = x.outputs[0]
+            nt.links.new(sr, ou.inputs[0])
+    cam = bpy.data.cameras.new('c'); cam.type = 'ORTHO'; cam.ortho_scale = W; cam.clip_end = 200; co = bpy.data.objects.new('c', cam); bpy.context.collection.objects.link(co); s.camera = co; co.location = (0, -60, W/2-y0); co.rotation_euler = (math.pi/2, 0, 0)
+    s.render.resolution_x = s.render.resolution_y = px; s.render.film_transparent = True; s.cycles.transparent_max_bounces = 64; s.cycles.max_bounces = 4; s.cycles.samples = spp; s.cycles.use_denoising = False
+    wd = bpy.data.worlds.new('w'); s.world = wd; wd.use_nodes = True; wd.node_tree.nodes['Background'].inputs[0].default_value = (1.15, 1.15, 1.15, 1)
+    l = bpy.data.lights.new('s', 'SUN'); l.energy = .9; l.angle = 1.; lo = bpy.data.objects.new('s', l); bpy.context.collection.objects.link(lo); lo.rotation_euler = Vector((-.2, -.7, .8)).to_track_quat('Z', 'Y').to_euler(); s.render.image_settings.color_mode = 'RGBA'; out = {}
+    cull(False); s.render.filepath = f'/tmp/w/o{os.getpid()}.png'; bpy.ops.render.render(write_still=True); out['color'] = read_img(s.render.filepath).astype(float)
+    cull(True); s.cycles.samples = 12; s.render.image_settings.file_format = 'OPEN_EXR'; s.render.image_settings.color_depth = '32'; s.render.filepath = f'/tmp/w/o{os.getpid()}.exr'; bpy.ops.render.render(write_still=True); a = read_img(s.render.filepath).astype(float); al = np.maximum(a[..., 3:4], 1e-4); n = (a[..., :3]/al*2-1)[..., [0, 2, 1]]*[1, 1, -1]; n[..., 2] = np.abs(n[..., 2])+.25; out['normal'] = np.where(a[..., 3:4] > .02, unit(n)*.5+.5, [.5, .5, 1]); return out
 _fig = None
 def figure():
     """1,8 m grosse Vergleichsfigur."""
@@ -71,8 +97,9 @@ def preview(rel, files, cols=None, w=1160, h=580, gap=.25, az=28, el=14, person=
                 mt = ms.material
                 if mt and mt.use_backface_culling and not mt.get('chk'):  # falsch gedrehte Flaechen magenta zeigen
                     mt['chk'] = 1; nt = mt.node_tree; ou = [n for n in nt.nodes if n.type == 'OUTPUT_MATERIAL'][0]; sr = ou.inputs[0].links[0].from_socket
-                    mx = nt.nodes.new('ShaderNodeMixShader'); em = nt.nodes.new('ShaderNodeEmission'); em.inputs[0].default_value = (1, 0, 1, 1); ge = nt.nodes.new('ShaderNodeNewGeometry'); lp = nt.nodes.new('ShaderNodeLightPath'); mu = nt.nodes.new('ShaderNodeMath'); mu.operation = 'MULTIPLY'
-                    nt.links.new(ge.outputs['Backfacing'], mu.inputs[0]); nt.links.new(lp.outputs['Is Camera Ray'], mu.inputs[1]); nt.links.new(mu.outputs[0], mx.inputs[0]); nt.links.new(sr, mx.inputs[1]); nt.links.new(em.outputs[0], mx.inputs[2]); nt.links.new(mx.outputs[0], ou.inputs[0])
+                    mx = nt.nodes.new('ShaderNodeMixShader'); em = nt.nodes.new('ShaderNodeEmission'); em.inputs[0].default_value = (1, 0, 1, 1); ge = nt.nodes.new('ShaderNodeNewGeometry'); lp = nt.nodes.new('ShaderNodeLightPath'); mu = nt.nodes.new('ShaderNodeMath'); mu.operation = 'MULTIPLY'; bs = next((x for x in nt.nodes if x.type == 'BSDF_PRINCIPLED'), None); msk = bs is not None and bs.inputs['Alpha'].is_linked
+                    if msk: em = nt.nodes.new('ShaderNodeBsdfTransparent')  # Blattkarten mit zwei Seiten
+                    nt.links.new(ge.outputs['Backfacing'], mu.inputs[0]); (nt.links.new(lp.outputs['Is Camera Ray'], mu.inputs[1]) if not msk else setattr(mu.inputs[1], 'default_value', 1.)); nt.links.new(mu.outputs[0], mx.inputs[0]); nt.links.new(sr, mx.inputs[1]); nt.links.new(em.outputs[0], mx.inputs[2]); nt.links.new(mx.outputs[0], ou.inputs[0])
         c = np.array([o.matrix_world@Vector(b) for o in new if o.type == 'MESH' for b in o.bound_box]); lo, hi = c.min(0), c.max(0); row.append((new, lo, hi)); H = max(H, hi[2]); D = max(D, hi[1]-lo[1])
     W = max(r[2][0]-r[1][0] for r in row); g = gap*max(W, .15); zmin = min(r[1][2] for r in row)
     for new, lo, hi in row:
@@ -94,4 +121,4 @@ def preview(rel, files, cols=None, w=1160, h=580, gap=.25, az=28, el=14, person=
     for o in bpy.data.objects:
         if o.type == 'MESH' and not (ground and o == go): pts += [c for b in o.bound_box for c in (o.matrix_world@Vector(b))[:]]
     dg = bpy.context.evaluated_depsgraph_get(); loc, _ = co.camera_fit_coords(dg, pts); co.location = Vector(loc)+d*(Vector(loc)-Vector((x/2, 0, H/2))).length*.06
-    s.cycles.samples = spp; s.cycles.use_denoising = True; s.cycles.use_adaptive_sampling = True; s.cycles.max_bounces = 3; s.render.image_settings.file_format = 'JPEG'; s.render.image_settings.quality = 88; s.render.filepath = path(rel); bpy.ops.render.render(write_still=True)
+    s.cycles.transparent_max_bounces = 48; s.cycles.samples = spp; s.cycles.use_denoising = True; s.cycles.use_adaptive_sampling = True; s.cycles.max_bounces = 3; s.render.image_settings.file_format = 'JPEG'; s.render.image_settings.quality = 88; s.render.filepath = path(rel); bpy.ops.render.render(write_still=True)

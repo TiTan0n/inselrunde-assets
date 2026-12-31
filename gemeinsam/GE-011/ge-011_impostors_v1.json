@@ -1,0 +1,335 @@
+{
+ "texture": "ge-011_impostors_v1_f.png",
+ "normal": "ge-011_impostors_v1_n.png",
+ "colorSpace": "sRGB",
+ "normalSpace": "tangent, linear OpenGL +Y",
+ "alphaMode": "MASK",
+ "alphaCutoff": 0.5,
+ "doubleSided": true,
+ "roughness": 0.85,
+ "metallic": 0,
+ "origin": "top-left; U right, V down; uv=[left,top,right,bottom]",
+ "pivotLocal": "Stammfuss unten Mitte, Feld 20 x 20 m",
+ "cards": [
+  {
+   "name": "oak",
+   "view": 1,
+   "uv": [
+    0.0,
+    0.0,
+    0.25,
+    0.25
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 15.39,
+   "coverage": 0.2028
+  },
+  {
+   "name": "oak",
+   "view": 2,
+   "uv": [
+    0.25,
+    0.0,
+    0.5,
+    0.25
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 15.39,
+   "coverage": 0.2015
+  },
+  {
+   "name": "maple",
+   "view": 1,
+   "uv": [
+    0.5,
+    0.0,
+    0.75,
+    0.25
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 11.6,
+   "coverage": 0.1134
+  },
+  {
+   "name": "maple",
+   "view": 2,
+   "uv": [
+    0.75,
+    0.0,
+    1.0,
+    0.25
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 11.68,
+   "coverage": 0.112
+  },
+  {
+   "name": "birch",
+   "view": 1,
+   "uv": [
+    0.0,
+    0.25,
+    0.25,
+    0.5
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 13.24,
+   "coverage": 0.082
+  },
+  {
+   "name": "birch",
+   "view": 2,
+   "uv": [
+    0.25,
+    0.25,
+    0.5,
+    0.5
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 13.63,
+   "coverage": 0.1154
+  },
+  {
+   "name": "beech",
+   "view": 1,
+   "uv": [
+    0.5,
+    0.25,
+    0.75,
+    0.5
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 17.15,
+   "coverage": 0.183
+  },
+  {
+   "name": "beech",
+   "view": 2,
+   "uv": [
+    0.75,
+    0.25,
+    1.0,
+    0.5
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 17.27,
+   "coverage": 0.1849
+  },
+  {
+   "name": "spruce",
+   "view": 1,
+   "uv": [
+    0.0,
+    0.5,
+    0.25,
+    0.75
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 13.95,
+   "coverage": 0.0926
+  },
+  {
+   "name": "spruce",
+   "view": 2,
+   "uv": [
+    0.25,
+    0.5,
+    0.5,
+    0.75
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 14.3,
+   "coverage": 0.091
+  },
+  {
+   "name": "stone-pine",
+   "view": 1,
+   "uv": [
+    0.5,
+    0.5,
+    0.75,
+    0.75
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 10.23,
+   "coverage": 0.0585
+  },
+  {
+   "name": "stone-pine",
+   "view": 2,
+   "uv": [
+    0.75,
+    0.5,
+    1.0,
+    0.75
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 12.23,
+   "coverage": 0.064
+  },
+  {
+   "name": "olive",
+   "view": 1,
+   "uv": [
+    0.0,
+    0.75,
+    0.25,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 3.83,
+   "coverage": 0.0166
+  },
+  {
+   "name": "olive",
+   "view": 2,
+   "uv": [
+    0.25,
+    0.75,
+    0.5,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 4.53,
+   "coverage": 0.0172
+  },
+  {
+   "name": "green-deciduous",
+   "view": 1,
+   "uv": [
+    0.5,
+    0.75,
+    0.75,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 11.88,
+   "coverage": 0.1174
+  },
+  {
+   "name": "green-deciduous",
+   "view": 2,
+   "uv": [
+    0.75,
+    0.75,
+    1.0,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.98
+   ],
+   "cardSizeMeters": [
+    20,
+    20
+   ],
+   "treeHeightMeters": 11.88,
+   "coverage": 0.1096
+  }
+ ]
+}

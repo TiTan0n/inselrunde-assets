@@ -265,7 +265,7 @@ def write_glb(rel, mesh, mats, name=None, nodes=None):
     groups = mesh if isinstance(mesh, dict) else {name or os.path.basename(rel)[:-4]: (mesh, (0, 0, 0))}
     imgs, texs, gm = [], [], []; base = os.path.dirname(rel)
     def tex(p):
-        q = os.path.relpath(p, base).replace(os.sep, '/')
+        q = os.path.relpath(os.path.join(ROOT, p), os.path.normpath(os.path.join(ROOT, base))).replace(os.sep, '/')
         if q not in imgs: imgs.append(q); texs.append({'sampler': 0, 'source': len(imgs)-1})
         return {'index': imgs.index(q)}
     used = sorted({p['mat'] for g, _ in groups.values() for p in g.parts}); mi = {m: i for i, m in enumerate(used)}

@@ -1,0 +1,112 @@
+{
+ "texture": "ge-020_asphalt_details_v1_f.png",
+ "normal": "ge-020_asphalt_details_v1_n.png",
+ "alphaMode": "BLEND",
+ "hint": "Decal: transparent, depthWrite=false, polygonOffset",
+ "fields": [
+  {
+   "name": "cracks_fine",
+   "uv": [
+    0.0,
+    0.0,
+    0.25,
+    0.5
+   ],
+   "sizeMeters": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "cracks_net",
+   "uv": [
+    0.25,
+    0.0,
+    0.5,
+    0.5
+   ],
+   "sizeMeters": [
+    1.5,
+    3
+   ]
+  },
+  {
+   "name": "patch_square",
+   "uv": [
+    0.5,
+    0.0,
+    0.75,
+    0.5
+   ],
+   "sizeMeters": [
+    1.2,
+    2.4
+   ]
+  },
+  {
+   "name": "patch_long",
+   "uv": [
+    0.75,
+    0.0,
+    1.0,
+    0.5
+   ],
+   "sizeMeters": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "tar_seam",
+   "uv": [
+    0.0,
+    0.5,
+    0.25,
+    1.0
+   ],
+   "sizeMeters": [
+    0.5,
+    1
+   ]
+  },
+  {
+   "name": "tar_seams_cross",
+   "uv": [
+    0.25,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "sizeMeters": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "tire_marks",
+   "uv": [
+    0.5,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "sizeMeters": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "tire_curve",
+   "uv": [
+    0.75,
+    0.5,
+    1.0,
+    1.0
+   ],
+   "sizeMeters": [
+    2,
+    4
+   ]
+  }
+ ]
+}
