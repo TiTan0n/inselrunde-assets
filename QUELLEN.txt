@@ -77,3 +77,12 @@ stelvio/rocks/cliff_3 | parametrische Geometrie und/oder prozedurale Texturen (P
 stelvio/rocks/strata.png | parametrische Geometrie und/oder prozedurale Texturen (Python) | eigene Erzeugung, V3-Zielbilder nur als Stilreferenz, keine Fremdassets | KI-gestützt mit ChatGPT/Codex und Subagenten | Eigenproduktion, keine allgemeine Lizenz erteilt
 stelvio/rocks/strata_normal_gl.png | parametrische Geometrie und/oder prozedurale Texturen (Python) | eigene Erzeugung, V3-Zielbilder nur als Stilreferenz, keine Fremdassets | KI-gestützt mit ChatGPT/Codex und Subagenten | Eigenproduktion, keine allgemeine Lizenz erteilt
 stelvio/rocks/strata_roughness.png | parametrische Geometrie und/oder prozedurale Texturen (Python) | eigene Erzeugung, V3-Zielbilder nur als Stilreferenz, keine Fremdassets | KI-gestützt mit ChatGPT/Codex und Subagenten | Eigenproduktion, keine allgemeine Lizenz erteilt
+HE-001 | Herbstzweige | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+GE-001 | Grüne Kronenzweige | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+GE-012 | Grasbüschel | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-002 | Kalkfels | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-012 | Fassadenatlas | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-013 | Dachziegel | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-014 | Kalkputz | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-015 | Pflaster | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-022 | Bruchsteinmauerwerk | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt

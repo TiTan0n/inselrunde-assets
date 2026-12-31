@@ -1,0 +1,302 @@
+{
+  "texture": "ge-012_grass_v1_f.png",
+  "colorSpace": "sRGB",
+  "alphaMode": "MASK",
+  "alphaCutoff": 0.45,
+  "doubleSided": true,
+  "roughness": 0.83,
+  "metallic": 0,
+  "origin": "top-left; U right, V down; Three.js flipY=false; uv=[left,top,right,bottom]",
+  "pivotLocal": "normalized within card, at stem",
+  "paddingPixelsMin": 16,
+  "cards": [
+    {
+      "name": "lush-1",
+      "uv": [
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "pivotLocal": [
+        0.528544,
+        0.958984
+      ],
+      "coverage": 0.26546,
+      "cardSizeMeters": [
+        0.4428,
+        0.36
+      ]
+    },
+    {
+      "name": "lush-2",
+      "uv": [
+        0.25,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "pivotLocal": [
+        0.485496,
+        0.958984
+      ],
+      "coverage": 0.23603,
+      "cardSizeMeters": [
+        0.5043,
+        0.41
+      ]
+    },
+    {
+      "name": "lush-3",
+      "uv": [
+        0.5,
+        0.0,
+        0.75,
+        0.25
+      ],
+      "pivotLocal": [
+        0.510057,
+        0.958984
+      ],
+      "coverage": 0.19823,
+      "cardSizeMeters": [
+        0.3936,
+        0.32
+      ]
+    },
+    {
+      "name": "lush-4",
+      "uv": [
+        0.75,
+        0.0,
+        1.0,
+        0.25
+      ],
+      "pivotLocal": [
+        0.499221,
+        0.958984
+      ],
+      "coverage": 0.26361,
+      "cardSizeMeters": [
+        0.6027,
+        0.49
+      ]
+    },
+    {
+      "name": "alpine-1",
+      "uv": [
+        0.0,
+        0.25,
+        0.25,
+        0.5
+      ],
+      "pivotLocal": [
+        0.475048,
+        0.958984
+      ],
+      "coverage": 0.2573,
+      "cardSizeMeters": [
+        0.3006,
+        0.18
+      ]
+    },
+    {
+      "name": "alpine-2",
+      "uv": [
+        0.25,
+        0.25,
+        0.5,
+        0.5
+      ],
+      "pivotLocal": [
+        0.493864,
+        0.958984
+      ],
+      "coverage": 0.20463,
+      "cardSizeMeters": [
+        0.3674,
+        0.22
+      ]
+    },
+    {
+      "name": "alpine-3",
+      "uv": [
+        0.5,
+        0.25,
+        0.75,
+        0.5
+      ],
+      "pivotLocal": [
+        0.532871,
+        0.958984
+      ],
+      "coverage": 0.22039,
+      "cardSizeMeters": [
+        0.3507,
+        0.21
+      ]
+    },
+    {
+      "name": "alpine-4",
+      "uv": [
+        0.75,
+        0.25,
+        1.0,
+        0.5
+      ],
+      "pivotLocal": [
+        0.495097,
+        0.958984
+      ],
+      "coverage": 0.25478,
+      "cardSizeMeters": [
+        0.4342,
+        0.26
+      ]
+    },
+    {
+      "name": "dry-1",
+      "uv": [
+        0.0,
+        0.5,
+        0.25,
+        0.75
+      ],
+      "pivotLocal": [
+        0.505131,
+        0.958984
+      ],
+      "coverage": 0.23494,
+      "cardSizeMeters": [
+        0.524,
+        0.4
+      ]
+    },
+    {
+      "name": "dry-2",
+      "uv": [
+        0.25,
+        0.5,
+        0.5,
+        0.75
+      ],
+      "pivotLocal": [
+        0.469153,
+        0.958984
+      ],
+      "coverage": 0.2195,
+      "cardSizeMeters": [
+        0.6288,
+        0.48
+      ]
+    },
+    {
+      "name": "dry-3",
+      "uv": [
+        0.5,
+        0.5,
+        0.75,
+        0.75
+      ],
+      "pivotLocal": [
+        0.540536,
+        0.958984
+      ],
+      "coverage": 0.23435,
+      "cardSizeMeters": [
+        0.4192,
+        0.32
+      ]
+    },
+    {
+      "name": "dry-4",
+      "uv": [
+        0.75,
+        0.5,
+        1.0,
+        0.75
+      ],
+      "pivotLocal": [
+        0.445551,
+        0.958984
+      ],
+      "coverage": 0.22428,
+      "cardSizeMeters": [
+        0.5502,
+        0.42
+      ]
+    },
+    {
+      "name": "seeding-1",
+      "uv": [
+        0.0,
+        0.75,
+        0.25,
+        1.0
+      ],
+      "pivotLocal": [
+        0.491706,
+        0.958984
+      ],
+      "coverage": 0.21204,
+      "cardSizeMeters": [
+        0.5586,
+        0.49
+      ]
+    },
+    {
+      "name": "seeding-2",
+      "uv": [
+        0.25,
+        0.75,
+        0.5,
+        1.0
+      ],
+      "pivotLocal": [
+        0.423942,
+        0.958984
+      ],
+      "coverage": 0.23476,
+      "cardSizeMeters": [
+        0.6726,
+        0.59
+      ]
+    },
+    {
+      "name": "seeding-3",
+      "uv": [
+        0.5,
+        0.75,
+        0.75,
+        1.0
+      ],
+      "pivotLocal": [
+        0.593015,
+        0.958984
+      ],
+      "coverage": 0.23469,
+      "cardSizeMeters": [
+        0.6384,
+        0.56
+      ]
+    },
+    {
+      "name": "seeding-4",
+      "uv": [
+        0.75,
+        0.75,
+        1.0,
+        1.0
+      ],
+      "pivotLocal": [
+        0.475672,
+        0.958984
+      ],
+      "coverage": 0.24718,
+      "cardSizeMeters": [
+        0.6612,
+        0.58
+      ]
+    }
+  ]
+}

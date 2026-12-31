@@ -1,7 +1,7 @@
 # inselrunde-Assets
 3D assets, textures and materials for Inselrunde
 
-## Visual Overhaul V3 · 1.0.0
+## Erstimport · 1.0.0
 
 46 Modelle in 111 GLBs, drei Pflanzenatlanten mit 32 Karten, zwei Kachelmaterialien und drei Panoramaebenen. Die [Asset-Liste](ASSET-MANIFEST.json) enthält 54 Einträge. Alle Pfade sind relativ zum Stamm dieses Repositories.
 
@@ -27,8 +27,11 @@ Die Software-Vorschauen zeigen Form und Farbe. Die Darstellung im Spiel, LOD-Abs
 - experimental markiert Palmen und Panoramen für Alpha-, Distanz- und Übergangstests.
 - needs-review markiert Boote, Oleander und Baumgerüste für die gestalterische Abnahme und Prüfung der LOD-Wechsel.
 
-Für die Abstimmung mit Claude dienen ASSET-REQUESTS.json und ASSET-REQUESTS.md, sobald vorhanden. Die IDs im ersten Import sind lokale IDs bis zum Abgleich.
+Für die Abstimmung mit Claude dienen ASSET-REQUESTS.json und ASSET-REQUESTS.md, sobald vorhanden. Die ursprünglichen IDs bleiben als kompatible Altversionen verfügbar.
 
 ## Herkunft
 
 [QUELLEN.txt](QUELLEN.txt) dokumentiert die KI-gestützte Eigenproduktion (ChatGPT/Codex, spezialisierte Subagenten und prozedurale Python-Generatoren). Es wird keine allgemeine Nutzungslizenz erteilt. Die interne Kennung LicenseRef-Inselrunde-No-General-Grant bezeichnet diesen Hinweis. Keine fremden Modelle oder Texturen. Die sechs Zielbilder dienten als Stilreferenz und sind nicht enthalten.
+## Aktueller Produktionsstand
+
+[STATUS.md](STATUS.md) enthält die Checkliste der fünf Teile. Für die Integration die Einträge mit Claude-ID bevorzugen. Versionsnummer und Status je Asset beachten. Alle Vorschauen stehen in previews/.

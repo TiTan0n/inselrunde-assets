@@ -13,14 +13,132 @@ Stand 31.12.2026 · Nur TiTan0n/inselrunde-assets auf main bearbeiten. Spielcode
 
 Die ursprünglichen Prioritäten sind Paketnamen. Die neue fünfteilige Wunschliste vom 31.12.2026 hat eine eigene Reihenfolge. Alte Assets erhalten, Änderungen als v2 und neue Assets als v1 in Regionenordnern mit Claude-ID ablegen. Keine allgemeine Lizenz für Eigenproduktionen. Frühere ZIP-Lizenzvermerke nicht übernehmen.
 
-## Nächste Schritte
+## Folgeauftrag · fünf Teile
 
-1. Neue Anfragen in ASSET-REQUESTS.json und ASSET-REQUESTS.md prüfen. Bei fehlenden Dateien gelten die fünf Teile aus dem Asset-Studio-Chat. Keine neuen IDs für vorhandene Anfragen erfinden.
-2. P0 Texturen. HE-001 und GE-001 um R ergänzen, GE-012 neu, ST-002 aus strata, HA-012 erweitern, HA-013 aus roof, HA-014 neu, HA-015 aus paving, HA-022 neu.
-3. P0 Modelle. HA-020, HA-001 bis HA-011 und HE-010 bis HE-013 ergänzen. GE-010 und ST-005 neu. ST-003 und ST-004 abgleichen.
-4. P0 Rest. GE-011, ST-001, HA-016, HA-021 und HA-023. Dann neue P1, P2 und P3 in Listenreihenfolge.
-5. Abnahme je Paket. Maße, UVs, LOD-Grenzen, Texturpfade, Normalen, Alpha, Herkunft und visuelle Vorschau inklusive 1,8-m-Figur prüfen. Status, Quellen, Manifest und diese Datei aktualisieren. Git-Baum gegen lokale Git-Objekt-IDs prüfen. Nur Fast-Forward, fremde Änderungen erhalten.
+9 von 107 IDs sind zugeordnet und geprüft. Für die Abnahme den Status im Manifest beachten. Die übrigen Einträge umfassen auch ältere Modelle, die nur ergänzt werden müssen.
+
+### P0
+
+- [x] HE-001 Herbstzweige
+- [x] GE-001 Grüne Kronenzweige
+- [x] GE-012 Grasbüschel
+- [x] ST-002 Kalkfels
+- [x] HA-012 Fassadenatlas
+- [x] HA-013 Dachziegel
+- [x] HA-014 Kalkputz
+- [x] HA-015 Pflaster
+- [x] HA-022 Bruchsteinmauerwerk
+- [ ] HA-020 Dattelpalme
+- [ ] GE-010 Fichte
+- [ ] HE-010 Eiche
+- [ ] HE-011 Ahorn
+- [ ] HE-012 Birke
+- [ ] HE-013 Buche
+- [ ] ST-001 Alpenpanorama
+- [ ] ST-003 Felswände
+- [ ] ST-004 Felsbrocken
+- [ ] ST-005 Felstürme
+- [ ] GE-011 Baumfernbilder
+- [ ] HA-016 Bordstein
+- [ ] HA-021 Hafenmauer
+- [ ] HA-023 Kaimauer
+- [ ] HA-001 Fenster offen
+- [ ] HA-002 Fenster geschlossen
+- [ ] HA-003 Balkon
+- [ ] HA-004 Balkontür
+- [ ] HA-005 Haustür
+- [ ] HA-006 Rundbogen
+- [ ] HA-007 Ladenfront
+- [ ] HA-008 Markise
+- [ ] HA-009 Dachrand
+- [ ] HA-010 Dachfirst
+- [ ] HA-011 Schornstein
+
+### P1
+
+- [ ] ST-006 Geröllfeld
+- [ ] ST-007 Schutt- und Schotterboden
+- [ ] ST-008 Alpenwiese
+- [ ] ST-020 Latschenkiefer
+- [ ] ST-021 Alpenblumen-Atlas
+- [ ] ST-030 Leitplanke
+- [ ] ST-031 Leitpfosten
+- [ ] ST-032 Stützmauer Naturstein
+- [ ] HA-030 Olivenbaum
+- [ ] HA-031 Schirmpinie
+- [ ] HA-032 Zitrusbaum im Topf
+- [ ] HA-033 Bougainvillea
+- [ ] HA-034 Junger Platanen-Straßenbaum
+- [ ] HA-040 Terrakottatopf mit Oleander
+- [ ] HA-041 Blumenkasten
+- [ ] HA-042 Laterne im alten Stil
+- [ ] HA-043 Holzbank
+- [ ] HA-044 Steinernes Hochbeet
+- [ ] HA-045 Café-Tisch mit 2 Stühlen
+- [ ] HA-046 Sonnenschirm
+- [ ] HA-047 Hafenpoller
+- [ ] HA-060 Boote
+- [ ] HE-020 Farn
+- [ ] HE-021 Rotes Unterholz
+- [ ] HE-022 Waldboden mit Laub
+- [ ] HE-023 Herbstwiese
+- [ ] HE-024 Laub am Straßenrand
+- [ ] HE-030 Moosige Waldsteine
+- [ ] HE-031 Baumstumpf und liegender Stamm
+
+### P2
+
+- [ ] GE-020 Asphalt-Details
+- [ ] GE-021 Straßenbankett
+- [ ] GE-022 Kleine Steine und Kies
+- [ ] GE-023 Niedriger grüner Busch
+- [ ] GE-024 Vogelschwarm und Einzelvögel
+- [ ] ST-040 Schneefelder
+- [ ] ST-041 Lärche
+- [ ] ST-042 Kehrentafel und Passschild
+- [ ] ST-043 Berghütte
+- [ ] ST-044 Weidezaun aus Holz
+- [ ] ST-045 Weidetiere
+- [ ] ST-046 Bergbach
+- [ ] HA-017 Baumscheibe und Pflasterdetails
+- [ ] HA-018 Holzsteg
+- [ ] HA-024 Uferfelsen
+- [ ] HA-035 Zypresse
+- [ ] HA-036 Kletterpflanzen an der Wand
+- [ ] HA-037 Agave und Aloe
+- [ ] HA-048 Restaurant-Details
+- [ ] HA-049 Stadtmöbel klein
+- [ ] HA-050 Lichterkette
+- [ ] HA-051 Fassadendetails
+- [ ] HA-052 Dachgaube und Dachterrasse
+- [ ] HA-061 Hafendetails
+- [ ] HE-014 Junge Bäume
+- [ ] HE-015 Toter Baum
+- [ ] HE-025 Heidekraut und Heidelbeere
+- [ ] HE-026 Moos-Kachel
+- [ ] HE-027 Laubhaufen
+- [ ] HE-028 Wurzeln am Stammfuß
+- [ ] HE-032 Reh und Hirsch
+
+### P3
+
+- [ ] GE-030 Blätter und Pollen
+- [ ] GE-031 Schmetterlinge
+- [ ] ST-050 Kapelle
+- [ ] ST-051 Steinmännchen und Wanderweg
+- [ ] ST-052 Murmeltier und Gämse
+- [ ] HA-053 Marktstand
+- [ ] HA-054 Brunnen
+- [ ] HA-055 Fahrzeuge
+- [ ] HA-062 Leuchtturm
+- [ ] HA-063 Katze und Möwe
+- [ ] HE-029 Pilze
+- [ ] HE-033 Holzstapel und Hochsitz
+- [ ] HE-034 Eichhörnchen und Fuchs
+
+Beim ersten offenen P0-Punkt fortsetzen, danach P1 bis P3. Vor jedem Paket neue ASSET-REQUESTS.json und .md prüfen. Die fünf Teile im Asset-Studio-Chat bleiben die Vorgabe, solange diese Dateien fehlen. Drei Arbeitsbereiche für Vegetation, Architektur und Materialien. Je Paket Vorschau, technische Prüfung, Quellen und Status aktualisieren. Neue Versionen getrennt von unveränderten Originalen speichern.
 
 ## Übergabe
+
 
 [Manifest](ASSET-MANIFEST.json) und [Quellen](QUELLEN.txt). GLTFLoader r160 mit relativen PNG-Pfaden. Achsen Y oben und +Z vorn. Einheiten Meter. Nur ready für die reguläre Integration verwenden. Die 5 experimentellen und 12 zu prüfenden Einträge des Erstimports separat testen. Kein Live-Test auf Mobilgeräten.
