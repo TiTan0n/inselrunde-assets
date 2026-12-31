@@ -279,7 +279,8 @@ def write_glb(rel, mesh, mats, name=None, nodes=None):
             if d['nscale']: g['normalTexture']['scale'] = d['nscale']
         if d['e']: g['emissiveTexture'] = tex(d['e'])
         if d['e'] or any(d['ecolor']): g['emissiveFactor'] = list(map(float, d['ecolor']))
-        if d['alpha']: g['alphaMode'] = 'MASK'; g['alphaCutoff'] = d['alpha']
+        if d['alpha'] == 'BLEND': g['alphaMode'] = 'BLEND'
+        elif d['alpha']: g['alphaMode'] = 'MASK'; g['alphaCutoff'] = d['alpha']
         gm.append(g)
     buf = bytearray(); views, acc, meshes, nds = [], [], [], []; tri = 0
     def put(a, tgt, ct, ty, mm=False):

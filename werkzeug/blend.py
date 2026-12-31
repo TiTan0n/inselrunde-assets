@@ -86,12 +86,30 @@ def figure():
     m.lathe([(0, 1.56), (.07, 1.58), (.1, 1.68), (.08, 1.77), (0, 1.8)], 10, r); m.tube([(0, .95, 0), (0, 1.15, 0), (0, 1.42, 0), (0, 1.52, 0), (0, 1.6, 0)], [.16, .15, .2, .08, .05], 10, r, scale2=.6)
     for s in (-1, 1): m.tube([(s*.09, 0, 0), (s*.09, .5, 0), (s*.08, .98, 0)], [.05, .07, .09], 8, r, caps=(True, False)); m.tube([(s*.2, 1.44, 0), (s*.25, 1.1, 0), (s*.26, .8, .04)], [.06, .045, .035], 8, r, caps=(True, True))
     return m
+def _entdoppelt(f):
+    """Blender verwirft beim Import Flaechen mit gleichen Eckpunkten (Vorder- und Rueckseite der Blattkarten). Kopie mit eigenen Punkten schreiben."""
+    import struct, json as J
+    p = os.path.join(ROOT, f); b = open(p, 'rb').read(); n = struct.unpack('<I', b[12:16])[0]; j = J.loads(b[20:20+n]); B = bytearray(b[28+n:]); ch = False; CT = {5123: '<u2', 5125: '<u4', 5126: '<f4', 5121: 'u1'}; NC = {'SCALAR': 1, 'VEC2': 2, 'VEC3': 3, 'VEC4': 4}
+    def get(i): a = j['accessors'][i]; v = j['bufferViews'][a['bufferView']]; o = v.get('byteOffset', 0)+a.get('byteOffset', 0); c = NC[a['type']]; return np.frombuffer(bytes(B), CT[a['componentType']], a['count']*c, o).reshape(-1, c), a
+    def put(x, a):
+        while len(B) % 4: B.append(0)
+        j['bufferViews'].append({'buffer': 0, 'byteOffset': len(B), 'byteLength': x.nbytes}); B.extend(x.tobytes()); a = dict(a, bufferView=len(j['bufferViews'])-1, count=len(x)); a.pop('byteOffset', None); j['accessors'].append(a); return len(j['accessors'])-1
+    for m in j['meshes']:
+        for pr in m['primitives']:
+            I, ia = get(pr['indices']); F = I.reshape(-1, 3).astype(int); _, u = np.unique(np.sort(F, 1), axis=0, return_index=True); d = np.setdiff1d(np.arange(len(F)), u)
+            if not len(d): continue
+            ch = True; F = F.copy(); at = {k: get(v) for k, v in pr['attributes'].items()}; nv = len(at['POSITION'][0]); idx = F[d].ravel(); F[d] = nv+np.arange(len(idx)).reshape(-1, 3)
+            pp = at['POSITION'][0][idx].reshape(-1, 3, 3); nn = np.cross(pp[:, 1]-pp[:, 0], pp[:, 2]-pp[:, 0]); nn = nn/np.maximum(np.linalg.norm(nn, axis=1, keepdims=True), 1e-12); at['POSITION'] = (np.concatenate([at['POSITION'][0], (pp+nn[:, None]*.001).reshape(-1, 3).astype('<f4')]), at['POSITION'][1]); at = {k: (x if k == 'POSITION' else np.concatenate([x, x[idx]]), a) for k, (x, a) in at.items()}
+            pr['attributes'] = {k: put(x, a) for k, (x, a) in at.items()}; pr['indices'] = put(F.astype('<u4').reshape(-1, 1), dict(ia, componentType=5125))
+    if not ch: return p, None
+    j['buffers'][0]['byteLength'] = len(B); B += b'\0'*(-len(B) % 4); js = J.dumps(j).encode(); js += b' '*(-len(js) % 4); t = p[:-4]+f'.tmp{os.getpid()}.glb'
+    open(t, 'wb').write(struct.pack('<III', 0x46546C67, 2, 28+len(js)+len(B))+struct.pack('<II', len(js), 0x4E4F534A)+js+struct.pack('<II', len(B), 0x004E4942)+bytes(B)); return t, t
 def preview(rel, files, cols=None, w=1160, h=580, gap=.25, az=28, el=14, person=True, spp=40, leaves=None, bg=(.45, .45, .45), ground=True, offs=None, hdr=None):
     """GLBs per glTF-Import nebeneinander zeichnen. Prueft damit zugleich die Dateien."""
     from mathutils import Vector
     s = reset(); x = 0; row = []; allo = []; H = 0; D = 0
     for f in files:
-        before = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=os.path.join(ROOT, f)); new = [o for o in bpy.data.objects if o not in before]; bpy.context.view_layer.update()
+        before = set(bpy.data.objects); q, t = _entdoppelt(f); bpy.ops.import_scene.gltf(filepath=q); t and os.remove(t); new = [o for o in bpy.data.objects if o not in before]; bpy.context.view_layer.update()
         for o in new:
             for ms in o.material_slots:
                 mt = ms.material

@@ -130,13 +130,13 @@ def main(j):
             m = Mesh(); n = 20 if d == 0 else 6; [m.lathe([(r1, .0), (r1, .022), (r0, .022), (r0, 0)][:3], n, F.GRATE if False else F.IRONB) for r0, r1 in ((.22, .27), (.42, .45), (.60, .66))]
             for k in range(14 if d == 0 else 5): q = Mesh().box((0, .010, .43), (.028 if d == 0 else .06, .018, .36), F.IRONB, .6, skip='yzZ'); m.join(q, RY(360*k/(14 if d == 0 else 5)))
             m.lathe([(.60, .002), (.2, .002)], n, F.SOIL, C=(.6, .6, .6)); return m
-        emit('HA-034', 'grate', 1, rost, F.M_, (400, 120))
+        emit('HA-034', 'grate', 1, rost, {**F.M_, 0: {**F.M_[0], 'double': True}}, (400, 120))
     if j == 'HA-035':
         M = {1: cut_mat('ha035_cypress', 'hafenstadt/HA-035/ha-035_cypress_v1')}; Z = cards('hafenstadt/HA-035/ha-035_cypress_v1.json', ('cypress',)); br = material('ha035_core', color=(.035, .06, .03), rough=1.)
         for i, (H, s) in enumerate(((6.5, 1), (10, 2))):
             A = zypresse(H, s)
             def f(d):
-                l = leafcards(A, Z, (0, H*.35, 0), (1.55, 2.2, 4.2)[d]*H/8, (250, 62, 7)[d]/len(A), wide=(1.2, 1.5, 1.8)[d], bot=.7); R = H*.085; core = Mesh().lathe([(R*.3, .0), (R*.62, H*.08), (R*.62, H*.3), (R*.30, H*.6), (0, H*.8)][::(1 if d < 2 else 2)], (7, 5, 3)[d], C=V(1, 1, 1)); l.parts += core.parts; return l
+                l = leafcards(A, Z, (0, -H*.35, 0), (1.55, 2.2, 4.2)[d]*H/8, (250, 62, 7)[d]/len(A), wide=(1.2, 1.5, 1.8)[d], bot=.7); R = H*.085; core = Mesh().lathe([(R*.3, .0), (R*.62, H*.08), (R*.62, H*.3), (R*.30, H*.6), (0, H*.8)][::(1 if d < 2 else 2)], (7, 5, 3)[d], C=V(1, 1, 1)); l.parts += core.parts; return l
             emit('HA-035', f'cypress_{i+1}', 1, f, {0: br, **M}, (1200, 300, 40))
     if j == 'HA-032':
         import p1_moebel as F
@@ -149,7 +149,7 @@ def main(j):
             l = leafcards(A, Z, c-(0, .15, 0), (.60, .74, .95)[d], 1, wide=(1.2, 1.5, 1.5)[d], bot=.55, seed=k, huelle=.6)
             if d < 2:
                 I, J = icosphere(0)
-                for q in F.fib((11, 3)[d]): q = unit(q+rng.normal(0, .2, 3)); m.add(I*([.040, .038, .040] if k == 0 else [.033, .045, .033])+c+q*(.46, .42, .46)-(0, .05, 0), J, np.tile([(F.BREAD[0]+F.BREAD[2])/2, (F.BREAD[1]+F.BREAD[3])/2], (12, 1))+I[:, :2]*.03, C=(1, .62, .22) if k == 0 else (1.0, 1.0, .35), crease=80)
+                for q in F.fib((10, 2)[d]): q = unit(q+rng.normal(0, .2, 3)); m.add(I*([.040, .038, .040] if k == 0 else [.033, .045, .033])+c+q*(.46, .42, .46)-(0, .05, 0), J, np.tile([(F.BREAD[0]+F.BREAD[2])/2, (F.BREAD[1]+F.BREAD[3])/2], (12, 1))+I[:, :2]*.03, C=(1, .62, .22) if k == 0 else (1.0, 1.0, .35), crease=80)
             return {'pot_trunk': (m, (0, 0, 0)), 'crown': (l, (0, 0, 0))}
         Z = cards('gemeinsam/GE-001/atlas.json', ('citrus',))
         for k, n in enumerate(('orange', 'lemon')): emit('HA-032', n, 2, lambda d: f(d, k), {0: F.FUR, 1: cut_mat('ge001_leaves', GE1)}, (900, 250, 50))

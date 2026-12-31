@@ -97,7 +97,7 @@ def he033():
         return m
     def sitz(d):
         m = Mesh(); s = (6, 4, 3)[d]; H = 2.7; b = lambda c, z, r, sk='', R=None, q=(0, 0, 0): m.box(c, z, U_['PLANKS'], 2., 0, R, skip=sk)
-        if d == 2: [m.quad((x-.06, 0, z*.9), (x+.06, 0, z*.9), (x*.8+.06, H, z*.6), (x*.8-.06, H, z*.6), U_['DEAD'], mat=1) for x in (-.85, .85) for z in (-1, 1)]; m.box((0, H+.45, 0), (1.5, .9, 1.2), U_['PLANKS'], 2, skip='Yy'); m.quad((-.85, 4.0, .8), (.85, 4.0, .8), (.85, 3.75, -.8), (-.85, 3.75, -.8), U_['PLANKS'], mat=1); return m
+        if d == 2: [m.quad((x-.06, 0, z*.9), (x+.06, 0, z*.9), (x*.8+.06, H, z*.6), (x*.8-.06, H, z*.6), U_['DEAD'], mat=1) for x in (-.85, .85) for z in (-1, 1)]; m.box((0, H+.45, 0), (1.5, .9, 1.2), U_['PLANKS'], 2, skip=''); m.quad((-.85, 4.0, .8), (.85, 4.0, .8), (.85, 3.75, -.8), (-.85, 3.75, -.8), U_['PLANKS'], mat=1); return m
         ec = [(x, z) for x in (-1, 1) for z in (-1, 1)]
         for x, z in ec: stamm(m, [(x*.95, -.05, z*.95), (x*.68, H, z*.55), (x*.62, 3.95 if z > 0 else 3.75, z*.55)] if d == 0 else [(x*.95, 0, z*.95), (x*.66, 3.85, z*.5)], [.075, .06, .05] if d == 0 else [.075, .05], s, U_['DEAD'], wob=.03)
         for y in ((.75, 1.75) if d == 0 else (1.2,)):

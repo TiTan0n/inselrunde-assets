@@ -8,9 +8,9 @@ def run(a, lods=False, **k):
     if not lods: blend.preview(f'previews/{folder(a)}/preview.jpg', fs, **{**OPT.get(a, {}), **k})
     else:
         al = [f.replace('lod0', f'lod{i}') for f in fs[:1] for i in range(3) if os.path.exists(os.path.join(ROOT, f.replace('lod0', f'lod{i}')))]
-        blend.preview(os.path.relpath(f'/tmp/w/lod_{a}.jpg', ROOT), al, **{**OPT.get(a, {}), 'person': False, 'spp': 16, **k})
+        blend.preview(os.path.relpath(f'/tmp/w/lod_{a}.jpg', ROOT), al, **{**OPT.get(a, {}), 'person': False, 'spp': 6, 'w': 560, 'h': 280, **k})
 def job(a, lods, fin):
-    blend.THREADS = 1; run(a, lods, **({} if fin or lods else dict(spp=10, w=OPT.get(a, {}).get('w', 1160)*6//10, h=OPT.get(a, {}).get('h', 580)*6//10)))
+    blend.THREADS = 1; run(a, lods, **(dict(spp=14) if fin else {} if lods else dict(spp=10, w=OPT.get(a, {}).get('w', 1160)*6//10, h=OPT.get(a, {}).get('h', 580)*6//10)))
 def bogen(ids, out, cols=3, lods=False, w=640):
     ims = []
     from PIL import ImageDraw
@@ -23,6 +23,7 @@ def bogen(ids, out, cols=3, lods=False, w=640):
     S.save(out, quality=86)
 if __name__ == '__main__':
     lods = '-l' in sys.argv; fin = '-f' in sys.argv; ids = [a for a in sys.argv[1:] if a[0] != '-']
-    from multiprocessing import Pool
-    with Pool(4, maxtasksperchild=6) as p: p.starmap(job, [(a, lods, fin) for a in ids], 1)
-    bogen(ids, '/tmp/w/bogen.jpg', 2 if len(ids) < 5 else 3, lods)
+    import subprocess; from concurrent.futures import ThreadPoolExecutor
+    if '-1' in sys.argv: job(ids[0], lods, fin); sys.exit()
+    with ThreadPoolExecutor(4) as p: list(p.map(lambda a: subprocess.run([sys.executable, __file__, '-1', a]+['-l']*lods+['-f']*fin, capture_output=True), ids))  # ein Prozess je Asset: bpy haengt nach fork
+    bogen(ids, '/tmp/w/bogen.jpg', 2 if len(ids) < 5 else 3 if len(ids) < 13 else 5, lods, 640 if len(ids) < 13 else 400)

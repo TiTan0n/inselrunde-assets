@@ -5,7 +5,7 @@ from laub import icosphere
 MB = 'hafenstadt/HA-040/ha-040_furniture_v2'
 NAMES = ['IRONG', 'IRONB', 'WOODL', 'WOODD', 'TERRA', 'WICKER', 'CREAMF', 'YELLOWF', 'STEEL', 'ROPE', 'SOIL', 'LAMP', 'MARBLE', 'WHITE', 'GREENP', 'BOARD', 'STONEF', 'REDP', 'BULB', 'LEAFY', 'BRASSF', 'CLOTH', 'BLUEP', 'RUST', 'TERRAD', 'WATER', 'BREAD', 'GRATE', 'CORK', 'PINK', 'GLASSF', 'NAVYF']
 R_ = {n: ((i % 8*128+5)/1024, (512+i//8*128+5)/1024, (i % 8*128+123)/1024, (512+i//8*128+123)/1024) for i, n in enumerate(NAMES)}
-CELL = {n: (i % 4*256/1024, i//4*256/1024, (i % 4+1)*256/1024, (i//4+1)*256/1024) for i, n in enumerate(['oleander', 'geranium', 'lavender', 'rosemary', 'hang-red', 'hang-pink', 'hang-white', 'bush'])}
+CELL = {n: (i % 4*256/1024+.005, i//4*256/1024+.005, (i % 4+1)*256/1024-.005, (i//4+1)*256/1024-.005) for i, n in enumerate(['oleander', 'geranium', 'lavender', 'rosemary', 'hang-red', 'hang-pink', 'hang-white', 'bush'])}
 globals().update(R_)
 FUR = material('ha040_furniture', MB+'_f.png', MB+'_n.png', MB+'_r.png', double=False)
 FURA = material('ha040_furniture_cutout', MB+'_f.png', MB+'_n.png', MB+'_r.png', alpha=.5, double=False)
@@ -51,6 +51,7 @@ def atlas():
         c = np.asarray(c)[..., :3]*(1+.10*cavity(H+1e-6*f1, 4))[..., None] if np.ptp(H) > 0 else c; yy, xx = 512+i//8*128, i % 8*128
         F[yy:yy+128, xx:xx+128] = np.dstack([np.clip(c, 0, 1), np.ones((128, 128))]); N[yy:yy+128, xx:xx+128] = normal_from_height(ndi.gaussian_filter(H, .6), .8); R[yy:yy+128, xx:xx+128] = r if np.isscalar(r) else r
         if e is not None: E[yy:yy+128, xx:xx+128] = e
+    F[512:516, :, 3] = 0; F[-6:, :, 3] = 0  # Kachelrand: Karten am oberen Bildrand sonst mit Saum
     save(MB+'_f.png', F); save(MB+'_n.png', N); save(MB+'_r.png', R); save(MB+'_e.png', E)
     json.dump({'texture': 'ha-040_furniture_v2_f.png', 'normal': 'ha-040_furniture_v2_n.png', 'roughness': 'ha-040_furniture_v2_r.png', 'emissive': 'ha-040_furniture_v2_e.png', 'uv': '[left,top,right,bottom], V down', 'regions': {**{k: [round(v, 5) for v in r] for k, r in R_.items()}, **{'CARD_'+k: list(r) for k, r in CELL.items()}}}, open(path('hafenstadt/HA-040/ha-040_furniture_v2.json'), 'w'), indent=1)
 # ---------------------------------------------------------------- Helfer
@@ -68,8 +69,8 @@ def pot(m, d, R=.24, H=.42, c=(0, 0, 0), r=TERRA, soil=True):
     p = [(R*.62, 0), (R*.70, .03*H), (R*.88, .30*H), (R*.97, .58*H), (R*.92, .80*H), (R*.90, .86*H), (R*1.08, .88*H), (R*1.10, .99*H), (R*.98, H), (R*.92, .93*H)] if d == 0 else ([(R*.62, 0), (R*.97, .55*H), (R*.9, .86*H), (R*1.08, .9*H), (R*.98, H)] if d == 1 else [(R*.62, 0), (R*1.02, H)]); n = (18, 9, 5)[d]
     m.lathe(p, n, r, c, C=None)
     if soil: m.lathe([(R*.95, H*(.93 if d == 0 else .98)), (.001, H*(.95 if d == 0 else 1.0))], n if d else 12, SOIL, c, C=G(.8))
-def torus(m, c, R, r, n, k, reg, C=None, ax='y', vm=.4, a0=0, a1=2*np.pi, dy=0.):
-    a = np.linspace(a0, a1, n+1); P = np.c_[np.cos(a)*R, np.linspace(0, dy, n+1), np.sin(a)*R]; P = P if ax == 'y' else (P[:, [0, 2, 1]] if ax == 'z' else P[:, [1, 0, 2]]); m.tube(P+V(*c), r, k, reg, vm=vm, C=C)
+def torus(m, c, R, r, n, k, reg, C=None, ax='y', vm=.4, a0=0, a1=2*np.pi, dy=0., mat=0):
+    a = np.linspace(a0, a1, n+1); P = np.c_[np.cos(a)*R, np.linspace(0, dy, n+1), np.sin(a)*R]; P = P if ax == 'y' else (P[:, [0, 2, 1]] if ax == 'z' else P[:, [1, 0, 2]]); m.tube(P+V(*c), r, k, reg, vm=vm, C=C, mat=mat)
 # ---------------------------------------------------------------- Teile
 def ha040(d, k):
     m = Mesh(); cell, top, n, s = [('oleander', .82, (46, 15, 2), .62), ('geranium', .62, (42, 14, 2), .42), ('lavender', .60, (36, 14, 2), .60)][k]; pot(m, d)
@@ -126,7 +127,7 @@ def ha043(d, k):
         for i in range(nb): t = (i+.5)/nb; y = .56+t*.32; z = -.20-.085*t; m.box((0, y, z), (L, .32/nb-(.018 if d < 2 else 0), .026), WOODL, 1.8, bv, R=RX(-15), uvrot=True, C=G([.93, 1, .88, .97][i]), skip='' if d == 0 else 'xX')
     for x in ((-.72, .72) if d else (-.72, .72)):
         n = (4, 3, 3)[d]; r = .016
-        if d == 2: m.box((x, .21, 0), (.04, .42, .34), IRONB, 1, skip='yYzZ' if k == 0 else 'yYz'); continue
+        if d == 2: m.box((x, .21, 0), (.04, .42, .34), IRONB, 1, skip='yY' if k else 'yYz'); continue
         f = lambda q, w=r: m.tube(np.array([(x, y, z) for z, y in q]), w, n, IRONB, vm=.6)
         arc = lambda *c: [tuple(p) for p in catmull(c, (2, 1)[d])]
         f(arc((.24, .0), (.17, .10), (.20, .28), (.18, .405))); 
@@ -152,7 +153,7 @@ def ha044(d, k):
             wallbox(m, -x, x, 0, H-.08, -z, z, d, 1, 'yY'); 
             for s in (-1, 1): caps_(m, -W/2, W/2, H-.08, s*(D/2-T/2)-T/2, s*(D/2-T/2)+T/2, d, th=.08, ov=0, skip='y' if d else ''); caps_(m, -(D/2-T), D/2-T, H-.08, s*(W/2-T/2)-T/2, s*(W/2-T/2)+T/2, d, th=.08, ov=0, axis='z', skip='yzZ' if d else '')
             p.quad((-x, H-.05, z), (x, H-.05, z), (x, H-.05, -z), (-x, H-.05, -z), SOIL, mat=2)
-        n = {0: (84, 26, 2), 2: (90, 40, 4)}[k][d]
+        n = {0: (84, 26, 2), 2: (71, 36, 4)}[k][d]
         for i in range(n):
             u = (i+.5)/n-.5; w = (i % 3-1)*.18 if d < 2 else 0; cell = ('lavender', 'rosemary')[int((u+.5)*(3 if k == 0 else 6)) % 2]; a = rng.uniform(0, np.pi) if d < 2 else 0; s = rng.uniform(.50, .68) if d < 2 else .62; card(p, (u*(W-2*T-.25), H-.07, w*(D-2*T)*1.1), (rng.normal(0, .15), 1, rng.normal(0, .15)+w), (np.cos(a), 0, np.sin(a)), s*1.0 if d < 2 else W/n*1.0, s, cell, V(u*W, H-.5, 0), C=G(rng.uniform(.84, 1)), flip=i % 2)
     else:
@@ -164,7 +165,7 @@ def ha044(d, k):
                 a0, a1 = 2*np.pi*i/(n//2 if d == 0 else n), 2*np.pi*(i+1)/(n//2 if d == 0 else n); g = .0015 if d == 0 else 0; t = np.linspace(a0+g, a1-g, 3 if d == 0 else 2); r0, r1 = 1.2, 1.5; pr = [(r1, .52), (r1, .588), (r1-.014, .6), (r0+.014, .6), (r0, .588), (r0, .52)] if d == 0 else [(r1, .52), (r1, .6), (r0, .6)]
                 P = np.array([[(np.sin(q)*r, y, np.cos(q)*r) for q in t] for r, y in pr]); L_ = np.linspace(0, 1, len(pr)); U = np.array([[(lerp(STONE[0], STONE[2], .1+.5*j), lerp(STONE[3], STONE[1], v)) for j in range(len(t))] for v in L_]); m.grid(P, U, mat=1, C=G([1, .94, .97, .9][i % 4]), crease=30)
         a = np.linspace(0, 2*np.pi, n+1)[:-1]; rr = 1.25 if d < 2 else 1.46; hh = .55 if d < 2 else .6; m2 = p; m2.add(np.r_[np.c_[np.sin(a)*rr, np.full(n, hh), np.cos(a)*rr], [(0, hh, 0)]], [[i, (i+1) % n, n] for i in range(n)], np.r_[np.c_[.5+.5*np.sin(a), .5+.5*np.cos(a)]*[SOIL[2]-SOIL[0], SOIL[3]-SOIL[1]]+SOIL[:2], [(SOIL[0]/2+SOIL[2]/2, SOIL[1]/2+SOIL[3]/2)]], mat=2)
-        N = (124, 40, 5)[d]
+        N = (121, 40, 5)[d]
         for i in range(N): a = i*2*np.pi/N+rng.normal(0, .05); r = (1.08, .92, .74)[i % 3] if d < 2 else .95; s = rng.uniform(.48, .62); b = a+rng.uniform(-.7, .7) if d < 2 else a; card(p, (np.sin(a)*r, .53, np.cos(a)*r), (np.sin(a)*.25, 1, np.cos(a)*.25), (np.cos(b), 0, -np.sin(b)), s if d < 2 else 1.0, s, ('lavender', 'rosemary')[(i//4) % 2], V(np.sin(a)*r*.7, .1, np.cos(a)*r*.7), C=G(rng.uniform(.84, 1)), flip=i % 2)
     for q in p.parts: q['mat'] = 2
     return {'bed': (m, (0, 0, 0)), 'plants': (p, (0, 0, 0))}
@@ -232,14 +233,14 @@ def ha048(d, k):
     if k == 0:  # Menuetafel
         for s in (1, -1):
             R = RY(0 if s > 0 else 180); q = Mesh(); T_ = RX(-12); g = Mesh(); 
-            if d == 2: g.box((0, .5, 0), (.62, 1.0, .03), BOARD, 1.2, skip='zyxXY')
+            if d == 2: g.box((0, .5, 0), (.62, 1.0, .03), BOARD, 1.2, skip='yY')
             else:
                 g.box((0, .58, 0), (.54, .80, .015), BOARD, 1.0, skip='yYxX' if d == 0 else 'yYxXz'); [g.box((x*.29, .5, 0), (.045, 1.0, .035), WOODL, 1, bv, skip='' if d == 0 else 'yYz') for x in (-1, 1)]; [g.box((0, y, 0), (.54, .045, .032), WOODL, 1, bv, skip='xX' if d == 0 else 'xXyz') for y in (.17, .98)]
             m.join(Mesh().join(g, T_, (0, 0, .24)), R)
         if d == 0: [m.tube([(x*.27, .28, .16), (x*.27, .28, -.16)], .005, 3, BRASSF) for x in (-1, 1)]
     elif k == 1:  # Pflanzkuebel als Trennwand
         W, T, H = 1.5, .36, .52
-        if d == 2: m.box((0, H/2, 0), (W, H, T), WOODD, 1.5, skip='yYxX'); card(m, (0, H-.05, 0), (0, 1, 0), (1, 0, 0), 1.5, .8, 'bush'); card(m, (0, H-.05, 0), (0, 1, 0), (0, 0, 1), .6, .8, 'bush') if False else 0; return m
+        if d == 2: m.box((0, H/2, 0), (W, H, T), WOODD, 1.5, skip='yY'); card(m, (0, H-.05, 0), (0, 1, 0), (1, 0, 0), 1.5, .8, 'bush'); card(m, (0, H-.05, 0), (0, 1, 0), (0, 0, 1), .6, .8, 'bush') if False else 0; return m
         ns = 4 if d == 0 else 1
         if d == 0:
             m.box((0, H/2-.03, 0), (W-.03, H-.07, T-.02), WOODD, 1.5, skip='yY', C=G(.35))
@@ -257,7 +258,7 @@ def ha048(d, k):
     else:  # Servierwagen
         W, T = .8, .45
         for y in ((.32, .80) if d < 2 else (.78,)): m.box((0, y, 0), (W, .028, T), WOODL, 1, bv if y > .5 else 0, skip='' if d == 0 else 'y')
-        if d == 2: m.box((0, .4, 0), (W-.06, .75, T-.06), WOODD, 1, skip='yYxX', C=G(.7)); return m
+        if d == 2: m.box((0, .4, 0), (W-.06, .75, T-.06), WOODD, 1, skip='yYz', C=G(.7)); return m
         for x in (-1, 1):
             for z in (-1, 1): m.tube([(x*.37, .08, z*.2), (x*.37, .92 if x < 0 else .82, z*.2)], .013, 5 if d == 0 else 3, BRASSF, vm=.6)
             if d == 0: [m.lathe([(0, -.014), (.05, -.012), (.05, .012), (0, .014)], 6, IRONB) and m.parts[-1].update(P=m.parts[-1]['P']@RX(90).T+(x*.37, .05, z*.2)) for z in (-1, 1)]

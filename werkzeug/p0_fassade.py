@@ -250,14 +250,14 @@ def eave(d):
     n = 6
     if d == 1:
         x = np.linspace(-w, w, n*2+1); h = np.where(np.arange(n*2+1) % 2, .1, .03); P = np.stack([np.c_[x, .16+D*s+h, np.zeros(len(x))], np.c_[x, .13+h, np.full(len(x), D)]]); U = np.stack([np.c_[np.linspace(.02, .77, len(x)), np.full(len(x), v)] for v in (.02, .25)]); m.grid(P, U, flip=True, mat=1, crease=70)
-        m.b(-w, 0, 0, w, .13, .2, IVORY, 1.6, skip='zxX'); m.quad((-w, .13, .2), (w, .13, .2), (w, .14, D), (-w, .14, D), STONE, C=G(.6)); m.b(-w, .06, D-.0, w, .13, D+.08, IRON, 1.5, skip='zxX'); return m
+        m.b(-w, 0, 0, w, .13, .2, IVORY, 1.6, skip='zxX'); m.quad((-w, .13, .2), (w, .13, .2), (w, .14, D), (-w, .14, D), STONE, C=G(.6)); m.b(-w, .06, D-.0, w, .175, D+.08, IRON, 1.5, skip='zxX'); return m
     for i in range(n):
         x = -w+(i+.5)*2*w/n; barrel(m, x, .13, D, .13+D*s, 0, .092, .075, d, i); 
         xc = -w+i*2*w/n
         barrel(m, xc+.0, .145, D-.03, .145+(D-.03)*s, 0, .07, .062, d, i+9, 3, False, False) if False else m.quad((x-.125, .125, D-.02), (x+.125, .125, D-.02), (x+.125, .125+(D-.02)*s, 0), (x-.125, .125+(D-.02)*s, 0), tileuv(i+3), C=G(.55), mat=1)
     m.b(-w, 0, 0, w, .07, .16, IVORY, 1.6, skip='zxX'); m.b(-w, .07, 0, w, .13, .24, IVORY, 1.6, skip='zxX'); m.quad((-w, .118, .24), (w, .118, .24), (w, .118, D-.02), (-w, .118, D-.02), TIMBER, C=G(.7))
     a = np.linspace(np.pi*.5, np.pi*1.5, 6)+np.pi/2; g0 = lambda x, r: np.stack([np.full(6, x), .115+r*np.cos(a)*1., D+.05+r*np.sin(a)], 1)
-    m.grid(np.stack([g0(-w, .06), g0(w, .06)]), np.stack([np.stack([np.full(6, u), np.linspace(IRON[1], IRON[3], 6)], 1) for u in (IRON[0], IRON[2])]), flip=True, crease=70, mat=0); m.grid(np.stack([g0(-w, .053), g0(w, .053)]), np.stack([np.stack([np.full(6, u), np.linspace(IRON[1], IRON[3], 6)], 1) for u in (IRON[0], IRON[2])]), crease=70, mat=0, C=G(.6))
+    m.grid(np.stack([g0(-w, .06), g0(w, .06)]), np.stack([np.stack([np.full(6, u), np.linspace(IRON[1], IRON[3], 6)], 1) for u in (IRON[0], IRON[2])]), crease=70, mat=0); m.grid(np.stack([g0(-w, .053), g0(w, .053)]), np.stack([np.stack([np.full(6, u), np.linspace(IRON[1], IRON[3], 6)], 1) for u in (IRON[0], IRON[2])]), flip=True, crease=70, mat=0, C=G(.6))
     for x in (-.375, .375): m.b(x-.012, .04, D-.02, x+.012, .13, D+.125, IRON, .6, C=G(.8)) if False else None
     return m
 def verge(d):

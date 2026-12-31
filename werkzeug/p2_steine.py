@@ -33,12 +33,12 @@ def ge022():
         r = np.random.default_rng(220+v); L = [(V(np.cos(i*2.4)*R*np.sqrt(r.random()), .0, np.sin(i*2.4)*R*np.sqrt(r.random())), lerp(lo, hi, (1-i/n)**1.4), np.random.default_rng(i+v*30)) for i in range(n)]; L = [(p+V(0, s*.32, 0), s, q) for p, s, q in L]
         emit('GE-022', f'pebbles_{"abcd"[v]}', 1, lambda d: (lambda m: (budgetsteine(m, L, b[d], d, m=1.2), m)[1])(Mesh()), ROCK, b)
 def st046():
-    M = {0: ROCK[0], 1: GR('fine')}; b = (800, 200, 40)
+    M = {0: ROCK[0], 1: {**GR('fine'), 'double': True}}; b = (800, 200, 40)
     for v in range(2):
         r0 = np.random.default_rng(460+v); ty = lambda z: .22*np.sin(z*1.25663706)*(1 if True else 0); dr = lambda z: (-.42*ss(-.15, .15, z) if v else 0)
         hb = lambda x, z: np.maximum(-.34+.34*np.abs(x-ty(z))**1.9, -.33)*1.0+.0
         L = []
-        for i in range(120): s = -1 if i % 4 < 2 else 1; z = r0.uniform(-2.35, 2.35); edge = i % 2 != 0; x = ty(z)+(s*r0.uniform(.42, .92) if edge else r0.uniform(-.4, .4)); q = (r0.uniform(.09, .24) if edge else r0.uniform(.04, .11)); L.append((V(x, float(hb(x, z))+dr(z)+q*.30, z), q, np.random.default_rng(i+v*200)))
+        for i in range(120): s = -1 if i % 4 < 2 else 1; z = r0.uniform(-2.35, 2.35); edge = i % 2 != 0; x = np.clip(ty(z)+(s*r0.uniform(.42, .92) if edge else r0.uniform(-.4, .4)), -.9, .9); q = (r0.uniform(.09, .24) if edge else r0.uniform(.04, .11)); L.append((V(x, float(hb(x, z))+dr(z)+q*.30, z), q, np.random.default_rng(i+v*200)))
         if v: L += [(V(x, -.36-.06*abs(x), r0.uniform(.02, .16)), r0.uniform(.20, .28), np.random.default_rng(900+j)) for j, x in enumerate(np.linspace(-.7, .7, 5))]
         def f(d):
             m = Mesh(); nx, nz = ((8, 8 if v == 0 else 9), (4, 4), (2, 2))[d]; X = np.linspace(-1, 1, nx+1); Z = np.linspace(-2.5, 2.5, nz+1); Z = np.r_[-2.5, -1.8, -1.1, -.5, -.15, .15, .6, 1.2, 1.8, 2.5] if v and d == 0 else (np.array([-2.5, -.3, .2, 1.2, 2.5]) if v and d == 1 else (np.array([-2.5, 0, 2.5]) if v else Z)); P = np.array([[(x, hb(x, z)*(1 if abs(x) < .99 else 1)+dr(z)+(.03*noise3(np.array([[x*3, z*2, 1.]]), 5)[0] if 0 < abs(z) < 2.4 and abs(x) < .95 else 0), -z) for x in X] for z in Z]); P[..., 2] *= -1; P = P[::-1]; w = np.array([[lerp(.45, 1, ss(-.20, .08, hb(x, z))) for x in X] for z in Z[::-1]]); m.grid(P, P[..., [0, 2]]/2, mat=1, C=(w.reshape(-1, 1)*np.array([1, .97, .92])), crease=80); budgetsteine(m, L, b[d], min(d, 1), rund=.8, flat=.62, tn=.92)
