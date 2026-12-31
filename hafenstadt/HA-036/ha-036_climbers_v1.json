@@ -1,0 +1,88 @@
+{
+ "texture": "ha-036_climbers_v1_f.png",
+ "colorSpace": "sRGB",
+ "normal": "ha-036_climbers_v1_n.png",
+ "normalSpace": "tangent, linear OpenGL +Y",
+ "alphaMode": "MASK",
+ "alphaCutoff": 0.5,
+ "doubleSided": true,
+ "roughness": 0.8,
+ "metallic": 0,
+ "origin": "top-left; U right, V down; Three.js flipY=false; uv=[left,top,right,bottom]",
+ "pivotLocal": "normalized within card, at stem",
+ "paddingPixelsMin": 16,
+ "cards": [
+  {
+   "name": "ivy-dense",
+   "uv": [
+    0.0,
+    0.0,
+    0.25,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.996
+   ],
+   "coverage": 0.803,
+   "cardSizeMeters": [
+    0.755,
+    3.02
+   ]
+  },
+  {
+   "name": "vine-green",
+   "uv": [
+    0.25,
+    0.0,
+    0.5,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.996
+   ],
+   "coverage": 0.8389,
+   "cardSizeMeters": [
+    0.755,
+    3.02
+   ]
+  },
+  {
+   "name": "ivy-low",
+   "uv": [
+    0.5,
+    0.0,
+    0.75,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.996
+   ],
+   "coverage": 0.5562,
+   "cardSizeMeters": [
+    0.755,
+    3.02
+   ]
+  },
+  {
+   "name": "vine-autumn",
+   "uv": [
+    0.75,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.996
+   ],
+   "coverage": 0.8773,
+   "cardSizeMeters": [
+    0.755,
+    3.02
+   ]
+  }
+ ]
+}

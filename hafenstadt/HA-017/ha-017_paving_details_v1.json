@@ -1,0 +1,65 @@
+{
+ "texture": "ha-017_paving_details_v1_f.png",
+ "normal": "ha-017_paving_details_v1_n.png",
+ "roughness": "ha-017_paving_details_v1_r.png",
+ "alphaMode": "MASK",
+ "alphaCutoff": 0.5,
+ "fields": [
+  {
+   "name": "palm_ring",
+   "uv": [
+    0.0,
+    0.0,
+    0.5,
+    0.5
+   ],
+   "sizeMeters": [
+    2,
+    2
+   ],
+   "repeat": false
+  },
+  {
+   "name": "tree_grate",
+   "uv": [
+    0.5,
+    0.0,
+    1.0,
+    0.5
+   ],
+   "sizeMeters": [
+    1.6,
+    1.6
+   ],
+   "repeat": false
+  },
+  {
+   "name": "manhole",
+   "uv": [
+    0.0,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "sizeMeters": [
+    0.7,
+    0.7
+   ],
+   "repeat": false
+  },
+  {
+   "name": "gutter",
+   "uv": [
+    0.5,
+    0.5,
+    1.0,
+    1.0
+   ],
+   "sizeMeters": [
+    0.8,
+    0.8
+   ],
+   "repeat": true
+  }
+ ]
+}

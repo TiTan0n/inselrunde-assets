@@ -1,0 +1,52 @@
+{
+ "texture": "ha-035_cypress_v1_f.png",
+ "colorSpace": "sRGB",
+ "normal": "ha-035_cypress_v1_n.png",
+ "normalSpace": "tangent, linear OpenGL +Y",
+ "alphaMode": "MASK",
+ "alphaCutoff": 0.5,
+ "doubleSided": true,
+ "roughness": 0.85,
+ "metallic": 0,
+ "origin": "top-left; U right, V down; Three.js flipY=false; uv=[left,top,right,bottom]",
+ "pivotLocal": "normalized within card, at stem",
+ "paddingPixelsMin": 16,
+ "cards": [
+  {
+   "name": "cypress",
+   "uv": [
+    0.0,
+    0.0,
+    0.5,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.99
+   ],
+   "coverage": 0.4537,
+   "cardSizeMeters": [
+    0.5038,
+    1.0607
+   ]
+  },
+  {
+   "name": "cypress",
+   "uv": [
+    0.5,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.99
+   ],
+   "coverage": 0.4035,
+   "cardSizeMeters": [
+    0.5548,
+    1.168
+   ]
+  }
+ ]
+}

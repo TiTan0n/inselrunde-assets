@@ -1,0 +1,88 @@
+{
+ "texture": "he-020_fronds_v1_f.png",
+ "colorSpace": "sRGB",
+ "normal": "he-020_fronds_v1_n.png",
+ "normalSpace": "tangent, linear OpenGL +Y",
+ "alphaMode": "MASK",
+ "alphaCutoff": 0.5,
+ "doubleSided": true,
+ "roughness": 0.8,
+ "metallic": 0,
+ "origin": "top-left; U right, V down; Three.js flipY=false; uv=[left,top,right,bottom]",
+ "pivotLocal": "normalized within card, at stem",
+ "paddingPixelsMin": 16,
+ "cards": [
+  {
+   "name": "green",
+   "uv": [
+    0.0,
+    0.0,
+    0.25,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.988
+   ],
+   "coverage": 0.3763,
+   "cardSizeMeters": [
+    0.4347,
+    1.049
+   ]
+  },
+  {
+   "name": "yellow-green",
+   "uv": [
+    0.25,
+    0.0,
+    0.5,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.988
+   ],
+   "coverage": 0.3742,
+   "cardSizeMeters": [
+    0.4384,
+    1.049
+   ]
+  },
+  {
+   "name": "autumn-brown",
+   "uv": [
+    0.5,
+    0.0,
+    0.75,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.988
+   ],
+   "coverage": 0.3655,
+   "cardSizeMeters": [
+    0.4492,
+    1.049
+   ]
+  },
+  {
+   "name": "young",
+   "uv": [
+    0.75,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.988
+   ],
+   "coverage": 0.3223,
+   "cardSizeMeters": [
+    0.3919,
+    1.049
+   ]
+  }
+ ]
+}

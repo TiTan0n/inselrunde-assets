@@ -1,0 +1,86 @@
+{
+ "texture": "he-025_heath_v1_f.png",
+ "colorSpace": "sRGB",
+ "alphaMode": "MASK",
+ "alphaCutoff": 0.5,
+ "doubleSided": true,
+ "roughness": 0.8,
+ "metallic": 0,
+ "origin": "top-left; U right, V down; Three.js flipY=false; uv=[left,top,right,bottom]",
+ "pivotLocal": "normalized within card, at stem",
+ "paddingPixelsMin": 16,
+ "cards": [
+  {
+   "name": "heather-violet",
+   "uv": [
+    0.0,
+    0.0,
+    0.25,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.1626,
+   "cardSizeMeters": [
+    0.7616,
+    0.8017
+   ]
+  },
+  {
+   "name": "heather-pink",
+   "uv": [
+    0.25,
+    0.0,
+    0.5,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.1654,
+   "cardSizeMeters": [
+    0.7315,
+    0.77
+   ]
+  },
+  {
+   "name": "bilberry-red",
+   "uv": [
+    0.5,
+    0.0,
+    0.75,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.178,
+   "cardSizeMeters": [
+    0.8205,
+    0.8637
+   ]
+  },
+  {
+   "name": "bilberry-mixed",
+   "uv": [
+    0.75,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.1636,
+   "cardSizeMeters": [
+    0.814,
+    0.8568
+   ]
+  }
+ ]
+}

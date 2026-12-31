@@ -1,0 +1,88 @@
+{
+ "texture": "he-021_shrubs_v1_f.png",
+ "colorSpace": "sRGB",
+ "normal": "he-021_shrubs_v1_n.png",
+ "normalSpace": "tangent, linear OpenGL +Y",
+ "alphaMode": "MASK",
+ "alphaCutoff": 0.5,
+ "doubleSided": true,
+ "roughness": 0.8,
+ "metallic": 0,
+ "origin": "top-left; U right, V down; Three.js flipY=false; uv=[left,top,right,bottom]",
+ "pivotLocal": "normalized within card, at stem",
+ "paddingPixelsMin": 16,
+ "cards": [
+  {
+   "name": "dogwood-red",
+   "uv": [
+    0.0,
+    0.0,
+    0.25,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.2264,
+   "cardSizeMeters": [
+    0.914,
+    1.9242
+   ]
+  },
+  {
+   "name": "bilberry",
+   "uv": [
+    0.25,
+    0.0,
+    0.5,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.1976,
+   "cardSizeMeters": [
+    0.9296,
+    1.957
+   ]
+  },
+  {
+   "name": "maple-young",
+   "uv": [
+    0.5,
+    0.0,
+    0.75,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.2188,
+   "cardSizeMeters": [
+    0.981,
+    2.0652
+   ]
+  },
+  {
+   "name": "hazel-orange",
+   "uv": [
+    0.75,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.1908,
+   "cardSizeMeters": [
+    1.0039,
+    2.1135
+   ]
+  }
+ ]
+}

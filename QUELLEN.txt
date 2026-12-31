@@ -92,3 +92,98 @@ HE-011 | Ahorn | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex un
 HE-012 | Birke | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
 HE-013 | Buche | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
 GE-010 | Fichte | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-001 | Laub-Atlas Herbst | v3 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+GE-011 | Fernbilder der Bäume | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+GE-012 | Gras-Atlas | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-001 | Fernes Bergpanorama | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-002 | Kalkfels-Kachel | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-003 | Felswand-Stücke | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-004 | Felsbrocken alpin | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-005 | Große Felstürme und Grate | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-001 | Fenster mit offenen Holzläden | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-002 | Fenster mit geschlossenen Läden | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-003 | Balkon mit Eisengeländer | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-004 | Balkontür | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-005 | Haustür mit Steinrahmen | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-006 | Rundbogen-Durchgang | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-007 | Ladenfront mit Glas | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-008 | Markise | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-009 | Dachrand mit Ziegelreihe | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-010 | Dachfirst und Gratziegel | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-011 | Schornstein | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-016 | Bordstein und Randstein | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-021 | Hafenmauer | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-023 | Kaimauer zum Wasser | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-006 | Geröllfeld | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-007 | Schutt- und Schotterboden | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-008 | Alpenwiese | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-020 | Latschenkiefer | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-021 | Alpenblumen-Atlas | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-030 | Leitplanke | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-031 | Leitpfosten | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-032 | Stützmauer Naturstein | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-030 | Olivenbaum | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-031 | Schirmpinie | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-032 | Zitrusbaum im Topf | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-033 | Bougainvillea | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-034 | Junger Platanen-Straßenbaum | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-040 | Terrakottatopf mit Oleander | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-041 | Blumenkasten | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-042 | Laterne im alten Stil | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-043 | Holzbank | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-044 | Steinernes Hochbeet | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-045 | Café-Tisch mit 2 Stühlen | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-046 | Sonnenschirm | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-047 | Hafenpoller | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-060 | Boote | v2 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-020 | Farn | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-021 | Rotes Unterholz | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-022 | Waldboden mit Laub | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-023 | Herbstwiese | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-024 | Laub am Straßenrand | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-030 | Moosige Waldsteine | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-031 | Baumstumpf und liegender Stamm | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+GE-020 | Asphalt-Details | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+GE-021 | Straßenbankett | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+GE-022 | Kleine Steine und Kies | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+GE-023 | Niedriger grüner Busch | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+GE-024 | Vogelschwarm und Einzelvögel | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-040 | Schneefelder | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-041 | Lärche | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-042 | Kehrentafel und Passschild | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-043 | Berghütte | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-044 | Weidezaun aus Holz | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-045 | Weidetiere | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-046 | Bergbach | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-017 | Baumscheibe und Pflasterdetails | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-018 | Holzsteg | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-024 | Uferfelsen | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-035 | Zypresse | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-036 | Kletterpflanzen an der Wand | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-037 | Agave und Aloe | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-048 | Restaurant-Details | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-049 | Stadtmöbel klein | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-050 | Lichterkette | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-051 | Fassadendetails | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-052 | Dachgaube und Dachterrasse | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-061 | Hafendetails | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-014 | Junge Bäume | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-015 | Toter Baum | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-025 | Heidekraut und Heidelbeere | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-026 | Moos-Kachel | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-027 | Laubhaufen | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-028 | Wurzeln am Stammfuß | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-032 | Reh und Hirsch | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+GE-030 | Fallende Blätter und Pollen | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+GE-031 | Schmetterlinge | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-050 | Kapelle am Pass | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-051 | Steinmännchen und Wanderweg | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-052 | Murmeltier und Gämse | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-053 | Marktstand | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-054 | Brunnen | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-055 | Abgestellte Fahrzeuge | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-062 | Leuchtturm an der Mole | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-063 | Katze und Möwe sitzend | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-029 | Pilzgruppe | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-033 | Holzstapel und Hochsitz | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-034 | Eichhörnchen und Fuchs | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
