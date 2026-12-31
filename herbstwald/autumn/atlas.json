@@ -1,0 +1,160 @@
+{
+  "texture": "basecolor.png",
+  "colorSpace": "sRGB",
+  "normal": "normal.png",
+  "normalSpace": "tangent, linear OpenGL +Y",
+  "alphaMode": "MASK",
+  "alphaCutoff": 0.5,
+  "doubleSided": true,
+  "roughness": 0.8,
+  "metallic": 0,
+  "origin": "top-left; U right, V down; Three.js flipY=false; uv=[left,top,right,bottom]",
+  "pivotLocal": "normalized within card, at stem",
+  "paddingPixelsMin": 16,
+  "cards": [
+    {
+      "name": "oak",
+      "uv": [
+        0.0,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "pivotLocal": [
+        0.53269,
+        0.97763
+      ],
+      "coverage": 0.2945,
+      "cardSizeMeters": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "name": "maple",
+      "uv": [
+        0.25,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "pivotLocal": [
+        0.23317,
+        0.97576
+      ],
+      "coverage": 0.4238,
+      "cardSizeMeters": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "name": "maple",
+      "uv": [
+        0.5,
+        0.0,
+        0.75,
+        0.5
+      ],
+      "pivotLocal": [
+        0.61639,
+        0.9784
+      ],
+      "coverage": 0.3004,
+      "cardSizeMeters": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "name": "birch",
+      "uv": [
+        0.75,
+        0.0,
+        1.0,
+        0.5
+      ],
+      "pivotLocal": [
+        0.55111,
+        0.9779
+      ],
+      "coverage": 0.3519,
+      "cardSizeMeters": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "name": "birch",
+      "uv": [
+        0.0,
+        0.5,
+        0.25,
+        1.0
+      ],
+      "pivotLocal": [
+        0.3894,
+        0.97821
+      ],
+      "coverage": 0.2606,
+      "cardSizeMeters": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "name": "beech",
+      "uv": [
+        0.25,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "pivotLocal": [
+        0.63231,
+        0.97619
+      ],
+      "coverage": 0.3233,
+      "cardSizeMeters": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "name": "beech",
+      "uv": [
+        0.5,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "pivotLocal": [
+        0.33353,
+        0.97786
+      ],
+      "coverage": 0.3016,
+      "cardSizeMeters": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "name": "beech",
+      "uv": [
+        0.75,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "pivotLocal": [
+        0.55913,
+        0.97846
+      ],
+      "coverage": 0.2731,
+      "cardSizeMeters": [
+        0.5,
+        1.0
+      ]
+    }
+  ]
+}
