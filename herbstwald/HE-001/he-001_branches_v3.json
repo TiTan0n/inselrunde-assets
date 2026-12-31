@@ -1,0 +1,160 @@
+{
+ "texture": "he-001_branches_v3_f.png",
+ "colorSpace": "sRGB",
+ "normal": "he-001_branches_v3_n.png",
+ "normalSpace": "tangent, linear OpenGL +Y",
+ "alphaMode": "MASK",
+ "alphaCutoff": 0.5,
+ "doubleSided": true,
+ "roughness": 0.8,
+ "metallic": 0,
+ "origin": "top-left; U right, V down; Three.js flipY=false; uv=[left,top,right,bottom]",
+ "pivotLocal": "normalized within card, at stem",
+ "paddingPixelsMin": 16,
+ "cards": [
+  {
+   "name": "oak-gold",
+   "uv": [
+    0.0,
+    0.0,
+    0.25,
+    0.5
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.2634,
+   "cardSizeMeters": [
+    1.0229,
+    2.0457
+   ]
+  },
+  {
+   "name": "maple-orange",
+   "uv": [
+    0.25,
+    0.0,
+    0.5,
+    0.5
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.1377,
+   "cardSizeMeters": [
+    1.2759,
+    2.5518
+   ]
+  },
+  {
+   "name": "oak-brown-green",
+   "uv": [
+    0.5,
+    0.0,
+    0.75,
+    0.5
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.2259,
+   "cardSizeMeters": [
+    1.0437,
+    2.0874
+   ]
+  },
+  {
+   "name": "birch",
+   "uv": [
+    0.75,
+    0.0,
+    1.0,
+    0.5
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.2797,
+   "cardSizeMeters": [
+    0.7797,
+    1.5594
+   ]
+  },
+  {
+   "name": "birch",
+   "uv": [
+    0.0,
+    0.5,
+    0.25,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.201,
+   "cardSizeMeters": [
+    0.9286,
+    1.8571
+   ]
+  },
+  {
+   "name": "beech",
+   "uv": [
+    0.25,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.2803,
+   "cardSizeMeters": [
+    0.8274,
+    1.6547
+   ]
+  },
+  {
+   "name": "beech",
+   "uv": [
+    0.5,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.2552,
+   "cardSizeMeters": [
+    0.8741,
+    1.7482
+   ]
+  },
+  {
+   "name": "green-yellow",
+   "uv": [
+    0.75,
+    0.5,
+    1.0,
+    1.0
+   ],
+   "pivotLocal": [
+    0.5,
+    0.976
+   ],
+   "coverage": 0.2664,
+   "cardSizeMeters": [
+    0.9176,
+    1.8352
+   ]
+  }
+ ]
+}
