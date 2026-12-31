@@ -1,0 +1,3698 @@
+{
+  "schema": "inselrunde-asset-requests",
+  "version": "1.0.0",
+  "stand": "2026-12-31",
+  "three": "r160",
+  "bezug": {
+    "assetRepositoryCommit": "037b5edf62e8aa429182c9bbc830575c0638a57a",
+    "spielBranch": "visual-v3",
+    "spielCommit": "28f6aa0",
+    "imSpielGeprueftBis": "b145ac7"
+  },
+  "hinweise": [
+    "Die Asset-IDs sind stabil und werden nicht neu vergeben.",
+    "Bei Widerspruch gilt der Änderungswunsch vor der ursprünglichen Beschreibung.",
+    "Dreieckszahlen und Texturgrößen sind geschätzte Obergrenzen und noch nicht je Asset im Spiel gemessen.",
+    "Der Liefer- und Prüfstand steht verbindlich in ASSET-MANIFEST.json. \"bestand\" ist nur eine Momentaufnahme.",
+    "\"erstimport\" nennt ältere Manifest-Einträge, die auf die ID passen. Sie sind oft unvollständig, bitte vor einer Neuproduktion prüfen."
+  ],
+  "felder": {
+    "benoetigt": "Assets, deren Textur, Material oder Karten dieses Asset verwendet",
+    "verwandt": "Assets, die daneben stehen oder zusammenpassen müssen",
+    "maxDreieckeJeLod": "Obergrenze je Variante in der Reihenfolge LOD0, LOD1, LOD2, null bei Texturen",
+    "herkunft": "ALT-n = Nummer n der ersten Wunschliste, NEU = neu hinzugekommen"
+  },
+  "allgemeineRegeln": [
+    "Spiel: Browser, Three.js r160, WebGL 2. Stil semi-realistisch, leicht stilisiert. Kein Fotorealismus, kein klotziges Low-Poly.",
+    "Maßstab 1 Einheit = 1 Meter, Y oben, Vorderseite +Z, Ursprung unten Mitte, Transformationen angewendet. Abweichungen stehen beim Asset.",
+    "3D: GLB (glTF 2.0) ohne Draco/Meshopt, je LOD eine Datei: id_name_v1_lod0.glb, _lod1, _lod2. Gleicher Ursprung und Umriss auf allen Stufen.",
+    "Dreiecke sind Obergrenzen je Variante in der Reihenfolge LOD0 / LOD1 / LOD2.",
+    "Texturen: PNG, Zweierpotenzen. Farbe sRGB, Normal OpenGL (Y+), Rauheit als Graustufen linear, Alpha im Farbbild. Metall nur, wo genannt.",
+    "Maps-Kürzel: F = Farbe, N = Normal, R = Rauheit, A = Alpha, E = Leuchtmaske.",
+    "Kein eingebackenes Sonnenlicht, keine Schlagschatten, keine Schrift, Logos, Wasserzeichen.",
+    "Alpha-Karten: Blattfarbe unter durchsichtigen Pixeln fortsetzen, mindestens 16 px Abstand zwischen Feldern.",
+    "Kacheln: nahtlos in beide Richtungen, ohne auffällige Einzelmotive.",
+    "Höchstens 2 Materialien je Modell. Assets derselben Gruppe teilen sich den genannten Atlas.",
+    "Rechte: nur selbst Erzeugtes oder CC0, je Asset eine Zeile in QUELLEN.txt. Das Repository ist öffentlich.",
+    "Asset-IDs bleiben unverändert. GE = gemeinsam, ST = Stelvio, HA = Hafenstadt, HE = Herbstwald.",
+    "Status: ALT-n = Nummer n der ersten Wunschliste, NEU = kommt hinzu. Bei ALT zuerst prüfen, ob es schon erstellt ist. Dann nur fehlende Teile ergänzen und die ID zuordnen.",
+    "Gelingt ein 3D-Modell nicht überzeugend: Texturen plus Ansichten vorne, Seite, oben liefern und das im Manifest vermerken."
+  ],
+  "gruppen": [
+    "HA-001 bis HA-011 teilen sich den Atlas HA-012. Raster 1,5 m, Geschosshöhe 3,2 m.",
+    "HA-040 bis HA-049 teilen sich einen Atlas 1024x1024 (F+A, N, R, E)."
+  ],
+  "reihenfolge": [
+    "P0-Texturen: HE-001, GE-001, GE-012, ST-002, HA-012 bis HA-015, HA-022",
+    "P0-Modelle: HA-020, HA-001 bis HA-011, HE-010 bis HE-013, GE-010, ST-003 bis ST-005",
+    "Rest von P0, danach P1, P2, P3"
+  ],
+  "nichtNoetig": "Fahrer, Fahrräder, Mitfahrer, Passanten, Fahrbahn mit Markierung, Himmel, Wasser, Nebel, Lichtstrahlen, Regen.",
+  "abgabe": [
+    "Ordner: gemeinsam/, stelvio/, hafenstadt/, herbstwald/, darin je Asset ein Ordner mit der Asset-ID",
+    "previews/: je Asset ein Bild von schräg vorn vor neutralem Grau, bei 3D zusätzlich mit 1,8 m großer Figur als Größenvergleich",
+    "ASSET-MANIFEST.json: je Asset ID, Version, Status (fertig, Entwurf, nur Textur), Dateien, echte Dreiecke je LOD, Maße, Texturgrößen, bekannte Mängel",
+    "QUELLEN.txt: je Asset Herkunft, Werkzeug, Lizenz",
+    "Änderungen an fertigen Assets als neue Version (v2), alte Datei nicht überschreiben"
+  ],
+  "anzahl": 107,
+  "assets": [
+    {
+      "id": "HE-001",
+      "name": "Laub-Atlas Herbst",
+      "landschaft": "herbstwald",
+      "prioritaet": "P0",
+      "herkunft": "ALT-1",
+      "beschreibung": "8 einzelne belaubte Zweige, flach von vorn, locker mit Lücken: 3 Eiche/Ahorn orange-rot, 2 Birke gelb, 2 Buche kupfer, 1 grün-gelb. Einzelne Blätter erkennbar, natürliche Farbstreuung",
+      "verwendungszweck": "Zweigkarten für organische Kronen",
+      "varianten": "8 Felder",
+      "masse": "je Zweig 0,8 bis 1,2 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "2048x2048, Raster 4x2",
+      "maps": "F+A, N, R (Rauheit etwa 0,8)",
+      "technik": "Zweigansatz jeweils unten Mitte im Feld, Raster exakt einhalten",
+      "integration": "wird auf die Astpunkte von HE-010 bis HE-013 gesetzt",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "HE-010",
+        "HE-011",
+        "HE-012",
+        "HE-013"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": [
+          "herbstwald.autumn"
+        ]
+      },
+      "aenderungswunsch": {
+        "wunsch": "rundere, kompakte Zweigbüschel für Eiche und Ahorn in Gold, Braun, Gelbgrün",
+        "art": "ueberarbeiten",
+        "hinweis": "Bezieht sich auf die gelieferte Version 2.0.0. Bitte als neue Version liefern."
+      }
+    },
+    {
+      "id": "GE-001",
+      "name": "Laub- und Nadel-Atlas Grün",
+      "landschaft": "gemeinsam",
+      "prioritaet": "P0",
+      "herkunft": "ALT-2",
+      "beschreibung": "2 Fichtenzweige, 2 Latschenkiefer, 1 Pinie, 1 Olive, 1 Zitrusbaum mit Früchten, 1 Bougainvillea pink",
+      "verwendungszweck": "Kronen und Sträucher in allen drei Landschaften",
+      "varianten": "8 Felder",
+      "masse": "je Zweig 0,6 bis 1,2 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "2048x2048, Raster 4x2",
+      "maps": "F+A, N, R",
+      "technik": "wie HE-001",
+      "integration": "für GE-010, ST-020, HA-030 bis HA-034",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "HE-001",
+        "GE-010",
+        "ST-020",
+        "HA-030",
+        "HA-031",
+        "HA-032",
+        "HA-033",
+        "HA-034"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": [
+          "gemeinsam.green"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-010",
+      "name": "Alte Eiche, Stamm und Äste",
+      "landschaft": "herbstwald",
+      "prioritaet": "P0",
+      "herkunft": "ALT-8",
+      "beschreibung": "knorriger, dicker Stamm mit Wurzelanlauf und weit ausladenden, fast waagerechten Ästen, moosiger Fuß",
+      "verwendungszweck": "Blickfang direkt an der Straße, Krone ragt über die Fahrbahn",
+      "varianten": "2",
+      "masse": "14 m hoch, Stamm 1,3 m dick, Krone 14 m breit",
+      "format": "GLB plus JSON",
+      "dreieckeText": "3.000 / 900 / 200",
+      "textur": "Rinde 512x1024, senkrecht nahtlos",
+      "maps": "F, N, R",
+      "technik": "ohne Blätter. JSON mit 60 bis 120 Astpunkten (Position, Richtung, Größe)",
+      "integration": "Laub aus HE-001. Unterste Äste mindestens 4,5 m über Boden",
+      "maxDreieckeJeLod": [
+        3000,
+        900,
+        200
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "HE-001"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": [
+          "herbstwald.trees.oak.oak_1",
+          "herbstwald.trees.oak.oak_2"
+        ]
+      },
+      "aenderungswunsch": {
+        "wunsch": "Eichenstamm mit Wurzelanlauf, Astpunkte entlang der Äste",
+        "art": "erst-pruefen",
+        "hinweis": "Bezieht sich auf den Erstimport. Version 2.0.0 kam danach (Commit 037b5ed) und ist im Spiel noch nicht beurteilt."
+      }
+    },
+    {
+      "id": "HE-011",
+      "name": "Ahorn, Stamm und Äste",
+      "landschaft": "herbstwald",
+      "prioritaet": "P0",
+      "herkunft": "ALT-8",
+      "beschreibung": "schlanker als die Eiche, runde, aufstrebende Krone, glattere Rinde",
+      "verwendungszweck": "häufigster Laubbaum an Waldrand und Wiese",
+      "varianten": "2",
+      "masse": "11 m hoch, Stamm 0,45 m",
+      "format": "GLB plus JSON",
+      "dreieckeText": "3.000 / 900 / 200",
+      "textur": "Rinde 512x1024",
+      "maps": "F, N, R",
+      "technik": "wie HE-010",
+      "integration": "Laub aus HE-001, orange-rot",
+      "maxDreieckeJeLod": [
+        3000,
+        900,
+        200
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "HE-001"
+      ],
+      "verwandt": [
+        "HE-010"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": [
+          "herbstwald.trees.maple.maple_1",
+          "herbstwald.trees.maple.maple_2"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-012",
+      "name": "Birke, Stamm und Äste",
+      "landschaft": "herbstwald",
+      "prioritaet": "P0",
+      "herkunft": "ALT-8",
+      "beschreibung": "weiße Rinde mit dunklen Querrissen, schlank, leicht geneigt, feine hängende Zweige",
+      "verwendungszweck": "helle Gruppen als Kontrast im Wald",
+      "varianten": "2, davon 1 mehrstämmig",
+      "masse": "13 m hoch, Stamm 0,28 m",
+      "format": "GLB plus JSON",
+      "dreieckeText": "3.000 / 900 / 200",
+      "textur": "Rinde 512x1024",
+      "maps": "F, N, R",
+      "technik": "wie HE-010. Rinde besonders sorgfältig, dafür gibt es keinen Ersatz",
+      "integration": "Laub aus HE-001, gelb",
+      "maxDreieckeJeLod": [
+        3000,
+        900,
+        200
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "HE-001"
+      ],
+      "verwandt": [
+        "HE-010"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": [
+          "herbstwald.trees.birch.birch_1",
+          "herbstwald.trees.birch.birch_2"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-013",
+      "name": "Buche, Stamm und Äste",
+      "landschaft": "herbstwald",
+      "prioritaet": "P0",
+      "herkunft": "ALT-8",
+      "beschreibung": "glatter grauer Stamm, hohe Säulenform, dichte Krone",
+      "verwendungszweck": "dichter Hochwald, Stämme im Gegenlicht",
+      "varianten": "2",
+      "masse": "16 m hoch, Stamm 0,6 m",
+      "format": "GLB plus JSON",
+      "dreieckeText": "3.000 / 900 / 200",
+      "textur": "Rinde 512x1024",
+      "maps": "F, N, R",
+      "technik": "wie HE-010",
+      "integration": "Laub aus HE-001, kupfer",
+      "maxDreieckeJeLod": [
+        3000,
+        900,
+        200
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "HE-001"
+      ],
+      "verwandt": [
+        "HE-010"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": [
+          "herbstwald.trees.beech.beech_1",
+          "herbstwald.trees.beech.beech_2"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "GE-010",
+      "name": "Fichte, Stamm und Äste",
+      "landschaft": "gemeinsam",
+      "prioritaet": "P0",
+      "herkunft": "NEU",
+      "beschreibung": "schlanke, unregelmäßig gestufte Fichte, Äste leicht hängend, unten einzelne kahle Äste",
+      "verwendungszweck": "Bergwald im Stelvio, dunkle Akzente im Herbstwald",
+      "varianten": "3 (jung 5 m, normal 14 m, alt 20 m)",
+      "masse": "siehe Varianten",
+      "format": "GLB plus JSON",
+      "dreieckeText": "2.000 / 600 / 150",
+      "textur": "Rinde 512x1024",
+      "maps": "F, N, R",
+      "technik": "Astpunkte in Etagen, keine Kegelform",
+      "integration": "Nadeln aus GE-001",
+      "maxDreieckeJeLod": [
+        2000,
+        600,
+        150
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "GE-001"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "dichte Fichte in drei Formen für den Nahbereich",
+        "art": "erst-pruefen",
+        "hinweis": "Vor der Lieferung von Version 1.0.0 (Commit 037b5ed) formuliert. Diese ist im Spiel noch nicht beurteilt."
+      }
+    },
+    {
+      "id": "GE-011",
+      "name": "Fernbilder der Bäume",
+      "landschaft": "gemeinsam",
+      "prioritaet": "P0",
+      "herkunft": "NEU",
+      "beschreibung": "jeder Baum komplett belaubt, frontal, neutral beleuchtet: Eiche, Ahorn, Birke, Buche, Fichte, Pinie, Olive, Laubbaum grün",
+      "verwendungszweck": "Bäume ab etwa 80 m Entfernung",
+      "varianten": "8 Arten zu je 2 Ansichten",
+      "masse": "Feld entspricht 20 x 20 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "2048x2048, Raster 4x4",
+      "maps": "F+A, N",
+      "technik": "Stammfuß unten Mitte, gleicher Maßstab in allen Feldern",
+      "integration": "Farben müssen zu HE-001 und GE-001 passen, sonst springt das Bild beim Wechsel",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "HE-001",
+        "GE-001"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "GE-012",
+      "name": "Gras-Atlas",
+      "landschaft": "gemeinsam",
+      "prioritaet": "P0",
+      "herkunft": "NEU",
+      "beschreibung": "weiche, feine Grasbüschel mit vielen dünnen Halmen: 4 sattgrün, 4 alpin kurz, 4 herbstlich trocken, 4 mit Samenständen. Keine großen, spitzen Dreiecke",
+      "verwendungszweck": "Straßenrand und Wiesen in Stelvio und Herbstwald",
+      "varianten": "16 Felder",
+      "masse": "0,15 bis 0,6 m hoch",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "2048x2048, Raster 4x4",
+      "maps": "F+A",
+      "technik": "frontal, Halme unten geschlossen, oben locker auslaufend",
+      "integration": "wird tausendfach gezeichnet, deshalb wenig leere Fläche je Feld",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "niedrige, dichte Almpolster, trockene Halme weniger orange, feine Wiesenblumen",
+        "art": "ueberarbeiten",
+        "hinweis": "Bezieht sich auf die gelieferte Version 1.0.0. Bitte als neue Version liefern."
+      }
+    },
+    {
+      "id": "ST-001",
+      "name": "Fernes Bergpanorama",
+      "landschaft": "stelvio",
+      "prioritaet": "P0",
+      "herkunft": "ALT-6",
+      "beschreibung": "zerklüftete Kalkgipfel mit Schneeresten, bewaldete Täler, drei Tiefenebenen (nah, mittel, fern)",
+      "verwendungszweck": "Hintergrundketten",
+      "varianten": "3 Ebenen",
+      "masse": "Rundumbild",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "je 4096x1024",
+      "maps": "F+A",
+      "technik": "links und rechts nahtlos, diffuse Beleuchtung, kein Himmel, kein Dunst",
+      "integration": "Dunst und Tageszeit macht das Spiel",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "stelvio.panorama.stelvio_near",
+          "stelvio.panorama.stelvio_mid",
+          "stelvio.panorama.stelvio_far"
+        ]
+      },
+      "aenderungswunsch": {
+        "wunsch": "klarere, schneebedeckte Gipfel",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+      }
+    },
+    {
+      "id": "ST-002",
+      "name": "Kalkfels-Kachel",
+      "landschaft": "stelvio",
+      "prioritaet": "P0",
+      "herkunft": "ALT-7",
+      "beschreibung": "grau bis warmgrau, schräge Gesteinsschichten, Risse, Bruchkanten",
+      "verwendungszweck": "gemeinsames Material aller Alpenfelsen und steilen Hänge",
+      "varianten": "1",
+      "masse": "Bild = 4 x 4 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024",
+      "maps": "F, N, R",
+      "technik": "ohne starke Einzelrisse, wird von drei Seiten projiziert",
+      "integration": "für ST-003 bis ST-006",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "ST-003",
+        "ST-004",
+        "ST-005",
+        "ST-006"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "mehr Kontrast, senkrechte Klüfte",
+        "art": "ueberarbeiten",
+        "hinweis": "Bezieht sich auf die gelieferte Version 1.0.0. Bitte als neue Version liefern."
+      }
+    },
+    {
+      "id": "ST-003",
+      "name": "Felswand-Stücke",
+      "landschaft": "stelvio",
+      "prioritaet": "P0",
+      "herkunft": "ALT-7",
+      "beschreibung": "steile, gestufte Wände mit Bändern, Überhängen und Rissen",
+      "verwendungszweck": "Hangseite der Passstraße",
+      "varianten": "3",
+      "masse": "8 bis 15 m breit, 6 bis 12 m hoch",
+      "format": "GLB",
+      "dreieckeText": "4.000 / 1.200 / 300",
+      "textur": "ST-002",
+      "maps": "Vertexfarbe für Bewuchs",
+      "technik": "Rückseite offen, Ränder laufen unregelmäßig aus",
+      "integration": "überlappend gesetzt, bis 30 Grad gedreht und 0,7 bis 1,6-fach skaliert",
+      "maxDreieckeJeLod": [
+        4000,
+        1200,
+        300
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "ST-002"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "stelvio.rocks.cliff_1",
+          "stelvio.rocks.cliff_2",
+          "stelvio.rocks.cliff_3"
+        ]
+      },
+      "aenderungswunsch": {
+        "wunsch": "Felswand als lange Module, etwa 20 × 10 m, flache Rückseite für 45°-Hänge, Bänder und tiefe Klüfte. Dazu ein Wandfuß mit Schutt",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+      }
+    },
+    {
+      "id": "ST-004",
+      "name": "Felsbrocken alpin",
+      "landschaft": "stelvio",
+      "prioritaet": "P0",
+      "herkunft": "ALT-7",
+      "beschreibung": "kantige Kalkbrocken mit flachen Bruchflächen",
+      "verwendungszweck": "Wiesen, Straßenrand, Fuß der Wände",
+      "varianten": "3",
+      "masse": "1 bis 3 m",
+      "format": "GLB",
+      "dreieckeText": "800 / 250 / 60",
+      "textur": "ST-002",
+      "maps": "keine eigenen",
+      "technik": "von allen Seiten geschlossen, frei drehbar",
+      "integration": "steckt 10 bis 30 % im Boden",
+      "maxDreieckeJeLod": [
+        800,
+        250,
+        60
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "ST-002"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "stelvio.rocks.boulder_1",
+          "stelvio.rocks.boulder_2",
+          "stelvio.rocks.boulder_3"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-005",
+      "name": "Große Felstürme und Grate",
+      "landschaft": "stelvio",
+      "prioritaet": "P0",
+      "herkunft": "NEU",
+      "beschreibung": "markante Gipfelformen wie in der Stelvio-Seitenansicht: senkrechte Türme, Scharten, breite Sockel",
+      "verwendungszweck": "Berge in 200 bis 1.500 m Entfernung, ersetzt kegelförmige Gipfel",
+      "varianten": "4",
+      "masse": "80 bis 250 m breit, 60 bis 180 m hoch",
+      "format": "GLB",
+      "dreieckeText": "6.000 / 2.000 / 500",
+      "textur": "Farbe und Normal je Variante 1024x1024",
+      "maps": "F, N",
+      "technik": "Sockel läuft flach aus, Rückseite einfach geschlossen",
+      "integration": "sitzt auf dem vorhandenen Gelände, Strecke bleibt unverändert",
+      "maxDreieckeJeLod": [
+        6000,
+        2000,
+        500
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-001",
+      "name": "Fenster mit offenen Holzläden",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-4",
+      "beschreibung": "zurückgesetztes Sprossenfenster, Steinrahmen, Fensterbank, zwei aufgeklappte Lamellenläden",
+      "verwendungszweck": "Standardfenster aller Häuser",
+      "varianten": "2 (dunkelgrün, blaugrau)",
+      "masse": "Fenster 1,0 x 1,6 m, mit Läden 2,0 m",
+      "format": "GLB",
+      "dreieckeText": "400 / 80 / 12",
+      "textur": "HA-012",
+      "maps": "F, N, R, E",
+      "technik": "Laibung mindestens 0,15 m tief, Glas als eigener UV-Bereich",
+      "integration": "Glas leuchtet nachts über die Maske E",
+      "maxDreieckeJeLod": [
+        400,
+        80,
+        12
+      ],
+      "ursprungUndOrientierung": "Ursprung unten Mitte an der Wandebene, Y oben, Vorderseite +Z, Rückseite zur Wand weglassen",
+      "benoetigt": [
+        "HA-012"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.facade.window_open_green",
+          "hafenstadt.facade.window_open_blue"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-002",
+      "name": "Fenster mit geschlossenen Läden",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-4",
+      "beschreibung": "wie HA-001, Läden geschlossen, leicht verwittert",
+      "verwendungszweck": "Abwechslung in der Fassade",
+      "varianten": "2",
+      "masse": "1,0 x 1,6 m",
+      "format": "GLB",
+      "dreieckeText": "200 / 40 / 8",
+      "textur": "HA-012",
+      "maps": "F, N, R",
+      "technik": "gleicher Rahmen wie HA-001",
+      "integration": "tauscht 1:1 mit HA-001",
+      "maxDreieckeJeLod": [
+        200,
+        40,
+        8
+      ],
+      "ursprungUndOrientierung": "Ursprung unten Mitte an der Wandebene, Y oben, Vorderseite +Z, Rückseite zur Wand weglassen",
+      "benoetigt": [
+        "HA-012"
+      ],
+      "verwandt": [
+        "HA-001"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.facade.window_closed_green",
+          "hafenstadt.facade.window_closed_blue"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-003",
+      "name": "Balkon mit Eisengeländer",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-4",
+      "beschreibung": "Steinplatte auf zwei Konsolen, feines schmiedeeisernes Geländer",
+      "verwendungszweck": "Tiefe und Schatten an der Fassade",
+      "varianten": "2 (gerade Stäbe, verziert)",
+      "masse": "2,4 x 0,9 m, Geländer 1,0 m",
+      "format": "GLB",
+      "dreieckeText": "900 / 150 / 30",
+      "textur": "HA-012",
+      "maps": "F+A, N, R",
+      "technik": "ab LOD1 Geländer als Alpha-Fläche",
+      "integration": "sitzt vor HA-004, Blumenkästen HA-041 passen auf das Geländer",
+      "maxDreieckeJeLod": [
+        900,
+        150,
+        30
+      ],
+      "ursprungUndOrientierung": "Ursprung unten Mitte an der Wandebene, Y oben, Vorderseite +Z, Rückseite zur Wand weglassen",
+      "benoetigt": [
+        "HA-012"
+      ],
+      "verwandt": [
+        "HA-004",
+        "HA-041"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.facade.balcony_iron"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-004",
+      "name": "Balkontür",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "NEU",
+      "beschreibung": "hohe zweiflügelige Glastür mit Läden und Steinrahmen",
+      "verwendungszweck": "Zugang hinter jedem Balkon",
+      "varianten": "2",
+      "masse": "1,2 x 2,4 m",
+      "format": "GLB",
+      "dreieckeText": "400 / 80 / 12",
+      "textur": "HA-012",
+      "maps": "F, N, R, E",
+      "technik": "wie HA-001",
+      "integration": "zusammen mit HA-003",
+      "maxDreieckeJeLod": [
+        400,
+        80,
+        12
+      ],
+      "ursprungUndOrientierung": "Ursprung unten Mitte an der Wandebene, Y oben, Vorderseite +Z, Rückseite zur Wand weglassen",
+      "benoetigt": [
+        "HA-012"
+      ],
+      "verwandt": [
+        "HA-001",
+        "HA-003"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-005",
+      "name": "Haustür mit Steinrahmen",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-4",
+      "beschreibung": "alte Holztür mit Kassetten, Steinrahmen, eine Stufe",
+      "verwendungszweck": "Eingänge im Erdgeschoss",
+      "varianten": "3 (Holz natur, grün, blau)",
+      "masse": "1,2 x 2,4 m",
+      "format": "GLB",
+      "dreieckeText": "400 / 80 / 12",
+      "textur": "HA-012",
+      "maps": "F, N, R",
+      "technik": "Laibung 0,25 m tief",
+      "integration": "Erdgeschossraster",
+      "maxDreieckeJeLod": [
+        400,
+        80,
+        12
+      ],
+      "ursprungUndOrientierung": "Ursprung unten Mitte an der Wandebene, Y oben, Vorderseite +Z, Rückseite zur Wand weglassen",
+      "benoetigt": [
+        "HA-012"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.facade.door_stone"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-006",
+      "name": "Rundbogen-Durchgang",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-4",
+      "beschreibung": "Naturstein-Bogen mit Schlussstein und sichtbarer Tiefe",
+      "verwendungszweck": "Arkaden, Cafés, Gassen wie im Zielbild links",
+      "varianten": "2 (offen, mit Glastür)",
+      "masse": "3,0 x 3,2 m, 0,6 m tief",
+      "format": "GLB",
+      "dreieckeText": "500 / 120 / 30",
+      "textur": "HA-012",
+      "maps": "F, N, R, E",
+      "technik": "seitlich aneinanderreihbar",
+      "integration": "Erdgeschoss, warmes Licht dahinter",
+      "maxDreieckeJeLod": [
+        500,
+        120,
+        30
+      ],
+      "ursprungUndOrientierung": "Ursprung unten Mitte an der Wandebene, Y oben, Vorderseite +Z, Rückseite zur Wand weglassen",
+      "benoetigt": [
+        "HA-012"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.facade.arch"
+        ]
+      },
+      "aenderungswunsch": {
+        "wunsch": "Ladenfront mit Innenraum und warmem Glas",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+      }
+    },
+    {
+      "id": "HA-007",
+      "name": "Ladenfront mit Glas",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-4",
+      "beschreibung": "hölzerne Schaufensterfront mit Tür, Sockel und Gesims, Schildfläche leer",
+      "verwendungszweck": "kleine Geschäfte und Cafés",
+      "varianten": "3 (Café, Bäckerei, Boutique)",
+      "masse": "3,0 x 3,0 m",
+      "format": "GLB",
+      "dreieckeText": "600 / 120 / 24",
+      "textur": "HA-012",
+      "maps": "F, N, R, E",
+      "technik": "keine Schrift, Schildfläche als eigener UV-Bereich",
+      "integration": "Innenraum zeichnet das Spiel per Shader",
+      "maxDreieckeJeLod": [
+        600,
+        120,
+        24
+      ],
+      "ursprungUndOrientierung": "Ursprung unten Mitte an der Wandebene, Y oben, Vorderseite +Z, Rückseite zur Wand weglassen",
+      "benoetigt": [
+        "HA-012"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.facade.shop"
+        ]
+      },
+      "aenderungswunsch": {
+        "wunsch": "Ladenfront mit Innenraum und warmem Glas",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+      }
+    },
+    {
+      "id": "HA-008",
+      "name": "Markise",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-4",
+      "beschreibung": "leicht durchhängender Stoff mit gewelltem Rand",
+      "verwendungszweck": "Farbakzent und Schatten über Läden",
+      "varianten": "4 (creme, blau-weiß, rot-weiß, grün)",
+      "masse": "3,0 x 1,5 m",
+      "format": "GLB",
+      "dreieckeText": "200 / 40 / 8",
+      "textur": "HA-012",
+      "maps": "F, N, R",
+      "technik": "beidseitig sichtbar",
+      "integration": "hängt über HA-007 auf 2,8 m",
+      "maxDreieckeJeLod": [
+        200,
+        40,
+        8
+      ],
+      "ursprungUndOrientierung": "Ursprung unten Mitte an der Wandebene, Y oben, Vorderseite +Z, Rückseite zur Wand weglassen",
+      "benoetigt": [
+        "HA-012"
+      ],
+      "verwandt": [
+        "HA-007"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.facade.awning_plain",
+          "hafenstadt.facade.awning_striped"
+        ]
+      },
+      "aenderungswunsch": {
+        "wunsch": "Markise in Blauweiß oder einfärbbar",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+      }
+    },
+    {
+      "id": "HA-009",
+      "name": "Dachrand mit Ziegelreihe",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-4",
+      "beschreibung": "überstehende Mönch-und-Nonne-Reihe mit schmalem Gesims und Dachrinne",
+      "verwendungszweck": "plastische Dachkante, wichtigste Linie der Silhouette",
+      "varianten": "2 (Traufe, Ortgang)",
+      "masse": "1,5 m lang",
+      "format": "GLB",
+      "dreieckeText": "300 / 40 / 8",
+      "textur": "HA-012, HA-013",
+      "maps": "F, N, R",
+      "technik": "seitlich nahtlos aneinanderreihbar",
+      "integration": "an Dachflächen mit HA-013",
+      "maxDreieckeJeLod": [
+        300,
+        40,
+        8
+      ],
+      "ursprungUndOrientierung": "Ursprung unten Mitte an der Wandebene, Y oben, Vorderseite +Z, Rückseite zur Wand weglassen",
+      "benoetigt": [
+        "HA-012",
+        "HA-013"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.facade.eaves"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-010",
+      "name": "Dachfirst und Gratziegel",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "NEU",
+      "beschreibung": "Reihe halbrunder Firstziegel, leicht unregelmäßig",
+      "verwendungszweck": "Abschluss der Dächer",
+      "varianten": "2 (First, Ende)",
+      "masse": "1,5 m lang",
+      "format": "GLB",
+      "dreieckeText": "200 / 30 / 6",
+      "textur": "HA-013",
+      "maps": "F, N, R",
+      "technik": "aneinanderreihbar",
+      "integration": "Farbe wie HA-013",
+      "maxDreieckeJeLod": [
+        200,
+        30,
+        6
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "HA-013"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-011",
+      "name": "Schornstein",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-4",
+      "beschreibung": "verputzter Schornstein mit Ziegelhaube",
+      "verwendungszweck": "belebt die Dachlandschaft",
+      "varianten": "3",
+      "masse": "0,6 x 1,2 m",
+      "format": "GLB",
+      "dreieckeText": "150 / 40 / 10",
+      "textur": "HA-012",
+      "maps": "F, N, R",
+      "technik": "Fuß 0,5 m länger zum Versenken",
+      "integration": "1 bis 3 je Dach",
+      "maxDreieckeJeLod": [
+        150,
+        40,
+        10
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "HA-012"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.facade.chimney"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-012",
+      "name": "Fassaden-Atlas",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-4",
+      "beschreibung": "Holz, Eisen, Stein, Stoff, Glas für HA-001 bis HA-011",
+      "verwendungszweck": "ein Material für alle Bauteile",
+      "varianten": "1",
+      "masse": "256 px je Meter",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "2048x2048",
+      "maps": "F+A, N, R, E",
+      "technik": "16 px Abstand",
+      "integration": "UV-Plan als Bild mitliefern",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "HA-001",
+        "HA-002",
+        "HA-003",
+        "HA-004",
+        "HA-005",
+        "HA-006",
+        "HA-007",
+        "HA-008",
+        "HA-009",
+        "HA-010",
+        "HA-011"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "experimental"
+        },
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-013",
+      "name": "Terrakotta-Dachziegel",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-5",
+      "beschreibung": "Mönch und Nonne, warme Rottöne mit leichter Streuung, einzelne helle Ziegel",
+      "verwendungszweck": "alle Dachflächen",
+      "varianten": "1",
+      "masse": "Bild = 2 x 2 m, etwa 10 Reihen",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024",
+      "maps": "F, N, R (etwa 0,85)",
+      "technik": "Ziegelreihen verlaufen senkrecht im Bild",
+      "integration": "für HA-009, HA-010",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "HA-009",
+        "HA-010"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": [
+          "hafenstadt.roof"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-014",
+      "name": "Putz mediterran",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "NEU",
+      "beschreibung": "feiner, handgezogener Kalkputz, sanft wolkig, neutral hell",
+      "verwendungszweck": "große Hauswände",
+      "varianten": "2 (glatt, leicht verwittert)",
+      "masse": "Bild = 3 x 3 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024",
+      "maps": "F, N, R",
+      "technik": "Farbe fast weiß, wird im Spiel in Creme, Ocker, Rosa und Terrakotta eingefärbt",
+      "integration": "keine harten Flecken, sonst fällt die Wiederholung auf",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-015",
+      "name": "Kalkstein-Pflaster",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-10",
+      "beschreibung": "helle, warme Platten im unregelmäßigen Verband, dezente Fugen",
+      "verwendungszweck": "Promenade und Plätze",
+      "varianten": "1",
+      "masse": "Bild = 3 x 3 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024",
+      "maps": "F, N, R",
+      "technik": "Rauheit so, dass Regen glaubwürdig wirkt",
+      "integration": "grenzt an HA-016",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "HA-016"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": [
+          "hafenstadt.paving"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-016",
+      "name": "Bordstein und Randstein",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "NEU",
+      "beschreibung": "abgerundeter Kalkstein-Bordstein mit Fugen",
+      "verwendungszweck": "Kante zwischen Straße und Gehweg",
+      "varianten": "3 (gerade, abgesenkt, Ecke)",
+      "masse": "1,5 m lang, 0,25 m breit, 0,14 m hoch",
+      "format": "GLB",
+      "dreieckeText": "80 / 20",
+      "textur": "HA-015",
+      "maps": "F, N, R",
+      "technik": "aneinanderreihbar, folgt leichten Kurven",
+      "integration": "Straßenbreite bleibt gleich",
+      "maxDreieckeJeLod": [
+        80,
+        20
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "HA-015"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "Bordstein",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "HA-020",
+      "name": "Dattelpalme",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "ALT-3",
+      "beschreibung": "24 bis 30 gebogene Wedel je 3 m, Stamm mit Rautenmuster, vertrocknete Wedelreste am Ansatz",
+      "verwendungszweck": "Allee an der Promenade",
+      "varianten": "2",
+      "masse": "7 bis 9 m hoch, Stamm 0,45 m",
+      "format": "GLB",
+      "dreieckeText": "6.000 / 2.000 / 400",
+      "textur": "Rinde 512x1024, Wedel 1024x512",
+      "maps": "F, N, R, Wedel F+A",
+      "technik": "Wedel beidseitig, Vertexfarbe Rot = Windstärke (Ansatz 0, Spitze 1)",
+      "integration": "alle 12 bis 15 m gesetzt",
+      "maxDreieckeJeLod": [
+        6000,
+        2000,
+        400
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "2.0.0",
+          "manifestStatus": "experimental"
+        },
+        "erstimport": [
+          "hafenstadt.palm.palm_1",
+          "hafenstadt.palm.palm_2"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-021",
+      "name": "Hafenmauer",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "NEU",
+      "beschreibung": "niedrige Natursteinmauer mit flachen Decksteinen wie im Zielbild",
+      "verwendungszweck": "Abschluss der Promenade zum Wasser",
+      "varianten": "4 (gerade, Ende, Öffnung mit Stufen, Ecke)",
+      "masse": "3,0 m lang, 0,5 m dick, 0,9 m hoch",
+      "format": "GLB",
+      "dreieckeText": "400 / 100 / 24",
+      "textur": "HA-022",
+      "maps": "F, N, R",
+      "technik": "aneinanderreihbar",
+      "integration": "steht auf HA-023",
+      "maxDreieckeJeLod": [
+        400,
+        100,
+        24
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "HA-022"
+      ],
+      "verwandt": [
+        "HA-023"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "Kaikante",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "HA-022",
+      "name": "Bruchstein-Mauerwerk",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "NEU",
+      "beschreibung": "heller, unregelmäßiger Kalkbruchstein mit Mörtelfugen",
+      "verwendungszweck": "Mauern, Haussockel, Hochbeete",
+      "varianten": "1",
+      "masse": "Bild = 2 x 2 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024",
+      "maps": "F, N, R",
+      "technik": "waagerechte Lagen",
+      "integration": "für HA-021, HA-044",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "HA-021",
+        "HA-044"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": {
+          "version": "1.0.0",
+          "manifestStatus": "ready"
+        },
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-023",
+      "name": "Kaimauer zum Wasser",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P0",
+      "herkunft": "NEU",
+      "beschreibung": "große Steinquader, unten dunkel, feucht und mit Algenrand",
+      "verwendungszweck": "glaubwürdiges Ufer unterhalb der Promenade",
+      "varianten": "3 (gerade, mit Treppe, mit Eisenleiter)",
+      "masse": "6 m lang, 3 m hoch",
+      "format": "GLB",
+      "dreieckeText": "600 / 150 / 30",
+      "textur": "1024x1024",
+      "maps": "F, N, R",
+      "technik": "Wasserlinie bei 1,2 m unter Oberkante",
+      "integration": "aneinanderreihbar",
+      "maxDreieckeJeLod": [
+        600,
+        150,
+        30
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-006",
+      "name": "Geröllfeld",
+      "landschaft": "stelvio",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "flache Schuttfläche aus kantigen Steinen verschiedener Größe, unten gröber",
+      "verwendungszweck": "Schutthänge unter den Felswänden",
+      "varianten": "3",
+      "masse": "6 x 4 m, bis 0,5 m hoch",
+      "format": "GLB",
+      "dreieckeText": "1.500 / 400 / 80",
+      "textur": "ST-002, ST-007",
+      "maps": "keine eigenen",
+      "technik": "Rand läuft unregelmäßig aus",
+      "integration": "folgt Hängen bis 40 Grad, überlappend",
+      "maxDreieckeJeLod": [
+        1500,
+        400,
+        80
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "ST-002",
+        "ST-007"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-007",
+      "name": "Schutt- und Schotterboden",
+      "landschaft": "stelvio",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "heller Kalkschutt, fein bis faustgroß",
+      "verwendungszweck": "Boden der Schutthänge und Straßenbankett",
+      "varianten": "2 (fein, grob)",
+      "masse": "Bild = 3 x 3 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024",
+      "maps": "F, N, R",
+      "technik": "Farbton wie ST-002",
+      "integration": "blendet in ST-008 über",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "ST-002",
+        "ST-008"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "grauer Kalkschutt (Platzhalter: `rocky_trail`)",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "ST-008",
+      "name": "Alpenwiese",
+      "landschaft": "stelvio",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "kurzes, dichtes Berggras mit Kräutern, kleinen Steinen und erdigen Stellen",
+      "verwendungszweck": "Hänge und Straßenränder",
+      "varianten": "2 (saftig, trocken und steinig)",
+      "masse": "Bild = 4 x 4 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024",
+      "maps": "F, N, R",
+      "technik": "gedecktes Grün, keine Blüten im Bild",
+      "integration": "Gras GE-012 steht darauf",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "GE-012"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-020",
+      "name": "Latschenkiefer",
+      "landschaft": "stelvio",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "niedriger, breiter, buschiger Kiefernstrauch mit aufstrebenden Trieben",
+      "verwendungszweck": "typische Vegetation oberhalb der Waldgrenze, im Zielbild sehr präsent",
+      "varianten": "3",
+      "masse": "1,5 bis 4 m breit, 0,8 bis 1,6 m hoch",
+      "format": "GLB",
+      "dreieckeText": "1.200 / 350 / 60",
+      "textur": "GE-001",
+      "maps": "F+A, N, R",
+      "technik": "Zweigkarten strahlenförmig, Unterseite dunkler per Vertexfarbe",
+      "integration": "Gruppen am Hang",
+      "maxDreieckeJeLod": [
+        1200,
+        350,
+        60
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "GE-001"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "buschige Latschenkiefer",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "ST-021",
+      "name": "Alpenblumen-Atlas",
+      "landschaft": "stelvio",
+      "prioritaet": "P1",
+      "herkunft": "ALT-11",
+      "beschreibung": "Lupine violett, rosa Klee, weiße Doldenblüte, gelbe Arnika, Enzian blau, Alpenrose, Glockenblume, Margerite",
+      "verwendungszweck": "Blumeninseln am Straßenrand",
+      "varianten": "8 Felder",
+      "masse": "0,2 bis 0,7 m hoch",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024, Raster 4x2",
+      "maps": "F+A",
+      "technik": "Pflanzen frontal mit Stiel und Blättern",
+      "integration": "Teil von ALT-11, darf auch im bisherigen Atlas bleiben",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "gemeinsam.ground"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-030",
+      "name": "Leitplanke",
+      "landschaft": "stelvio",
+      "prioritaet": "P1",
+      "herkunft": "ALT-14",
+      "beschreibung": "verzinkte Stahlplanke mit Doppelwelle auf Pfosten, leichte Gebrauchsspuren",
+      "verwendungszweck": "Talseite der Passstraße",
+      "varianten": "3 (Mittelstück, Anfang, Ende)",
+      "masse": "4 m lang, Oberkante 0,75 m",
+      "format": "GLB",
+      "dreieckeText": "300 / 60 / 12",
+      "textur": "512x512",
+      "maps": "F, N, R (Metall 1, Rauheit 0,5)",
+      "technik": "aneinanderreihbar, kleine Lücke in Kurven erlaubt",
+      "integration": "steht außerhalb der Fahrbahn",
+      "maxDreieckeJeLod": [
+        300,
+        60,
+        12
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "stelvio.rail.rail"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-031",
+      "name": "Leitpfosten",
+      "landschaft": "stelvio",
+      "prioritaet": "P1",
+      "herkunft": "ALT-14",
+      "beschreibung": "weißer Pfosten mit schwarzem Band und Reflektor",
+      "verwendungszweck": "Bergseite und Kurven",
+      "varianten": "2 (Reflektor links, rechts)",
+      "masse": "1,0 m hoch",
+      "format": "GLB",
+      "dreieckeText": "100 / 30",
+      "textur": "Atlas von ST-030",
+      "maps": "F, R",
+      "technik": "Reflektor als eigener UV-Bereich",
+      "integration": "alle 25 bis 50 m",
+      "maxDreieckeJeLod": [
+        100,
+        30
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "ST-030"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "stelvio.rail.post"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-032",
+      "name": "Stützmauer Naturstein",
+      "landschaft": "stelvio",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "talseitige Trockenmauer mit groben Quadern und Decksteinen",
+      "verwendungszweck": "Kehren und Hangkanten",
+      "varianten": "4 (gerade, Kurve, Ende, niedrig)",
+      "masse": "4 m lang, 1 bis 3 m hoch",
+      "format": "GLB",
+      "dreieckeText": "600 / 150 / 30",
+      "textur": "1024x1024",
+      "maps": "F, N, R",
+      "technik": "aneinanderreihbar, Fuß 1 m verlängert",
+      "integration": "entlang vorhandener Strecke",
+      "maxDreieckeJeLod": [
+        600,
+        150,
+        30
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-030",
+      "name": "Olivenbaum",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "gedrehter, knorriger Stamm, lockere silbergrüne Krone",
+      "verwendungszweck": "Blickfang auf kleinen Plätzen, im Zielbild im runden Beet",
+      "varianten": "2",
+      "masse": "5 m hoch, Krone 5 m",
+      "format": "GLB plus JSON",
+      "dreieckeText": "2.500 / 700 / 150",
+      "textur": "Rinde 512x1024",
+      "maps": "F, N, R",
+      "technik": "Astpunkte wie HE-010",
+      "integration": "Laub aus GE-001",
+      "maxDreieckeJeLod": [
+        2500,
+        700,
+        150
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "GE-001"
+      ],
+      "verwandt": [
+        "HE-010"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "knorrige Stämme, dichtere Oliven- und Zitruskronen",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "HA-031",
+      "name": "Schirmpinie",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "hoher Stamm, flache, breite Schirmkrone",
+      "verwendungszweck": "Silhouette hinter Häusern und am Platz",
+      "varianten": "2",
+      "masse": "9 bis 12 m hoch, Krone 8 m",
+      "format": "GLB plus JSON",
+      "dreieckeText": "2.500 / 700 / 150",
+      "textur": "Rinde 512x1024",
+      "maps": "F, N, R",
+      "technik": "wie HA-030",
+      "integration": "Nadeln aus GE-001",
+      "maxDreieckeJeLod": [
+        2500,
+        700,
+        150
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "GE-001"
+      ],
+      "verwandt": [
+        "HA-030"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-032",
+      "name": "Zitrusbaum im Topf",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "runde Krone mit Orangen oder Zitronen im Terrakottatopf",
+      "verwendungszweck": "vor Cafés und Eingängen",
+      "varianten": "2",
+      "masse": "2,2 m hoch",
+      "format": "GLB",
+      "dreieckeText": "900 / 250 / 50",
+      "textur": "GE-001, HA-040",
+      "maps": "F+A, N, R",
+      "technik": "Topf wie HA-040",
+      "integration": "einzeln und paarweise",
+      "maxDreieckeJeLod": [
+        900,
+        250,
+        50
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "GE-001",
+        "HA-040"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "knorrige Stämme, dichtere Oliven- und Zitruskronen",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "HA-033",
+      "name": "Bougainvillea",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "üppige pinke Ranke, die an der Wand hochwächst und über Bögen fällt",
+      "verwendungszweck": "stärkster Farbakzent an den Fassaden",
+      "varianten": "3 (senkrecht, über Bogen, kleiner Busch)",
+      "masse": "2 bis 5 m",
+      "format": "GLB",
+      "dreieckeText": "1.500 / 400 / 60",
+      "textur": "GE-001",
+      "maps": "F+A, N, R",
+      "technik": "Ursprung unten an der Wandebene",
+      "integration": "passt um HA-006",
+      "maxDreieckeJeLod": [
+        1500,
+        400,
+        60
+      ],
+      "ursprungUndOrientierung": "Abweichend: Ursprung unten an der Wandebene. Y oben, Maßstab wie in den allgemeinen Regeln",
+      "benoetigt": [
+        "GE-001"
+      ],
+      "verwandt": [
+        "HA-006"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "dichte, hängende Bougainvillea",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "HA-034",
+      "name": "Junger Platanen-Straßenbaum",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "gerader Stamm, runde grüne Krone, Baumscheibe mit Eisenrost",
+      "verwendungszweck": "Schatten auf der Häuserseite",
+      "varianten": "2",
+      "masse": "6 m hoch",
+      "format": "GLB plus JSON",
+      "dreieckeText": "2.500 / 700 / 150",
+      "textur": "Rinde 512x1024",
+      "maps": "F, N, R",
+      "technik": "Laub: grüne Felder aus GE-001",
+      "integration": "alle 10 bis 14 m",
+      "maxDreieckeJeLod": [
+        2500,
+        700,
+        150
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "GE-001"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-040",
+      "name": "Terrakottatopf mit Oleander",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "ALT-9",
+      "beschreibung": "bauchiger Topf, dicht blühender Oleander in Rosa",
+      "verwendungszweck": "Promenade und Cafés",
+      "varianten": "3 (Oleander, Geranie, Lavendel)",
+      "masse": "1,2 m hoch",
+      "format": "GLB",
+      "dreieckeText": "900 / 200 / 30",
+      "textur": "Möbel-Atlas",
+      "maps": "F+A, N, R",
+      "technik": "Topf auch ohne Pflanze verwendbar",
+      "integration": "Gruppen von 1 bis 3",
+      "maxDreieckeJeLod": [
+        900,
+        200,
+        30
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.street.oleander"
+        ]
+      },
+      "aenderungswunsch": {
+        "wunsch": "Oleander rund, mit echten Blüten",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+      }
+    },
+    {
+      "id": "HA-041",
+      "name": "Blumenkasten",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "schmaler Kasten mit hängenden Geranien",
+      "verwendungszweck": "Balkone und Fensterbänke",
+      "varianten": "3 Blütenfarben",
+      "masse": "1,0 x 0,25 m",
+      "format": "GLB",
+      "dreieckeText": "300 / 60 / 12",
+      "textur": "Möbel-Atlas",
+      "maps": "F+A, N, R",
+      "technik": "Ursprung hinten Mitte",
+      "integration": "auf HA-001 und HA-003",
+      "maxDreieckeJeLod": [
+        300,
+        60,
+        12
+      ],
+      "ursprungUndOrientierung": "Abweichend: Ursprung hinten Mitte. Y oben, Maßstab wie in den allgemeinen Regeln",
+      "benoetigt": [],
+      "verwandt": [
+        "HA-001",
+        "HA-003"
+      ],
+      "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-042",
+      "name": "Laterne im alten Stil",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "ALT-9",
+      "beschreibung": "dunkelgrüner Gusseisenmast mit Laternenkopf",
+      "verwendungszweck": "Reihe an der Promenade, wichtigste Lichtquelle nachts",
+      "varianten": "2 (einarmig, Wandlaterne)",
+      "masse": "4,5 m, Wandlaterne 0,7 m",
+      "format": "GLB",
+      "dreieckeText": "1.200 / 300 / 50",
+      "textur": "Möbel-Atlas",
+      "maps": "F, N, R, E",
+      "technik": "Glas als eigenes Material",
+      "integration": "Leuchtfarbe steuert das Spiel",
+      "maxDreieckeJeLod": [
+        1200,
+        300,
+        50
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.street.lantern"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-043",
+      "name": "Holzbank",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "ALT-9",
+      "beschreibung": "Holzlatten auf geschwungenem Metallgestell",
+      "verwendungszweck": "Promenade mit Blick aufs Wasser",
+      "varianten": "2 (mit und ohne Lehne)",
+      "masse": "1,8 m",
+      "format": "GLB",
+      "dreieckeText": "800 / 200 / 30",
+      "textur": "Möbel-Atlas",
+      "maps": "F, N, R",
+      "technik": "Sitzhöhe 0,45 m",
+      "integration": "alle 15 bis 25 m",
+      "maxDreieckeJeLod": [
+        800,
+        200,
+        30
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.street.bench"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-044",
+      "name": "Steinernes Hochbeet",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "ALT-9",
+      "beschreibung": "Natursteinbeet mit Deckplatten, bepflanzt mit Lavendel und Rosmarin",
+      "verwendungszweck": "gliedert große Pflasterflächen",
+      "varianten": "3 (rechteckig, rund für Olive, lang)",
+      "masse": "2 x 1 x 0,6 m, rund 3 m, lang 4 m",
+      "format": "GLB",
+      "dreieckeText": "300 / 60 / 20, Pflanzen zusätzlich 500",
+      "textur": "HA-022, Möbel-Atlas",
+      "maps": "F+A, N, R",
+      "technik": "Pflanzen als eigenes Netz",
+      "integration": "HA-030 passt ins runde Beet",
+      "maxDreieckeJeLod": [
+        300,
+        60,
+        20
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "HA-022"
+      ],
+      "verwandt": [
+        "HA-030"
+      ],
+      "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.street.planter"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-045",
+      "name": "Café-Tisch mit 2 Stühlen",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "ALT-9",
+      "beschreibung": "runder Bistrotisch, geflochtene Stühle",
+      "verwendungszweck": "Außenbereich der Cafés",
+      "varianten": "3 (2 Stühle, 4 Stühle, gedeckt)",
+      "masse": "Tisch 0,7 m, Höhe 0,75 m",
+      "format": "GLB",
+      "dreieckeText": "1.200 / 250 / 40",
+      "textur": "Möbel-Atlas",
+      "maps": "F, N, R",
+      "technik": "Stuhl und Tisch auch einzeln",
+      "integration": "Gruppen unter HA-046",
+      "maxDreieckeJeLod": [
+        1200,
+        250,
+        40
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [
+        "HA-046"
+      ],
+      "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.street.cafe_set"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-046",
+      "name": "Sonnenschirm",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "ALT-9",
+      "beschreibung": "großer eckiger Stoffschirm mit Holzmast",
+      "verwendungszweck": "Café-Terrassen",
+      "varianten": "3 (creme, gelb, geschlossen)",
+      "masse": "3 x 3 m, 2,7 m hoch",
+      "format": "GLB",
+      "dreieckeText": "400 / 100 / 20",
+      "textur": "Möbel-Atlas",
+      "maps": "F, N, R",
+      "technik": "beidseitig",
+      "integration": "über HA-045",
+      "maxDreieckeJeLod": [
+        400,
+        100,
+        20
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [
+        "HA-045"
+      ],
+      "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.street.parasol"
+        ]
+      },
+      "aenderungswunsch": {
+        "wunsch": "gelber Sonnenschirm",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+      }
+    },
+    {
+      "id": "HA-047",
+      "name": "Hafenpoller",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "ALT-9",
+      "beschreibung": "gusseiserner Poller mit Gebrauchsspuren",
+      "verwendungszweck": "Kaikante",
+      "varianten": "2 (leer, mit Tau)",
+      "masse": "0,5 m",
+      "format": "GLB",
+      "dreieckeText": "250 / 60",
+      "textur": "Möbel-Atlas",
+      "maps": "F, N, R",
+      "technik": "Tau als eigenes Netz",
+      "integration": "alle 8 bis 12 m",
+      "maxDreieckeJeLod": [
+        250,
+        60
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.street.bollard"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-060",
+      "name": "Boote",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P1",
+      "herkunft": "ALT-12",
+      "beschreibung": "Holzfischerboot weiß-blau, Segelboot mit Mast, kleines Motorboot",
+      "verwendungszweck": "Leben im Hafenbecken",
+      "varianten": "3 Typen zu je 2 Farben",
+      "masse": "6 m, 9 m, 5 m",
+      "format": "GLB",
+      "dreieckeText": "2.500 / 700 / 150",
+      "textur": "1024x1024 gemeinsam",
+      "maps": "F, N, R",
+      "technik": "Ursprung auf der Wasserlinie, Bug in Richtung +Z",
+      "integration": "schaukelt im Spiel",
+      "maxDreieckeJeLod": [
+        2500,
+        700,
+        150
+      ],
+      "ursprungUndOrientierung": "Abweichend: Ursprung auf der Wasserlinie, Bug in Richtung +Z. Y oben, Maßstab wie in den allgemeinen Regeln",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "hafenstadt.boats.fishing",
+          "hafenstadt.boats.sailing",
+          "hafenstadt.boats.motor"
+        ]
+      },
+      "aenderungswunsch": {
+        "wunsch": "Segelboot mit gewölbtem oder gerafftem Segel",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Bezieht sich auf den Erstimport. Bitte in der neuen Fassung umsetzen."
+      }
+    },
+    {
+      "id": "HE-020",
+      "name": "Farn",
+      "landschaft": "herbstwald",
+      "prioritaet": "P1",
+      "herkunft": "ALT-11, neu als 3D-Modell",
+      "beschreibung": "ausladender Wurmfarn mit gebogenen Wedeln",
+      "verwendungszweck": "Vordergrund am Waldrand",
+      "varianten": "3 (grün, gelbgrün, herbstbraun)",
+      "masse": "0,6 bis 1,0 m",
+      "format": "GLB",
+      "dreieckeText": "300 / 80 / 12",
+      "textur": "1024x1024",
+      "maps": "F+A, N",
+      "technik": "Wedel beidseitig, Windstärke in Vertexfarbe Rot",
+      "integration": "Gruppen am Stammfuß",
+      "maxDreieckeJeLod": [
+        300,
+        80,
+        12
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "Farn und Strauch als räumliche Form statt Rosette",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "HE-021",
+      "name": "Rotes Unterholz",
+      "landschaft": "herbstwald",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "lockere Sträucher in Rot und Orange: Heidelbeere, Hartriegel, junge Ahorne",
+      "verwendungszweck": "füllt die Schicht zwischen Boden und Krone",
+      "varianten": "4",
+      "masse": "0,5 bis 1,8 m",
+      "format": "GLB",
+      "dreieckeText": "700 / 200 / 40",
+      "textur": "1024x1024",
+      "maps": "F+A, N",
+      "technik": "unregelmäßiger Umriss, keine Kugeln",
+      "integration": "dichter Waldrand",
+      "maxDreieckeJeLod": [
+        700,
+        200,
+        40
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "Farn und Strauch als räumliche Form statt Rosette",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "HE-022",
+      "name": "Waldboden mit Laub",
+      "landschaft": "herbstwald",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "dichte Schicht aus Ahorn- und Eichenblättern in Orange, Braun, Gelb, dazwischen Erde und Moos",
+      "verwendungszweck": "Boden unter den Bäumen",
+      "varianten": "2 (dicht, locker mit Moos)",
+      "masse": "Bild = 3 x 3 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024",
+      "maps": "F, N, R",
+      "technik": "keine auffälligen Einzelblätter",
+      "integration": "Übergang in HE-023",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "HE-023"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "Laubstreu als Atlas",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "HE-023",
+      "name": "Herbstwiese",
+      "landschaft": "herbstwald",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "grün-gelbes Gras mit trockenen Halmen und einzelnen Blättern",
+      "verwendungszweck": "Lichtungen und Straßenrand",
+      "varianten": "1",
+      "masse": "Bild = 4 x 4 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024",
+      "maps": "F, N, R",
+      "technik": "gedeckte Farben",
+      "integration": "GE-012 steht darauf",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "GE-012"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-024",
+      "name": "Laub am Straßenrand",
+      "landschaft": "herbstwald",
+      "prioritaet": "P1",
+      "herkunft": "NEU",
+      "beschreibung": "verstreute einzelne Blätter, zum Rand hin dichter",
+      "verwendungszweck": "weicher Übergang zwischen Asphalt und Waldboden",
+      "varianten": "4 Streifen",
+      "masse": "3 x 0,8 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024, 4 Streifen",
+      "maps": "F+A",
+      "technik": "links und rechts nahtlos",
+      "integration": "liegt flach auf Bankett und Fahrbahnrand",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "Laubstreu als Atlas",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "HE-030",
+      "name": "Moosige Waldsteine",
+      "landschaft": "herbstwald",
+      "prioritaet": "P1",
+      "herkunft": "ALT-13",
+      "beschreibung": "runde graue Steine mit dichtem Moospolster oben",
+      "verwendungszweck": "Vordergrund und Waldrand",
+      "varianten": "4",
+      "masse": "0,5 bis 1,5 m",
+      "format": "GLB",
+      "dreieckeText": "600 / 150 / 30",
+      "textur": "Waldatlas 1024x1024",
+      "maps": "F, N, R",
+      "technik": "Moos nur auf der Oberseite",
+      "integration": "zu einem Fünftel im Boden",
+      "maxDreieckeJeLod": [
+        600,
+        150,
+        30
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": "Waldatlas (1024x1024)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "herbstwald.forest.moss_1",
+          "herbstwald.forest.moss_2",
+          "herbstwald.forest.moss_3",
+          "herbstwald.forest.moss_4"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-031",
+      "name": "Baumstumpf und liegender Stamm",
+      "landschaft": "herbstwald",
+      "prioritaet": "P1",
+      "herkunft": "ALT-13",
+      "beschreibung": "bemooster Stumpf mit Jahresringen, liegender Stamm mit abstehenden Ästen",
+      "verwendungszweck": "Totholz als Blickpunkt",
+      "varianten": "2 Stümpfe, 2 Stämme",
+      "masse": "Stumpf 0,7 m, Stamm 4 m",
+      "format": "GLB",
+      "dreieckeText": "600 / 150 / 30",
+      "textur": "Waldatlas",
+      "maps": "F, N, R",
+      "technik": "Schnittfläche sichtbar",
+      "integration": "Lichtungen, Waldrand",
+      "maxDreieckeJeLod": [
+        600,
+        150,
+        30
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": "Waldatlas (1024x1024)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "herbstwald.forest.stump",
+          "herbstwald.forest.fallen_log"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "GE-020",
+      "name": "Asphalt-Details",
+      "landschaft": "gemeinsam",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "feine Risse, geflickte Stellen, Teerfugen, dunkle Reifenspuren",
+      "verwendungszweck": "Straße wirkt gelebt, ohne unruhig zu sein",
+      "varianten": "8 Felder",
+      "masse": "1 bis 4 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024, Raster 4x2",
+      "maps": "F+A, N",
+      "technik": "weich auslaufende Ränder",
+      "integration": "flach auf der Fahrbahn, sparsam",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "GE-021",
+      "name": "Straßenbankett",
+      "landschaft": "gemeinsam",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "Übergang von Asphalt über Schotter und Erde zu Gras",
+      "verwendungszweck": "weicher Straßenrand statt harter Linie",
+      "varianten": "3 (alpin, Wald, trocken)",
+      "masse": "4 m lang, 1,2 m breit",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x512 je Variante",
+      "maps": "F+A, N, R",
+      "technik": "in Längsrichtung nahtlos",
+      "integration": "entlang jeder Straße außerorts",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "GE-022",
+      "name": "Kleine Steine und Kies",
+      "landschaft": "gemeinsam",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "lose Steinchen in Gruppen",
+      "verwendungszweck": "Straßenrand und Wege",
+      "varianten": "4 Gruppen",
+      "masse": "0,5 bis 1 m, Steine 2 bis 15 cm",
+      "format": "GLB",
+      "dreieckeText": "200 / 50",
+      "textur": "ST-002",
+      "maps": "keine eigenen",
+      "technik": "flache Unterseite",
+      "integration": "wird eingefärbt",
+      "maxDreieckeJeLod": [
+        200,
+        50
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "ST-002"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "GE-023",
+      "name": "Niedriger grüner Busch",
+      "landschaft": "gemeinsam",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "lockerer Laubstrauch mit sichtbaren Zweigen",
+      "verwendungszweck": "Füllung in allen Landschaften",
+      "varianten": "3",
+      "masse": "0,8 bis 2 m",
+      "format": "GLB",
+      "dreieckeText": "700 / 200 / 40",
+      "textur": "GE-001",
+      "maps": "F+A, N",
+      "technik": "unregelmäßiger Umriss",
+      "integration": "wird je Landschaft eingefärbt",
+      "maxDreieckeJeLod": [
+        700,
+        200,
+        40
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "GE-001"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "GE-024",
+      "name": "Vogelschwarm und Einzelvögel",
+      "landschaft": "gemeinsam",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "Möwe, Bergdohle, Bussard, jeweils mit ausgebreiteten Flügeln",
+      "verwendungszweck": "Leben am Himmel",
+      "varianten": "3 Arten",
+      "masse": "0,8 bis 1,3 m Spannweite",
+      "format": "GLB",
+      "dreieckeText": "200 / 40",
+      "textur": "256x256",
+      "maps": "F",
+      "technik": "Flügel als getrennte Netze mit Drehpunkt am Körper",
+      "integration": "Bewegung macht das Spiel",
+      "maxDreieckeJeLod": [
+        200,
+        40
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-040",
+      "name": "Schneefelder",
+      "landschaft": "stelvio",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "verharschte Altschneereste mit schmutzigem Rand",
+      "verwendungszweck": "Rinnen und Nordhänge",
+      "varianten": "3",
+      "masse": "4 bis 15 m",
+      "format": "GLB",
+      "dreieckeText": "300 / 80 / 20",
+      "textur": "512x512",
+      "maps": "F+A, N, R",
+      "technik": "Rand transparent auslaufend",
+      "integration": "folgt dem Hang",
+      "maxDreieckeJeLod": [
+        300,
+        80,
+        20
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "Schneeoberfläche",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "ST-041",
+      "name": "Lärche",
+      "landschaft": "stelvio",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "lichte Krone mit hellgrünen, feinen Nadeln, knorriger Stamm",
+      "verwendungszweck": "Bäume an der Waldgrenze",
+      "varianten": "2",
+      "masse": "8 bis 12 m",
+      "format": "GLB plus JSON",
+      "dreieckeText": "2.000 / 600 / 150",
+      "textur": "Rinde 512x1024, Zweig 512x512",
+      "maps": "F+A, N, R",
+      "technik": "wie GE-010",
+      "integration": "einzeln und in kleinen Gruppen",
+      "maxDreieckeJeLod": [
+        2000,
+        600,
+        150
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [
+        "GE-010"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-042",
+      "name": "Kehrentafel und Passschild",
+      "landschaft": "stelvio",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "weiße Steintafel am Kehrenscheitel, Holzpfosten-Wegweiser, Fläche leer",
+      "verwendungszweck": "typisches Merkmal der Passstraße",
+      "varianten": "3",
+      "masse": "0,6 bis 2,2 m",
+      "format": "GLB",
+      "dreieckeText": "300 / 80 / 12",
+      "textur": "512x512",
+      "maps": "F, N, R",
+      "technik": "keine Schrift, Schildfläche mit eigenem UV-Bereich",
+      "integration": "Zahlen schreibt das Spiel",
+      "maxDreieckeJeLod": [
+        300,
+        80,
+        12
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-043",
+      "name": "Berghütte",
+      "landschaft": "stelvio",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "kleine Hütte mit Steinsockel, dunklem Holz und Schindeldach",
+      "verwendungszweck": "Blickfang am Hang",
+      "varianten": "2 (Hütte, Heustadel)",
+      "masse": "8 x 6 m, 5 m hoch",
+      "format": "GLB",
+      "dreieckeText": "2.500 / 700 / 120",
+      "textur": "1024x1024",
+      "maps": "F, N, R, E",
+      "technik": "Sockel 1 m verlängert",
+      "integration": "1 bis 3 entlang der Strecke",
+      "maxDreieckeJeLod": [
+        2500,
+        700,
+        120
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-044",
+      "name": "Weidezaun aus Holz",
+      "landschaft": "stelvio",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "verwitterte Pfosten mit zwei Querlatten",
+      "verwendungszweck": "gliedert Almwiesen",
+      "varianten": "3 (gerade, kaputt, Gatter)",
+      "masse": "3 m lang, 1,1 m hoch",
+      "format": "GLB",
+      "dreieckeText": "200 / 40 / 8",
+      "textur": "512x512",
+      "maps": "F, N, R",
+      "technik": "aneinanderreihbar",
+      "integration": "folgt dem Hang",
+      "maxDreieckeJeLod": [
+        200,
+        40,
+        8
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-045",
+      "name": "Weidetiere",
+      "landschaft": "stelvio",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "braune Bergkuh stehend und liegend, Schaf",
+      "verwendungszweck": "belebt Almwiesen",
+      "varianten": "3",
+      "masse": "Kuh 2,2 m, Schaf 1,2 m",
+      "format": "GLB",
+      "dreieckeText": "1.500 / 400 / 80",
+      "textur": "512x512",
+      "maps": "F, N",
+      "technik": "ruhige Haltung, keine Animation nötig",
+      "integration": "nur abseits der Straße",
+      "maxDreieckeJeLod": [
+        1500,
+        400,
+        80
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-046",
+      "name": "Bergbach",
+      "landschaft": "stelvio",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "schmales Bachbett mit runden Steinen und nassen Rändern",
+      "verwendungszweck": "Rinnen und Durchlässe",
+      "varianten": "2 (Bett, kleine Stufe)",
+      "masse": "5 m lang, 2 m breit",
+      "format": "GLB",
+      "dreieckeText": "800 / 200 / 40",
+      "textur": "ST-002, ST-007",
+      "maps": "keine eigenen",
+      "technik": "ohne Wasserfläche",
+      "integration": "Wasser macht das Spiel",
+      "maxDreieckeJeLod": [
+        800,
+        200,
+        40
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "ST-002",
+        "ST-007"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-017",
+      "name": "Baumscheibe und Pflasterdetails",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "runder Pflasterkranz um Palmen, Eisenrost, Gullydeckel, Entwässerungsrinne",
+      "verwendungszweck": "bricht große Pflasterflächen",
+      "varianten": "4 Felder",
+      "masse": "0,6 bis 2 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024, Raster 2x2",
+      "maps": "F+A, N, R",
+      "technik": "Ränder passend zu HA-015",
+      "integration": "um HA-020 und HA-034",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [
+        "HA-015",
+        "HA-020",
+        "HA-034"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": {
+        "wunsch": "Baumscheibe",
+        "art": "bei-lieferung-beachten",
+        "hinweis": "Noch nicht geliefert. Ergänzt die Spezifikation."
+      }
+    },
+    {
+      "id": "HA-018",
+      "name": "Holzsteg",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "verwitterte Planken auf Pfählen",
+      "verwendungszweck": "Bootsanleger",
+      "varianten": "3 (Stück, Ende, Pfahl)",
+      "masse": "4 m lang, 2 m breit",
+      "format": "GLB",
+      "dreieckeText": "500 / 120 / 24",
+      "textur": "1024x512",
+      "maps": "F, N, R",
+      "technik": "Ursprung auf der Wasserlinie",
+      "integration": "aneinanderreihbar, mit HA-060",
+      "maxDreieckeJeLod": [
+        500,
+        120,
+        24
+      ],
+      "ursprungUndOrientierung": "Abweichend: Ursprung auf der Wasserlinie. Y oben, Maßstab wie in den allgemeinen Regeln",
+      "benoetigt": [],
+      "verwandt": [
+        "HA-060"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-024",
+      "name": "Uferfelsen",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "helle, abgerundete Küstensteine, unten dunkel und nass",
+      "verwendungszweck": "natürlicher Rand am Ende der Kaimauer",
+      "varianten": "4",
+      "masse": "0,8 bis 3 m",
+      "format": "GLB",
+      "dreieckeText": "600 / 150 / 30",
+      "textur": "512x512",
+      "maps": "F, N, R",
+      "technik": "frei drehbar",
+      "integration": "halb im Wasser",
+      "maxDreieckeJeLod": [
+        600,
+        150,
+        30
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-035",
+      "name": "Zypresse",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "schmale dunkle Säule mit fransigem Umriss",
+      "verwendungszweck": "Akzent hinter Häusern und an Hängen",
+      "varianten": "2",
+      "masse": "6 bis 10 m",
+      "format": "GLB",
+      "dreieckeText": "1.200 / 300 / 40",
+      "textur": "512x1024",
+      "maps": "F+A, N",
+      "technik": "Zweigkarten rundum",
+      "integration": "Gruppen von 2 bis 5",
+      "maxDreieckeJeLod": [
+        1200,
+        300,
+        40
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-036",
+      "name": "Kletterpflanzen an der Wand",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "Efeu und Wein, unregelmäßig wachsend",
+      "verwendungszweck": "lockert glatte Wände auf",
+      "varianten": "4 Felder",
+      "masse": "1,5 x 3 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x1024, Raster 4x1",
+      "maps": "F+A, N",
+      "technik": "Wuchs von unten nach oben",
+      "integration": "3 cm vor der Wand",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-037",
+      "name": "Agave und Aloe",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "fleischige, blaugrüne Rosetten",
+      "verwendungszweck": "Beete und Felsen",
+      "varianten": "2",
+      "masse": "0,5 bis 1,2 m",
+      "format": "GLB",
+      "dreieckeText": "400 / 100 / 20",
+      "textur": "512x512",
+      "maps": "F, N, R",
+      "technik": "echte Blattform statt Alpha",
+      "integration": "in HA-044",
+      "maxDreieckeJeLod": [
+        400,
+        100,
+        20
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [
+        "HA-044"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-048",
+      "name": "Restaurant-Details",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "Menütafel leer, Pflanzkübel-Trennwand, Heizpilz, Servierwagen",
+      "verwendungszweck": "Cafés wirken betrieben",
+      "varianten": "4 Teile",
+      "masse": "0,8 bis 2,2 m",
+      "format": "GLB",
+      "dreieckeText": "400 / 100 / 16",
+      "textur": "Möbel-Atlas",
+      "maps": "F, N, R",
+      "technik": "keine Schrift",
+      "integration": "neben HA-045",
+      "maxDreieckeJeLod": [
+        400,
+        100,
+        16
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [
+        "HA-045"
+      ],
+      "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-049",
+      "name": "Stadtmöbel klein",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "Mülleimer, Fahrradständer, Trinkbrunnen, Absperrpfosten",
+      "verwendungszweck": "Alltag auf Gehweg und Platz",
+      "varianten": "4 Teile",
+      "masse": "0,8 bis 1,3 m",
+      "format": "GLB",
+      "dreieckeText": "400 / 100 / 16",
+      "textur": "Möbel-Atlas",
+      "maps": "F, N, R",
+      "technik": "Trinkbrunnen aus Stein",
+      "integration": "sparsam",
+      "maxDreieckeJeLod": [
+        400,
+        100,
+        16
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-050",
+      "name": "Lichterkette",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "durchhängendes Kabel mit warmen Glühbirnen",
+      "verwendungszweck": "Abendstimmung über Terrassen und Gassen",
+      "varianten": "2 (6 m, 10 m)",
+      "masse": "siehe Varianten",
+      "format": "GLB",
+      "dreieckeText": "300 / 80 / 20",
+      "textur": "Möbel-Atlas",
+      "maps": "F, E",
+      "technik": "Birnen als eigenes Material",
+      "integration": "zwischen Fassaden und Masten",
+      "maxDreieckeJeLod": [
+        300,
+        80,
+        20
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": "Möbel-Atlas (1024x1024, F+A, N, R, E)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-051",
+      "name": "Fassadendetails",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "Regenrohr, Gesimsband, Eckquader, Lüftungsgitter, Hausnummernschild leer, Wäscheleine",
+      "verwendungszweck": "macht Häuser individuell",
+      "varianten": "6 Teile",
+      "masse": "0,3 bis 3,2 m",
+      "format": "GLB",
+      "dreieckeText": "150 / 30",
+      "textur": "HA-012",
+      "maps": "F+A, N, R",
+      "technik": "wie Gruppe Fassade",
+      "integration": "zufällig je Haus",
+      "maxDreieckeJeLod": [
+        150,
+        30
+      ],
+      "ursprungUndOrientierung": "Ursprung unten Mitte an der Wandebene, Y oben, Vorderseite +Z, Rückseite zur Wand weglassen",
+      "benoetigt": [
+        "HA-012"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-052",
+      "name": "Dachgaube und Dachterrasse",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "kleine Gaube mit Fenster, Dachterrasse mit Geländer und Pergola",
+      "verwendungszweck": "abwechslungsreiche Dächer",
+      "varianten": "2",
+      "masse": "1,8 m breit, Terrasse 4 x 3 m",
+      "format": "GLB",
+      "dreieckeText": "700 / 180 / 40",
+      "textur": "HA-012, HA-013",
+      "maps": "F, N, R, E",
+      "technik": "Dachneigung 22 Grad",
+      "integration": "höchstens 1 je Haus",
+      "maxDreieckeJeLod": [
+        700,
+        180,
+        40
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "HA-012",
+        "HA-013"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-061",
+      "name": "Hafendetails",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "Netzhaufen, Holzkisten, Taurolle, Boje, Rettungsring, Reusen",
+      "verwendungszweck": "Arbeitshafen neben der Promenade",
+      "varianten": "6 Teile",
+      "masse": "0,4 bis 1,5 m",
+      "format": "GLB",
+      "dreieckeText": "400 / 100 / 16",
+      "textur": "1024x1024 gemeinsam",
+      "maps": "F+A, N, R",
+      "technik": "Boje mit Ursprung auf der Wasserlinie",
+      "integration": "kleine Gruppen am Kai",
+      "maxDreieckeJeLod": [
+        400,
+        100,
+        16
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z. Nur die Boje hat den Ursprung auf der Wasserlinie",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-014",
+      "name": "Junge Bäume",
+      "landschaft": "herbstwald",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "dünne Jungbäume mit lichter Herbstkrone",
+      "verwendungszweck": "natürlicher Höhenverlauf am Waldrand",
+      "varianten": "3",
+      "masse": "2,5 bis 5 m",
+      "format": "GLB plus JSON",
+      "dreieckeText": "800 / 250 / 50",
+      "textur": "Rinde von HE-011",
+      "maps": "F, N, R",
+      "technik": "20 bis 40 Astpunkte",
+      "integration": "Laub aus HE-001",
+      "maxDreieckeJeLod": [
+        800,
+        250,
+        50
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "HE-011",
+        "HE-001"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-015",
+      "name": "Toter Baum",
+      "landschaft": "herbstwald",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "kahler, verwitterter Stamm mit gebrochener Spitze",
+      "verwendungszweck": "Abwechslung im Bestand",
+      "varianten": "2 (stehend, angelehnt)",
+      "masse": "6 bis 9 m",
+      "format": "GLB",
+      "dreieckeText": "1.200 / 350 / 60",
+      "textur": "Waldatlas",
+      "maps": "F, N, R",
+      "technik": "ohne Laub",
+      "integration": "selten",
+      "maxDreieckeJeLod": [
+        1200,
+        350,
+        60
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": "Waldatlas (1024x1024)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-025",
+      "name": "Heidekraut und Heidelbeere",
+      "landschaft": "herbstwald",
+      "prioritaet": "P2",
+      "herkunft": "ALT-11",
+      "beschreibung": "niedrige Polster in Violett und Rot",
+      "verwendungszweck": "Lichtungen",
+      "varianten": "4 Felder",
+      "masse": "0,2 bis 0,5 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "1024x512, Raster 4x1",
+      "maps": "F+A",
+      "technik": "frontal",
+      "integration": "darf im bisherigen Atlas ALT-11 bleiben",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": [
+          "gemeinsam.ground"
+        ]
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-026",
+      "name": "Moos-Kachel",
+      "landschaft": "herbstwald",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "weiches, kräftiges Moospolster",
+      "verwendungszweck": "Stammfüße, Steine, feuchte Stellen",
+      "varianten": "1",
+      "masse": "Bild = 1 x 1 m",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "512x512",
+      "maps": "F, N, R",
+      "technik": "gleichmäßig",
+      "integration": "wird von oben eingeblendet",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-027",
+      "name": "Laubhaufen",
+      "landschaft": "herbstwald",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "flache Anhäufung am Stammfuß",
+      "verwendungszweck": "Boden bekommt Relief",
+      "varianten": "3",
+      "masse": "1 bis 2,5 m, 0,2 m hoch",
+      "format": "GLB",
+      "dreieckeText": "300 / 80 / 16",
+      "textur": "HE-022, HE-024",
+      "maps": "F+A, N",
+      "technik": "Einzelblätter am Rand als Alpha",
+      "integration": "um HE-010 bis HE-013",
+      "maxDreieckeJeLod": [
+        300,
+        80,
+        16
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "HE-022",
+        "HE-024"
+      ],
+      "verwandt": [
+        "HE-010",
+        "HE-011",
+        "HE-012",
+        "HE-013"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-028",
+      "name": "Wurzeln am Stammfuß",
+      "landschaft": "herbstwald",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "freiliegende, bemooste Wurzeln",
+      "verwendungszweck": "verbindet Stamm und Boden",
+      "varianten": "3",
+      "masse": "1,5 bis 3 m Durchmesser",
+      "format": "GLB",
+      "dreieckeText": "500 / 120 / 24",
+      "textur": "Waldatlas",
+      "maps": "F, N, R",
+      "technik": "Mitte offen für den Stamm",
+      "integration": "unter HE-010 und HE-013",
+      "maxDreieckeJeLod": [
+        500,
+        120,
+        24
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [
+        "HE-010",
+        "HE-013"
+      ],
+      "gemeinsamerAtlas": "Waldatlas (1024x1024)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-032",
+      "name": "Reh und Hirsch",
+      "landschaft": "herbstwald",
+      "prioritaet": "P2",
+      "herkunft": "NEU",
+      "beschreibung": "stehendes Reh wie im Zielbild, äsendes Reh, Hirsch",
+      "verwendungszweck": "seltener Blickpunkt auf Lichtungen",
+      "varianten": "3",
+      "masse": "1,1 bis 1,5 m Schulterhöhe",
+      "format": "GLB",
+      "dreieckeText": "1.500 / 400 / 80",
+      "textur": "512x512",
+      "maps": "F, N",
+      "technik": "natürliche Haltung, keine Animation nötig",
+      "integration": "mindestens 15 m neben der Straße",
+      "maxDreieckeJeLod": [
+        1500,
+        400,
+        80
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "GE-030",
+      "name": "Fallende Blätter und Pollen",
+      "landschaft": "gemeinsam",
+      "prioritaet": "P3",
+      "herkunft": "NEU",
+      "beschreibung": "6 einzelne Blätter, 1 Pollenkorn, 1 Blütenblatt",
+      "verwendungszweck": "Bewegung in der Luft",
+      "varianten": "8 Felder",
+      "masse": "2 bis 10 cm",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "512x256, Raster 4x2",
+      "maps": "F+A",
+      "technik": "von oben gesehen",
+      "integration": "Partikel im Spiel",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "GE-031",
+      "name": "Schmetterlinge",
+      "landschaft": "gemeinsam",
+      "prioritaet": "P3",
+      "herkunft": "NEU",
+      "beschreibung": "4 Arten, Flügel offen",
+      "verwendungszweck": "Wiesen aus der Nähe",
+      "varianten": "4 Felder",
+      "masse": "5 bis 8 cm",
+      "format": "PNG",
+      "dreieckeText": "keine",
+      "textur": "256x256, Raster 2x2",
+      "maps": "F+A",
+      "technik": "symmetrisch, Körper in der Feldmitte",
+      "integration": "Flügelschlag macht das Spiel",
+      "maxDreieckeJeLod": null,
+      "ursprungUndOrientierung": "Entfällt (Textur), Lage im Bild siehe technik",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-050",
+      "name": "Kapelle am Pass",
+      "landschaft": "stelvio",
+      "prioritaet": "P3",
+      "herkunft": "NEU",
+      "beschreibung": "kleine weiße Steinkapelle mit Glockenturm",
+      "verwendungszweck": "einmaliger Blickfang",
+      "varianten": "1",
+      "masse": "5 x 7 m, 8 m hoch",
+      "format": "GLB",
+      "dreieckeText": "3.000 / 800 / 120",
+      "textur": "1024x1024",
+      "maps": "F, N, R, E",
+      "technik": "Sockel 1 m verlängert",
+      "integration": "ein fester Ort",
+      "maxDreieckeJeLod": [
+        3000,
+        800,
+        120
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-051",
+      "name": "Steinmännchen und Wanderweg",
+      "landschaft": "stelvio",
+      "prioritaet": "P3",
+      "herkunft": "NEU",
+      "beschreibung": "gestapelte Steine, Wegmarkierung ohne Schrift, einfache Holzbank",
+      "verwendungszweck": "Aussichtspunkte",
+      "varianten": "3",
+      "masse": "0,5 bis 1,8 m",
+      "format": "GLB",
+      "dreieckeText": "400 / 100 / 16",
+      "textur": "ST-002, Atlas von ST-044",
+      "maps": "keine eigenen",
+      "technik": "keine besonderen",
+      "integration": "1 bis 2 je Aussichtspunkt",
+      "maxDreieckeJeLod": [
+        400,
+        100,
+        16
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [
+        "ST-002",
+        "ST-044"
+      ],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "ST-052",
+      "name": "Murmeltier und Gämse",
+      "landschaft": "stelvio",
+      "prioritaet": "P3",
+      "herkunft": "NEU",
+      "beschreibung": "aufrecht stehendes Murmeltier, Gämse auf Fels",
+      "verwendungszweck": "seltene Überraschung",
+      "varianten": "2",
+      "masse": "0,5 m, 1,1 m",
+      "format": "GLB",
+      "dreieckeText": "1.000 / 300 / 60",
+      "textur": "512x512",
+      "maps": "F, N",
+      "technik": "ruhige Haltung",
+      "integration": "selten und mit Abstand",
+      "maxDreieckeJeLod": [
+        1000,
+        300,
+        60
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-053",
+      "name": "Marktstand",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P3",
+      "herkunft": "NEU",
+      "beschreibung": "Holzstand mit Stoffdach, Obst- und Blumenkisten",
+      "verwendungszweck": "Mittelpunkt eines kleinen Platzes",
+      "varianten": "2 (Obst, Blumen)",
+      "masse": "2,5 x 1,8 m",
+      "format": "GLB",
+      "dreieckeText": "1.500 / 400 / 60",
+      "textur": "1024x1024",
+      "maps": "F+A, N, R",
+      "technik": "keine Schrift",
+      "integration": "höchstens 3 je Platz",
+      "maxDreieckeJeLod": [
+        1500,
+        400,
+        60
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-054",
+      "name": "Brunnen",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P3",
+      "herkunft": "NEU",
+      "beschreibung": "runder Steinbrunnen mit Mittelsäule",
+      "verwendungszweck": "Zentrum des Hauptplatzes",
+      "varianten": "1",
+      "masse": "4 m Durchmesser, 2,5 m hoch",
+      "format": "GLB",
+      "dreieckeText": "2.000 / 500 / 80",
+      "textur": "1024x1024",
+      "maps": "F, N, R",
+      "technik": "ohne Wasser",
+      "integration": "Wasser macht das Spiel",
+      "maxDreieckeJeLod": [
+        2000,
+        500,
+        80
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-055",
+      "name": "Abgestellte Fahrzeuge",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P3",
+      "herkunft": "NEU",
+      "beschreibung": "Motorroller, kleiner dreirädriger Lieferwagen, Stadtfahrrad, frei gestaltet ohne Markenbezug",
+      "verwendungszweck": "Alltag in Seitenstraßen",
+      "varianten": "3",
+      "masse": "1,8 bis 3 m",
+      "format": "GLB",
+      "dreieckeText": "2.000 / 500 / 80",
+      "textur": "1024x1024 gemeinsam",
+      "maps": "F, N, R",
+      "technik": "keine realen Modelle nachbauen",
+      "integration": "nie auf der Fahrbahn",
+      "maxDreieckeJeLod": [
+        2000,
+        500,
+        80
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-062",
+      "name": "Leuchtturm an der Mole",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P3",
+      "herkunft": "NEU",
+      "beschreibung": "schlanker weißer Turm mit Laterne und Steinsockel",
+      "verwendungszweck": "Orientierungspunkt in der Ferne",
+      "varianten": "1",
+      "masse": "12 m hoch",
+      "format": "GLB",
+      "dreieckeText": "2.000 / 500 / 80",
+      "textur": "512x1024",
+      "maps": "F, N, R, E",
+      "technik": "Glas als eigenes Material",
+      "integration": "ein fester Ort",
+      "maxDreieckeJeLod": [
+        2000,
+        500,
+        80
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HA-063",
+      "name": "Katze und Möwe sitzend",
+      "landschaft": "hafenstadt",
+      "prioritaet": "P3",
+      "herkunft": "NEU",
+      "beschreibung": "schlafende Katze, sitzende Katze, stehende Möwe",
+      "verwendungszweck": "kleine Entdeckungen",
+      "varianten": "3",
+      "masse": "0,3 bis 0,5 m",
+      "format": "GLB",
+      "dreieckeText": "700 / 180 / 30",
+      "textur": "512x512",
+      "maps": "F",
+      "technik": "ruhige Haltung",
+      "integration": "auf Mauern und Pollern",
+      "maxDreieckeJeLod": [
+        700,
+        180,
+        30
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-029",
+      "name": "Pilzgruppe",
+      "landschaft": "herbstwald",
+      "prioritaet": "P3",
+      "herkunft": "ALT-11, neu als 3D-Modell",
+      "beschreibung": "Steinpilze, Fliegenpilze, kleine Baumpilze",
+      "verwendungszweck": "Details im Vordergrund",
+      "varianten": "3",
+      "masse": "0,1 bis 0,25 m",
+      "format": "GLB",
+      "dreieckeText": "300 / 60",
+      "textur": "512x512",
+      "maps": "F, N",
+      "technik": "Gruppen von 3 bis 7",
+      "integration": "am Stammfuß und an HE-031",
+      "maxDreieckeJeLod": [
+        300,
+        60
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [
+        "HE-031"
+      ],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-033",
+      "name": "Holzstapel und Hochsitz",
+      "landschaft": "herbstwald",
+      "prioritaet": "P3",
+      "herkunft": "NEU",
+      "beschreibung": "gestapelte Stämme am Wegrand, einfacher Hochsitz aus Holz",
+      "verwendungszweck": "Spuren von Waldarbeit",
+      "varianten": "2",
+      "masse": "Stapel 4 m lang, Hochsitz 4 m hoch",
+      "format": "GLB",
+      "dreieckeText": "1.200 / 300 / 50",
+      "textur": "Waldatlas",
+      "maps": "F, N, R",
+      "technik": "Stirnseiten mit Jahresringen",
+      "integration": "1 bis 2 je Strecke",
+      "maxDreieckeJeLod": [
+        1200,
+        300,
+        50
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": "Waldatlas (1024x1024)",
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    },
+    {
+      "id": "HE-034",
+      "name": "Eichhörnchen und Fuchs",
+      "landschaft": "herbstwald",
+      "prioritaet": "P3",
+      "herkunft": "NEU",
+      "beschreibung": "sitzendes Eichhörnchen, stehender Fuchs",
+      "verwendungszweck": "seltene Überraschung",
+      "varianten": "2",
+      "masse": "0,25 m, 0,4 m Schulterhöhe",
+      "format": "GLB",
+      "dreieckeText": "900 / 250 / 50",
+      "textur": "512x512",
+      "maps": "F, N",
+      "technik": "ruhige Haltung",
+      "integration": "selten",
+      "maxDreieckeJeLod": [
+        900,
+        250,
+        50
+      ],
+      "ursprungUndOrientierung": "Allgemeine Regel: Ursprung unten Mitte, Y oben, Vorderseite +Z",
+      "benoetigt": [],
+      "verwandt": [],
+      "gemeinsamerAtlas": null,
+      "bestand": {
+        "geliefert": null,
+        "erstimport": []
+      },
+      "aenderungswunsch": null
+    }
+  ]
+}
