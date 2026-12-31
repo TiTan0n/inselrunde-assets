@@ -15,7 +15,7 @@ Die ursprünglichen Prioritäten sind Paketnamen. Die neue fünfteilige Wunschli
 
 ## Folgeauftrag · fünf Teile
 
-9 von 107 IDs sind zugeordnet und geprüft. Für die Abnahme den Status im Manifest beachten. Die übrigen Einträge umfassen auch ältere Modelle, die nur ergänzt werden müssen.
+15 von 107 IDs sind zugeordnet und geprüft. Für die Abnahme den Status im Manifest beachten. Die übrigen Einträge umfassen auch ältere Modelle, die nur ergänzt werden müssen.
 
 ### P0
 
@@ -28,12 +28,12 @@ Die ursprünglichen Prioritäten sind Paketnamen. Die neue fünfteilige Wunschli
 - [x] HA-014 Kalkputz
 - [x] HA-015 Pflaster
 - [x] HA-022 Bruchsteinmauerwerk
-- [ ] HA-020 Dattelpalme
-- [ ] GE-010 Fichte
-- [ ] HE-010 Eiche
-- [ ] HE-011 Ahorn
-- [ ] HE-012 Birke
-- [ ] HE-013 Buche
+- [x] HA-020 Dattelpalme
+- [x] GE-010 Fichte
+- [x] HE-010 Eiche
+- [x] HE-011 Ahorn
+- [x] HE-012 Birke
+- [x] HE-013 Buche
 - [ ] ST-001 Alpenpanorama
 - [ ] ST-003 Felswände
 - [ ] ST-004 Felsbrocken

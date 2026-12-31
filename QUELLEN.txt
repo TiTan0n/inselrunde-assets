@@ -86,3 +86,9 @@ HA-013 | Dachziegel | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Cod
 HA-014 | Kalkputz | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
 HA-015 | Pflaster | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
 HA-022 | Bruchsteinmauerwerk | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+HA-020 | Dattelpalme | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-010 | Eiche | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-011 | Ahorn | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-012 | Birke | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+HE-013 | Buche | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
+GE-010 | Fichte | prozedurale Eigenproduktion | KI-gestützt mit ChatGPT/Codex und Python | keine Fremdassets, keine allgemeine Lizenz erteilt
