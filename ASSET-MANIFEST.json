@@ -54045,6 +54045,84 @@
       "size": 58814,
       "sha256": "93bc5d47b1a41d5986559022cf9b32510b875df919f0f8b45d0984f185f003d9",
       "priority": 0
+    },
+    "M2-A-REPORT.md": {
+      "sha": "046e6041db8d55e7bef4eab912f304c70fccc95a",
+      "size": 2274,
+      "sha256": "f1716dbd53f7f692f42c0317dde724927d0ddba6ef76c6f0d2b5a4a9a2be9d19",
+      "priority": 0
+    },
+    "previews/rebenland/m2-a_overview.jpg": {
+      "sha": "9b81eb043a5cb4c98bb1ac50cb5c39ee33984d32",
+      "size": 237911,
+      "sha256": "c35abb400a6605113781e1e745d94b8a208d0e8c27bd25e23fd7c8e6af17fb39",
+      "priority": 0
+    },
+    "previews/tannicht/m2-a_overview.jpg": {
+      "sha": "2e768c86fe3a279e5599a1eaf3b8b84316d9f5e9",
+      "size": 150712,
+      "sha256": "311f20ffef12db1b7f7a8ff53398f309d32020e916505f9a754216801972137d",
+      "priority": 0
+    },
+    "tools/m2-a/build.py": {
+      "sha": "c4caa27fa2d4afb1ff73efdee5747ebd49084c32",
+      "size": 4038,
+      "sha256": "76d4407e3feac8d6a88f7a5ed6789282c54b697db94d393696ceb3db9579cd71",
+      "priority": 0
+    },
+    "tools/m2-a/models.py": {
+      "sha": "fc22d69df973302e735ec972d40da63bc4f67a27",
+      "size": 6267,
+      "sha256": "369c680b28e3667b6eeb45b32329a213481edd22c226b5daca1e1ca6147d736b",
+      "priority": 0
+    },
+    "tools/m2-a/new_models.py": {
+      "sha": "03225b45a5198e3ac4301aa9f146bddd699a8cf4",
+      "size": 2660,
+      "sha256": "b5b526ccf6c489fc3a45caa8d356032cdf65f5ee0cf3683494884e06cbd6265f",
+      "priority": 0
+    },
+    "tools/m2-a/materials.py": {
+      "sha": "2187ef9181eb1703060b41303441313e3265abe0",
+      "size": 2721,
+      "sha256": "1dc5bb42640ebca3de9be61596a6cdd46c469220228249585751ef3d8abb76c7",
+      "priority": 0
+    },
+    "tools/m2-a/buildings.py": {
+      "sha": "c5ff20018126e9883f49367285a12bcd6eb5ad17",
+      "size": 5242,
+      "sha256": "70850d2ed72f585254fad0baff1ac8f4d21fd3e7046214b9aee93b5001b29d77",
+      "priority": 0
+    },
+    "tools/m2-a/forest.py": {
+      "sha": "c1ef5a766ddd90e3a7aef2c405961f1c256f96c9",
+      "size": 3038,
+      "sha256": "4acd21306dfd519baaf2377d939898b28882cb7647093867d8788da577a988e2",
+      "priority": 0
+    },
+    "tools/m2-a/farm.py": {
+      "sha": "b419e68eb0d72c177ea1298e7d1972a414bcca5e",
+      "size": 5021,
+      "sha256": "f5ece75e4475d77c85fbe57308cfbb157fbdfb883bcfabd7074c1a365ad5f50b",
+      "priority": 0
+    },
+    "tools/m2-a/preview.py": {
+      "sha": "9bd1b58c9d1ae2dba2b7d309f8304cdf2e26c8d2",
+      "size": 2116,
+      "sha256": "d15d274d721b26543dfbe3e1adcb47ba648823a25b2408249396881c9a1e0db1",
+      "priority": 0
+    },
+    "tools/m2-a/finish.py": {
+      "sha": "da3c1b8776d133569e0466720cc87915b958c458",
+      "size": 4861,
+      "sha256": "061dc66669dd47f95cace9a1d51d70e13ab5b0f162066b3c5bd1738d74413906",
+      "priority": 0
+    },
+    "tools/m2-a/README.md": {
+      "sha": "93a28f128982aad626f214c8c4ec4089d76cf434",
+      "size": 620,
+      "sha256": "4446448cfee006b7559fe2af8dd8cee4b4e9479c737578fb44a780351c8db81f",
+      "priority": 0
     }
   },
   "preferredIds": "Claude IDs override corresponding legacy entries. Keep old paths for compatibility."
