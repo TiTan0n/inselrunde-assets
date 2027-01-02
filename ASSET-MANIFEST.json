@@ -46280,6 +46280,134 @@
       "license": "LicenseRef-Inselrunde-No-General-Grant",
       "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
       "limitations": "Bestehende HA-022-Kalksteintextur; Geometrie in LOD2 sehr vereinfacht; nicht im Spiel geprüft"
+    },
+    {
+      "id": "RE-004",
+      "version": "1.0.0",
+      "priority": 0,
+      "status": "needs-review",
+      "type": "model",
+      "purpose": "Säulenpappel, zwei Varianten",
+      "paths": [
+        "rebenland/RE-004/re-004_poplar_a_v1_lod0.glb",
+        "rebenland/RE-004/re-004_poplar_a_v1_lod1.glb",
+        "rebenland/RE-004/re-004_poplar_a_v1_lod2.glb",
+        "rebenland/RE-004/re-004_poplar_b_v1_lod0.glb",
+        "rebenland/RE-004/re-004_poplar_b_v1_lod1.glb",
+        "rebenland/RE-004/re-004_poplar_b_v1_lod2.glb",
+        "previews/rebenland/RE-004/preview.jpg"
+      ],
+      "preview": "previews/rebenland/RE-004/preview.jpg",
+      "metersPerUnit": 1,
+      "dimensionsMeters": [
+        [
+          3.4,
+          16,
+          3.2
+        ],
+        [
+          3.4,
+          16,
+          3.2
+        ]
+      ],
+      "instanced": true,
+      "collider": false,
+      "lods": [
+        {
+          "path": "rebenland/RE-004/re-004_poplar_a_v1_lod0.glb",
+          "triangles": 786,
+          "dimensionsXYZ": [
+            3.4000000953674316,
+            16,
+            3.200000047683716
+          ],
+          "boundsMin": [
+            -1.7000000476837158,
+            0,
+            -1.600000023841858
+          ],
+          "level": 0
+        },
+        {
+          "path": "rebenland/RE-004/re-004_poplar_a_v1_lod1.glb",
+          "triangles": 150,
+          "dimensionsXYZ": [
+            3.4000000953674316,
+            16,
+            3.200000047683716
+          ],
+          "boundsMin": [
+            -1.7000000476837158,
+            0,
+            -1.600000023841858
+          ],
+          "level": 1
+        },
+        {
+          "path": "rebenland/RE-004/re-004_poplar_a_v1_lod2.glb",
+          "triangles": 60,
+          "dimensionsXYZ": [
+            3.4000000953674316,
+            16,
+            3.200000047683716
+          ],
+          "boundsMin": [
+            -1.7000000476837158,
+            0,
+            -1.600000023841858
+          ],
+          "level": 2
+        },
+        {
+          "path": "rebenland/RE-004/re-004_poplar_b_v1_lod0.glb",
+          "triangles": 786,
+          "dimensionsXYZ": [
+            3.4000000953674316,
+            16,
+            3.200000047683716
+          ],
+          "boundsMin": [
+            -1.7000000476837158,
+            0,
+            -1.600000023841858
+          ],
+          "level": 0
+        },
+        {
+          "path": "rebenland/RE-004/re-004_poplar_b_v1_lod1.glb",
+          "triangles": 150,
+          "dimensionsXYZ": [
+            3.4000000953674316,
+            16,
+            3.200000047683716
+          ],
+          "boundsMin": [
+            -1.7000000476837158,
+            0,
+            -1.600000023841858
+          ],
+          "level": 1
+        },
+        {
+          "path": "rebenland/RE-004/re-004_poplar_b_v1_lod2.glb",
+          "triangles": 60,
+          "dimensionsXYZ": [
+            3.4000000953674316,
+            16,
+            3.200000047683716
+          ],
+          "boundsMin": [
+            -1.7000000476837158,
+            0,
+            -1.600000023841858
+          ],
+          "level": 2
+        }
+      ],
+      "license": "LicenseRef-Inselrunde-No-General-Grant",
+      "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
+      "limitations": "GE-001 Zitrus-Laub als Näherung für Pappellaub; aus Fahrerhöhe starke Perspektive, LODs im Spiel ungeprüft"
     }
   ],
   "files": {
@@ -53050,6 +53178,48 @@
       "sha": "0e49984f86836a516720fa94a90e9879e2e96f80",
       "size": 49779,
       "sha256": "2e8bdaeb74940af58bb39c9fc17e07f154746c177d7475d9832cd1fba67a974d",
+      "priority": 0
+    },
+    "rebenland/RE-004/re-004_poplar_a_v1_lod0.glb": {
+      "sha": "8bcc6900915e93c9c219f55d73e1811fff42e8ec",
+      "size": 76520,
+      "sha256": "200e127c8684e4706acd6519a4067ea5e678c993e6fb42f462a491c8e5e74a08",
+      "priority": 0
+    },
+    "rebenland/RE-004/re-004_poplar_a_v1_lod1.glb": {
+      "sha": "75c0a2ef38faae81c800f5640e2748ceec0b07d1",
+      "size": 17048,
+      "sha256": "2998fb31c1cec5b125fad24ff1257b92197850bd829a3ce1729732e6a4ba7efd",
+      "priority": 0
+    },
+    "rebenland/RE-004/re-004_poplar_a_v1_lod2.glb": {
+      "sha": "c58ed05fcfa8a203b60f160edb6b6936a017513b",
+      "size": 8752,
+      "sha256": "12ac4ce604bf3414ad1c6811db6bfbb985c0cbf396f3e4ce1f096ef87afed064",
+      "priority": 0
+    },
+    "rebenland/RE-004/re-004_poplar_b_v1_lod0.glb": {
+      "sha": "cdd9d8b41be8a4f30f90a5244cd0d1e90d403cd6",
+      "size": 76520,
+      "sha256": "8835dc054db3f3256db78fe40deec42aa98b6dcb492e2c6348ffc56444e57980",
+      "priority": 0
+    },
+    "rebenland/RE-004/re-004_poplar_b_v1_lod1.glb": {
+      "sha": "38408cc5602a7e68414f6fca41a8ae3c479a2d1c",
+      "size": 17044,
+      "sha256": "c2bb1bca096e0b3d7a117da8da34e4e5a91fb47e4d59f96123759972fd3bc46e",
+      "priority": 0
+    },
+    "rebenland/RE-004/re-004_poplar_b_v1_lod2.glb": {
+      "sha": "4b939d8c2202ebe5dd4185dd0b907fb866f72eb1",
+      "size": 8752,
+      "sha256": "9dcd56e627837c0d7bbe3e044fc23b75544e17a802dbeec254b51af031035031",
+      "priority": 0
+    },
+    "previews/rebenland/RE-004/preview.jpg": {
+      "sha": "a41428cd59143416e4cb1a7d6dae1661c472c955",
+      "size": 51160,
+      "sha256": "d02ac937f81f8e19624f553bf86052b6a886e795972ada47f7f7aa4b4dd01d02",
       "priority": 0
     }
   },

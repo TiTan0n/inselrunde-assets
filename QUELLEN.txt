@@ -190,3 +190,4 @@ HE-034 | Eichhörnchen und Fuchs | v1 | prozedurale Eigenproduktion | KI-gestüt
 RE-001 | Weinlaub-Atlas, vier Karten | v1 | Prozedurale KI-gestützte Eigenproduktion (ChatGPT/Codex, Python) | keine Fremdassets; vorhandene Inselrunde-Texturen ggf. wiederverwendet | keine allgemeine Lizenz erteilt
 RE-002 | Rebzeile, 4-m-Segment, zwei Varianten | v1 | Prozedurale KI-gestützte Eigenproduktion (ChatGPT/Codex, Python) | keine Fremdassets; vorhandene Inselrunde-Texturen ggf. wiederverwendet | keine allgemeine Lizenz erteilt
 RE-003 | Trockenmauer, 4-m-Segment und Endstück | v1 | Prozedurale KI-gestützte Eigenproduktion (ChatGPT/Codex, Python) | keine Fremdassets; vorhandene Inselrunde-Texturen ggf. wiederverwendet | keine allgemeine Lizenz erteilt
+RE-004 | Säulenpappel, zwei Varianten | v1 | Prozedurale KI-gestützte Eigenproduktion (ChatGPT/Codex, Python) | keine Fremdassets; vorhandene Inselrunde-Texturen ggf. wiederverwendet | keine allgemeine Lizenz erteilt
