@@ -46813,6 +46813,59 @@
       "license": "LicenseRef-Inselrunde-No-General-Grant",
       "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
       "limitations": "Vorhandene bilberry-mixed-Karte, keine neuen Blatttexturen; im Spiel ungeprüft"
+    },
+    {
+      "id": "TA-003",
+      "version": "1.0.0",
+      "priority": 0,
+      "status": "needs-review",
+      "type": "atlas",
+      "purpose": "Holz-Atlas, Bretter, Schindeln, Balken und Stirnholz",
+      "paths": [
+        "tannicht/TA-003/ta-003_wood_v1_f.png",
+        "tannicht/TA-003/ta-003_wood_v1_n.png",
+        "tannicht/TA-003/ta-003_wood_v1_r.png",
+        "previews/tannicht/TA-003/preview.jpg",
+        "tannicht/TA-003/ta-003_wood_v1.json"
+      ],
+      "preview": "previews/tannicht/TA-003/preview.jpg",
+      "metersPerUnit": 1,
+      "dimensionsMeters": [],
+      "instanced": false,
+      "collider": false,
+      "lods": [],
+      "textures": {
+        "tannicht/TA-003/ta-003_wood_v1_f.png": {
+          "resolution": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "slot": "map",
+          "colorSpace": "sRGB"
+        },
+        "tannicht/TA-003/ta-003_wood_v1_n.png": {
+          "resolution": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "slot": "normalMap",
+          "colorSpace": "linear"
+        },
+        "tannicht/TA-003/ta-003_wood_v1_r.png": {
+          "resolution": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "slot": "roughnessMap",
+          "colorSpace": "linear"
+        }
+      },
+      "license": "LicenseRef-Inselrunde-No-General-Grant",
+      "origin": "Prozedurale Eigenproduktion",
+      "limitations": "Vier Felder, UV-JSON; nicht als gesamter Atlas kachelbar; im Spiel ungeprüft"
     }
   ],
   "files": {
@@ -53763,6 +53816,36 @@
       "sha": "e30870eeb032cb8226877f501413ff36a34e4a0a",
       "size": 17808,
       "sha256": "40dcebf9c3a8d1a6096853bb5856953bc452d43d497db54485d2e5143505ceb5",
+      "priority": 0
+    },
+    "tannicht/TA-003/ta-003_wood_v1_f.png": {
+      "sha": "bf2284512f478cb6858584be6fde35aada6eb49f",
+      "size": 522250,
+      "sha256": "a03dc563563bcf30a67996ab279607acb187b5589a5f11d633d92af573744fe9",
+      "priority": 0
+    },
+    "tannicht/TA-003/ta-003_wood_v1_n.png": {
+      "sha": "3402173d1e0d929d07e5c9bf8cfa79c903453312",
+      "size": 1284677,
+      "sha256": "80af50b4a1016b1fa2dd3e94679094e07a36f4a70a07ece02a67db14e13d9cfe",
+      "priority": 0
+    },
+    "tannicht/TA-003/ta-003_wood_v1_r.png": {
+      "sha": "7895cff668256b433bf6094792669eeeaf45f957",
+      "size": 128810,
+      "sha256": "75309706ef4984a19476e0ab1c0f53b323abe08b29819b5437c6a02f31e0bf23",
+      "priority": 0
+    },
+    "previews/tannicht/TA-003/preview.jpg": {
+      "sha": "aa49a408dfc2ed75703f74bdf137b25946517212",
+      "size": 99794,
+      "sha256": "b69162879a5c045b6748d0eb30fcafd31cf8a2f9bffd9ced6715c32324e8f203",
+      "priority": 0
+    },
+    "tannicht/TA-003/ta-003_wood_v1.json": {
+      "sha": "58b32ed13a54bc037ac0a19701b1d77fd1350a51",
+      "size": 486,
+      "sha256": "8e1ec7df44c08edd1241b1c2f70ba03cbd2c2469bb53dfb3ad5f5cad5555f0a8",
       "priority": 0
     }
   },
