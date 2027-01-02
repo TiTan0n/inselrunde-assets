@@ -46866,6 +46866,81 @@
       "license": "LicenseRef-Inselrunde-No-General-Grant",
       "origin": "Prozedurale Eigenproduktion",
       "limitations": "Vier Felder, UV-JSON; nicht als gesamter Atlas kachelbar; im Spiel ungeprüft"
+    },
+    {
+      "id": "TA-004",
+      "version": "1.0.0",
+      "priority": 0,
+      "status": "needs-review",
+      "type": "model",
+      "purpose": "Schwarzwaldhof mit Walmdach, Balkon und Blumen",
+      "paths": [
+        "tannicht/TA-004/ta-004_farmhouse_v1_lod0.glb",
+        "tannicht/TA-004/ta-004_farmhouse_v1_lod1.glb",
+        "tannicht/TA-004/ta-004_farmhouse_v1_lod2.glb",
+        "previews/tannicht/TA-004/preview.jpg"
+      ],
+      "preview": "previews/tannicht/TA-004/preview.jpg",
+      "metersPerUnit": 1,
+      "dimensionsMeters": [
+        [
+          16,
+          11,
+          12
+        ]
+      ],
+      "instanced": false,
+      "collider": false,
+      "lods": [
+        {
+          "path": "tannicht/TA-004/ta-004_farmhouse_v1_lod0.glb",
+          "triangles": 2984,
+          "dimensionsXYZ": [
+            16,
+            11,
+            12
+          ],
+          "boundsMin": [
+            -8,
+            0,
+            -6
+          ],
+          "level": 0
+        },
+        {
+          "path": "tannicht/TA-004/ta-004_farmhouse_v1_lod1.glb",
+          "triangles": 698,
+          "dimensionsXYZ": [
+            16,
+            11,
+            12
+          ],
+          "boundsMin": [
+            -8,
+            0,
+            -6
+          ],
+          "level": 1
+        },
+        {
+          "path": "tannicht/TA-004/ta-004_farmhouse_v1_lod2.glb",
+          "triangles": 76,
+          "dimensionsXYZ": [
+            16,
+            11,
+            12
+          ],
+          "boundsMin": [
+            -8,
+            0,
+            -6
+          ],
+          "level": 2
+        }
+      ],
+      "license": "LicenseRef-Inselrunde-No-General-Grant",
+      "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
+      "limitations": "TA-003 Holzatlas, HA-014 Putz; Blumen als vereinfachte Geometrie, im Spiel ungeprüft"
     }
   ],
   "files": {
@@ -53846,6 +53921,30 @@
       "sha": "58b32ed13a54bc037ac0a19701b1d77fd1350a51",
       "size": 486,
       "sha256": "8e1ec7df44c08edd1241b1c2f70ba03cbd2c2469bb53dfb3ad5f5cad5555f0a8",
+      "priority": 0
+    },
+    "tannicht/TA-004/ta-004_farmhouse_v1_lod0.glb": {
+      "sha": "8b1da9a3a906cfe23c40acdd692d9fe1ac2ea102",
+      "size": 277108,
+      "sha256": "680a45603417604d7d1c1a9d91343f509b3e0b0ae15956922f9cb8e377365815",
+      "priority": 0
+    },
+    "tannicht/TA-004/ta-004_farmhouse_v1_lod1.glb": {
+      "sha": "881739289a65c701b333a083d3c1421ba4231bdd",
+      "size": 68892,
+      "sha256": "380e81fc46ac249558fd0774470a44430a41402d4bae3cc1040c32ec59c9ed51",
+      "priority": 0
+    },
+    "tannicht/TA-004/ta-004_farmhouse_v1_lod2.glb": {
+      "sha": "5990a3a20ba6ee0d31cfb5bdc946f1437b0109e5",
+      "size": 10360,
+      "sha256": "c9bf3cc232e1af02900d259bb6978e1a1bdeed6711325b8c3dfe638d73fa7982",
+      "priority": 0
+    },
+    "previews/tannicht/TA-004/preview.jpg": {
+      "sha": "7bb7ec2f5163c29e6012d3ba5813cdaba869a95f",
+      "size": 58304,
+      "sha256": "9742faedc25c35736df7449b786796d1514c9d0df23b97a159b735cfbb11b51c",
       "priority": 0
     }
   },
