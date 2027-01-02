@@ -46408,6 +46408,58 @@
       "license": "LicenseRef-Inselrunde-No-General-Grant",
       "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
       "limitations": "GE-001 Zitrus-Laub als Näherung für Pappellaub; aus Fahrerhöhe starke Perspektive, LODs im Spiel ungeprüft"
+    },
+    {
+      "id": "RE-005",
+      "version": "1.0.0",
+      "priority": 0,
+      "status": "needs-review",
+      "type": "texture",
+      "purpose": "Schieferdach-Kachel, F/N/R 1024",
+      "paths": [
+        "rebenland/RE-005/re-005_slate_v1_f.png",
+        "rebenland/RE-005/re-005_slate_v1_n.png",
+        "rebenland/RE-005/re-005_slate_v1_r.png",
+        "previews/rebenland/RE-005/preview.jpg"
+      ],
+      "preview": "previews/rebenland/RE-005/preview.jpg",
+      "metersPerUnit": 1,
+      "dimensionsMeters": [],
+      "instanced": false,
+      "collider": false,
+      "lods": [],
+      "textures": {
+        "rebenland/RE-005/re-005_slate_v1_f.png": {
+          "resolution": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "slot": "map",
+          "colorSpace": "sRGB"
+        },
+        "rebenland/RE-005/re-005_slate_v1_n.png": {
+          "resolution": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "slot": "normalMap",
+          "colorSpace": "linear"
+        },
+        "rebenland/RE-005/re-005_slate_v1_r.png": {
+          "resolution": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "slot": "roughnessMap",
+          "colorSpace": "linear"
+        }
+      },
+      "license": "LicenseRef-Inselrunde-No-General-Grant",
+      "origin": "Prozedurale Eigenproduktion",
+      "limitations": "Periodische Schieferdeckung; keine Beleuchtung eingebacken; im Spiel ungeprüft"
     }
   ],
   "files": {
@@ -53220,6 +53272,30 @@
       "sha": "a41428cd59143416e4cb1a7d6dae1661c472c955",
       "size": 51160,
       "sha256": "d02ac937f81f8e19624f553bf86052b6a886e795972ada47f7f7aa4b4dd01d02",
+      "priority": 0
+    },
+    "rebenland/RE-005/re-005_slate_v1_f.png": {
+      "sha": "295a30273b344ed9cb5f95d5af5d0f015b17cd50",
+      "size": 505973,
+      "sha256": "3c7d8f8653831b9f9d52cfd4186aa18bd53bf1fbf3d5440d798fbf6aa2c8fe34",
+      "priority": 0
+    },
+    "rebenland/RE-005/re-005_slate_v1_n.png": {
+      "sha": "83dbd3380f61507ff7591229a937a233b55ea3f7",
+      "size": 1184857,
+      "sha256": "1d534f23e40c8137c26c4e0e775876dae3952e4f7aea6481d863e36bdac65e95",
+      "priority": 0
+    },
+    "rebenland/RE-005/re-005_slate_v1_r.png": {
+      "sha": "4673780ece515530289c201500435647d55f105d",
+      "size": 219324,
+      "sha256": "680d1e29be8fa2ca42cebb69a33fe6112133c2faf3ba3e9487b6a56bc1f4f97f",
+      "priority": 0
+    },
+    "previews/rebenland/RE-005/preview.jpg": {
+      "sha": "600cb82031e8599179d67be101349e5d5b062756",
+      "size": 81972,
+      "sha256": "e9564f4ac3fdba6ed30f93478dfee9e76425c27dfb031e0cc90b2dd1b7517ddb",
       "priority": 0
     }
   },
