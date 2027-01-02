@@ -46613,131 +46613,143 @@
     },
     {
       "id": "TA-001",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "priority": 0,
       "status": "needs-review",
       "type": "model",
       "purpose": "Weißtanne, 26 m, zwei Varianten",
       "paths": [
-        "tannicht/TA-001/ta-001_silverfir_a_v1_lod0.glb",
-        "tannicht/TA-001/ta-001_silverfir_a_v1_lod1.glb",
-        "tannicht/TA-001/ta-001_silverfir_a_v1_lod2.glb",
-        "tannicht/TA-001/ta-001_silverfir_b_v1_lod0.glb",
-        "tannicht/TA-001/ta-001_silverfir_b_v1_lod1.glb",
-        "tannicht/TA-001/ta-001_silverfir_b_v1_lod2.glb",
-        "previews/tannicht/TA-001/preview.jpg"
+        "tannicht/TA-001/ta-001_silverfir_a_v2_lod0.glb",
+        "tannicht/TA-001/ta-001_silverfir_a_v2_lod1.glb",
+        "tannicht/TA-001/ta-001_silverfir_a_v2_lod2.glb",
+        "tannicht/TA-001/ta-001_silverfir_b_v2_lod0.glb",
+        "tannicht/TA-001/ta-001_silverfir_b_v2_lod1.glb",
+        "tannicht/TA-001/ta-001_silverfir_b_v2_lod2.glb",
+        "tannicht/TA-001/ta-001_canopy_v2_f.png",
+        "previews/tannicht/TA-001/preview_v2.jpg"
       ],
-      "preview": "previews/tannicht/TA-001/preview.jpg",
+      "preview": "previews/tannicht/TA-001/preview_v2.jpg",
       "metersPerUnit": 1,
       "dimensionsMeters": [
         [
-          9.17650032043457,
+          9.180000305175781,
           26,
-          9.61520004272461
+          9.619999885559082
         ],
         [
-          9.7253999710083,
+          9.729999542236328,
           26,
-          10.275199890136719
+          10.279999732971191
         ]
       ],
       "instanced": true,
       "collider": false,
       "lods": [
         {
-          "path": "tannicht/TA-001/ta-001_silverfir_a_v1_lod0.glb",
-          "triangles": 2154,
+          "path": "tannicht/TA-001/ta-001_silverfir_a_v2_lod0.glb",
+          "triangles": 2298,
           "dimensionsXYZ": [
-            9.17650032043457,
+            9.180000305175781,
             26,
-            9.61520004272461
+            9.619999885559082
           ],
           "boundsMin": [
-            -4.355199813842773,
+            -4.68720006942749,
             0,
-            -4.722899913787842
+            -4.540299892425537
           ],
           "level": 0
         },
         {
-          "path": "tannicht/TA-001/ta-001_silverfir_a_v1_lod1.glb",
-          "triangles": 378,
+          "path": "tannicht/TA-001/ta-001_silverfir_a_v2_lod1.glb",
+          "triangles": 406,
           "dimensionsXYZ": [
-            9.112199783325195,
+            9.180000305175781,
             26,
-            9.184399604797363
+            9.619999885559082
           ],
           "boundsMin": [
-            -4.736800193786621,
+            -4.754899978637695,
             0,
-            -4.439199924468994
+            -4.993000030517578
           ],
           "level": 1
         },
         {
-          "path": "tannicht/TA-001/ta-001_silverfir_a_v1_lod2.glb",
-          "triangles": 124,
+          "path": "tannicht/TA-001/ta-001_silverfir_a_v2_lod2.glb",
+          "triangles": 54,
           "dimensionsXYZ": [
-            6.920199871063232,
+            9.180000305175781,
             26,
-            6.764400005340576
+            9.619999885559082
           ],
           "boundsMin": [
-            -3.647700071334839,
+            -4.590000152587891,
             0,
-            -3.1164000034332275
+            -4.809999942779541
           ],
           "level": 2
         },
         {
-          "path": "tannicht/TA-001/ta-001_silverfir_b_v1_lod0.glb",
-          "triangles": 2154,
+          "path": "tannicht/TA-001/ta-001_silverfir_b_v2_lod0.glb",
+          "triangles": 2298,
           "dimensionsXYZ": [
-            9.7253999710083,
+            9.729999542236328,
             26,
-            10.275199890136719
+            10.279999732971191
           ],
           "boundsMin": [
-            -5.283100128173828,
+            -4.753499984741211,
             0,
-            -5.41480016708374
+            -4.894700050354004
           ],
           "level": 0
         },
         {
-          "path": "tannicht/TA-001/ta-001_silverfir_b_v1_lod1.glb",
-          "triangles": 378,
+          "path": "tannicht/TA-001/ta-001_silverfir_b_v2_lod1.glb",
+          "triangles": 406,
           "dimensionsXYZ": [
-            10.031800270080566,
+            9.729999542236328,
             26,
-            10.011099815368652
+            10.279999732971191
           ],
           "boundsMin": [
-            -5.31879997253418,
+            -4.8684000968933105,
             0,
-            -5.059500217437744
+            -5.071499824523926
           ],
           "level": 1
         },
         {
-          "path": "tannicht/TA-001/ta-001_silverfir_b_v1_lod2.glb",
-          "triangles": 124,
+          "path": "tannicht/TA-001/ta-001_silverfir_b_v2_lod2.glb",
+          "triangles": 54,
           "dimensionsXYZ": [
-            7.026700019836426,
+            9.729999542236328,
             26,
-            6.878600120544434
+            10.279999732971191
           ],
           "boundsMin": [
-            -3.547800064086914,
+            -4.864999771118164,
             0,
-            -3.327199935913086
+            -5.139999866485596
           ],
           "level": 2
         }
       ],
       "license": "LicenseRef-Inselrunde-No-General-Grant",
       "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
-      "limitations": "GE-001 Fichtenzweige als Tannennadel-Näherung; LOD2 aufgerichtete Blattsprays; im Spiel ungeprüft"
+      "limitations": "GE-001 Fichtenzweige als botanische Näherung; LOD2 gekreuzte Kronenkarten, alpha-overdraw und LOD-Wechsel im Spiel ungeprüft",
+      "textures": {
+        "tannicht/TA-001/ta-001_canopy_v2_f.png": {
+          "resolution": [
+            1024,
+            1024
+          ],
+          "channels": "RGBA",
+          "slot": "map",
+          "colorSpace": "sRGB"
+        }
+      }
     },
     {
       "id": "TA-002",
@@ -54122,6 +54134,54 @@
       "sha": "93a28f128982aad626f214c8c4ec4089d76cf434",
       "size": 620,
       "sha256": "4446448cfee006b7559fe2af8dd8cee4b4e9479c737578fb44a780351c8db81f",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_silverfir_a_v2_lod0.glb": {
+      "sha": "39152fa47208c5ea96c8057543e4a4f52ac88c9b",
+      "size": 218928,
+      "sha256": "fea6e4999d7c3e9eef871e07bccd3278a68b207d55604e20890c2939b83861d5",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_silverfir_a_v2_lod1.glb": {
+      "sha": "9068d310449487b0732d91a1f61f719c1cbed004",
+      "size": 41064,
+      "sha256": "51eaad3ca863c27df10cd7902ce53795276c87c69d0d8f4c0e75642a447de0d6",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_silverfir_a_v2_lod2.glb": {
+      "sha": "3edcf8d0bcd5db695f089c0254c05384ac8983db",
+      "size": 7920,
+      "sha256": "cb41f23d564d2825271b4e2ba3197957f36a889a1962c720d4618a347eed1eef",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_silverfir_b_v2_lod0.glb": {
+      "sha": "414f6a7bac400b298c0f64dcbb14599eef27d253",
+      "size": 218932,
+      "sha256": "9cab7c5dd1568e6e57b60ca62ab4c554e4dac8d01eb466cad8ed1402154131ed",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_silverfir_b_v2_lod1.glb": {
+      "sha": "1afca045bd31275e5263bcbe2fd2b8ebdee343d0",
+      "size": 41064,
+      "sha256": "95c30d0756114d5e02b1eb95ac79ee1018cf20faf604405d9ecd530ce9bd8e55",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_silverfir_b_v2_lod2.glb": {
+      "sha": "0b13fc37f9e404cc70ba27a2206f6e349d88a6e1",
+      "size": 7920,
+      "sha256": "9f68c8a773acc90e7a637852634045c1c979011f016bb935f3394a70dca160cd",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_canopy_v2_f.png": {
+      "sha": "64fd6ae2639f9a18d0b5d5ae4c96d9890126ed6a",
+      "size": 1568996,
+      "sha256": "98bbff469dcb2a076e3115da14b7e74414737d30bd45374d44d2a2717a6934c4",
+      "priority": 0
+    },
+    "previews/tannicht/TA-001/preview_v2.jpg": {
+      "sha": "4ae2325588ba06c82615a4f000add6a6aa9dccfb",
+      "size": 59376,
+      "sha256": "92dab859283901fd87af125f9bae2125285bf3dd75d6e77834d8813b995f2adc",
       "priority": 0
     }
   },
