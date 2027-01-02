@@ -46460,6 +46460,81 @@
       "license": "LicenseRef-Inselrunde-No-General-Grant",
       "origin": "Prozedurale Eigenproduktion",
       "limitations": "Periodische Schieferdeckung; keine Beleuchtung eingebacken; im Spiel ungeprüft"
+    },
+    {
+      "id": "RE-006",
+      "version": "1.0.0",
+      "priority": 0,
+      "status": "needs-review",
+      "type": "model",
+      "purpose": "Weingut mit Schieferdach und Sprossenfenstern",
+      "paths": [
+        "rebenland/RE-006/re-006_winery_v1_lod0.glb",
+        "rebenland/RE-006/re-006_winery_v1_lod1.glb",
+        "rebenland/RE-006/re-006_winery_v1_lod2.glb",
+        "previews/rebenland/RE-006/preview.jpg"
+      ],
+      "preview": "previews/rebenland/RE-006/preview.jpg",
+      "metersPerUnit": 1,
+      "dimensionsMeters": [
+        [
+          16,
+          10,
+          9
+        ]
+      ],
+      "instanced": false,
+      "collider": false,
+      "lods": [
+        {
+          "path": "rebenland/RE-006/re-006_winery_v1_lod0.glb",
+          "triangles": 2928,
+          "dimensionsXYZ": [
+            16,
+            10,
+            9
+          ],
+          "boundsMin": [
+            -8,
+            0,
+            -4.5
+          ],
+          "level": 0
+        },
+        {
+          "path": "rebenland/RE-006/re-006_winery_v1_lod1.glb",
+          "triangles": 416,
+          "dimensionsXYZ": [
+            16,
+            10,
+            9
+          ],
+          "boundsMin": [
+            -8,
+            0,
+            -4.5
+          ],
+          "level": 1
+        },
+        {
+          "path": "rebenland/RE-006/re-006_winery_v1_lod2.glb",
+          "triangles": 102,
+          "dimensionsXYZ": [
+            16,
+            10,
+            9
+          ],
+          "boundsMin": [
+            -8,
+            0,
+            -4.5
+          ],
+          "level": 2
+        }
+      ],
+      "license": "LicenseRef-Inselrunde-No-General-Grant",
+      "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
+      "limitations": "HA-014 Putz und RE-005 Schiefer; eigenständige Fenstergeometrie statt HA-012; Fenster nicht transparent; im Spiel ungeprüft"
     }
   ],
   "files": {
@@ -53296,6 +53371,30 @@
       "sha": "600cb82031e8599179d67be101349e5d5b062756",
       "size": 81972,
       "sha256": "e9564f4ac3fdba6ed30f93478dfee9e76425c27dfb031e0cc90b2dd1b7517ddb",
+      "priority": 0
+    },
+    "rebenland/RE-006/re-006_winery_v1_lod0.glb": {
+      "sha": "bf6642d6f296d74d26af66185355ef60749a531e",
+      "size": 278360,
+      "sha256": "6b3bdb8ff2779c8a61169a27bdeec1307d0d20d7a5ef445556381fe5f387a335",
+      "priority": 0
+    },
+    "rebenland/RE-006/re-006_winery_v1_lod1.glb": {
+      "sha": "11a4bca4d91900fbf5d8467c352e2762af0175fa",
+      "size": 42212,
+      "sha256": "fdf921aedda95181dfb251575adee34d552022695f25185dcc575524c8fd4c52",
+      "priority": 0
+    },
+    "rebenland/RE-006/re-006_winery_v1_lod2.glb": {
+      "sha": "3e912ca1be408f2757963fe7478281b0942d22cf",
+      "size": 12688,
+      "sha256": "623a35e53d092eee23d59d31cb20dbd6b840350ff4a0d3c6adbce1243a69522e",
+      "priority": 0
+    },
+    "previews/rebenland/RE-006/preview.jpg": {
+      "sha": "1ca70007e45e869b7fc0798a56c589bc1254714c",
+      "size": 60861,
+      "sha256": "2c929e2562b54fa81ec931702d18de0707afbbc15f3deea520b55bf086349cb3",
       "priority": 0
     }
   },
