@@ -46941,6 +46941,81 @@
       "license": "LicenseRef-Inselrunde-No-General-Grant",
       "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
       "limitations": "TA-003 Holzatlas, HA-014 Putz; Blumen als vereinfachte Geometrie, im Spiel ungeprüft"
+    },
+    {
+      "id": "TA-005",
+      "version": "1.0.0",
+      "priority": 0,
+      "status": "needs-review",
+      "type": "model",
+      "purpose": "Offener Holzschuppen mit Brennholzstapel",
+      "paths": [
+        "tannicht/TA-005/ta-005_woodshed_v1_lod0.glb",
+        "tannicht/TA-005/ta-005_woodshed_v1_lod1.glb",
+        "tannicht/TA-005/ta-005_woodshed_v1_lod2.glb",
+        "previews/tannicht/TA-005/preview.jpg"
+      ],
+      "preview": "previews/tannicht/TA-005/preview.jpg",
+      "metersPerUnit": 1,
+      "dimensionsMeters": [
+        [
+          9,
+          4,
+          5
+        ]
+      ],
+      "instanced": false,
+      "collider": false,
+      "lods": [
+        {
+          "path": "tannicht/TA-005/ta-005_woodshed_v1_lod0.glb",
+          "triangles": 1196,
+          "dimensionsXYZ": [
+            9,
+            4,
+            5
+          ],
+          "boundsMin": [
+            -4.5,
+            0,
+            -2.5
+          ],
+          "level": 0
+        },
+        {
+          "path": "tannicht/TA-005/ta-005_woodshed_v1_lod1.glb",
+          "triangles": 192,
+          "dimensionsXYZ": [
+            9,
+            4,
+            5
+          ],
+          "boundsMin": [
+            -4.5,
+            0,
+            -2.5
+          ],
+          "level": 1
+        },
+        {
+          "path": "tannicht/TA-005/ta-005_woodshed_v1_lod2.glb",
+          "triangles": 42,
+          "dimensionsXYZ": [
+            9,
+            4,
+            5
+          ],
+          "boundsMin": [
+            -4.5,
+            0,
+            -2.5
+          ],
+          "level": 2
+        }
+      ],
+      "license": "LicenseRef-Inselrunde-No-General-Grant",
+      "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
+      "limitations": "TA-003 Holzatlas, LOD1/2 vereinfachter Holzstapel; offene Rückseiten der verdeckten Scheite; im Spiel ungeprüft"
     }
   ],
   "files": {
@@ -53945,6 +54020,30 @@
       "sha": "7bb7ec2f5163c29e6012d3ba5813cdaba869a95f",
       "size": 58304,
       "sha256": "9742faedc25c35736df7449b786796d1514c9d0df23b97a159b735cfbb11b51c",
+      "priority": 0
+    },
+    "tannicht/TA-005/ta-005_woodshed_v1_lod0.glb": {
+      "sha": "70b5b0ed3e7b6744e0dcc5523d083faaa61c607b",
+      "size": 109660,
+      "sha256": "56e2d4dc76c5a7d5e11f317847e26f52dd3cf1db1cf9768fbbdcbcc7268dc3e8",
+      "priority": 0
+    },
+    "tannicht/TA-005/ta-005_woodshed_v1_lod1.glb": {
+      "sha": "fdb76b04c7f34d9f3b6a9bc786fa79b8eb0436e6",
+      "size": 20200,
+      "sha256": "89dc0cf796c4675953a81cd9b15b5b7f9974a9a7d367dc5f10113ecf5a12870f",
+      "priority": 0
+    },
+    "tannicht/TA-005/ta-005_woodshed_v1_lod2.glb": {
+      "sha": "fc4ce83435db43c814a41cad332050122d012dcb",
+      "size": 6092,
+      "sha256": "d03f154d895c05e0610cb6b4fe0e78a108e42a330286c6b1d645a10bb6340612",
+      "priority": 0
+    },
+    "previews/tannicht/TA-005/preview.jpg": {
+      "sha": "5a571db534b28d94341dc02afef76f1ebc85ec26",
+      "size": 58814,
+      "sha256": "93bc5d47b1a41d5986559022cf9b32510b875df919f0f8b45d0984f185f003d9",
       "priority": 0
     }
   },
