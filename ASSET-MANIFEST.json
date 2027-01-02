@@ -46738,6 +46738,81 @@
       "license": "LicenseRef-Inselrunde-No-General-Grant",
       "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
       "limitations": "GE-001 Fichtenzweige als Tannennadel-Näherung; LOD2 aufgerichtete Blattsprays; im Spiel ungeprüft"
+    },
+    {
+      "id": "TA-002",
+      "version": "1.0.0",
+      "priority": 0,
+      "status": "needs-review",
+      "type": "model",
+      "purpose": "Heidelbeerbusch, HE-025 Laubkarten",
+      "paths": [
+        "tannicht/TA-002/ta-002_blueberry_v1_lod0.glb",
+        "tannicht/TA-002/ta-002_blueberry_v1_lod1.glb",
+        "tannicht/TA-002/ta-002_blueberry_v1_lod2.glb",
+        "previews/tannicht/TA-002/preview.jpg"
+      ],
+      "preview": "previews/tannicht/TA-002/preview.jpg",
+      "metersPerUnit": 1,
+      "dimensionsMeters": [
+        [
+          0.9,
+          0.6,
+          0.85
+        ]
+      ],
+      "instanced": true,
+      "collider": false,
+      "lods": [
+        {
+          "path": "tannicht/TA-002/ta-002_blueberry_v1_lod0.glb",
+          "triangles": 124,
+          "dimensionsXYZ": [
+            0.8999999761581421,
+            0.6000000238418579,
+            0.8500000238418579
+          ],
+          "boundsMin": [
+            -0.44999998807907104,
+            0,
+            -0.42500001192092896
+          ],
+          "level": 0
+        },
+        {
+          "path": "tannicht/TA-002/ta-002_blueberry_v1_lod1.glb",
+          "triangles": 36,
+          "dimensionsXYZ": [
+            0.8999999761581421,
+            0.6000000238418579,
+            0.8500000238418579
+          ],
+          "boundsMin": [
+            -0.44999998807907104,
+            0,
+            -0.42500001192092896
+          ],
+          "level": 1
+        },
+        {
+          "path": "tannicht/TA-002/ta-002_blueberry_v1_lod2.glb",
+          "triangles": 12,
+          "dimensionsXYZ": [
+            0.8999999761581421,
+            0.6000000238418579,
+            0.8500000238418579
+          ],
+          "boundsMin": [
+            -0.44999998807907104,
+            0,
+            -0.42500001192092896
+          ],
+          "level": 2
+        }
+      ],
+      "license": "LicenseRef-Inselrunde-No-General-Grant",
+      "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
+      "limitations": "Vorhandene bilberry-mixed-Karte, keine neuen Blatttexturen; im Spiel ungeprüft"
     }
   ],
   "files": {
@@ -53664,6 +53739,30 @@
       "sha": "8aaa334e93a9327e7c8850814a87bd53eaf05133",
       "size": 54233,
       "sha256": "1612169246bdbf2052b5dee6a0142cbd47bf6860ffda32a45b417f0ca8e2f4dc",
+      "priority": 0
+    },
+    "tannicht/TA-002/ta-002_blueberry_v1_lod0.glb": {
+      "sha": "8442f8c0cd3ce3aee40a46aacb4ed6e085e1a96e",
+      "size": 14648,
+      "sha256": "88322c62805118108194d1c8c654ca1ab01c9d16b6721c1b69f6807b5d0fe0f8",
+      "priority": 0
+    },
+    "tannicht/TA-002/ta-002_blueberry_v1_lod1.glb": {
+      "sha": "a059e7538361c55e469ccc998be51ecc37291c39",
+      "size": 5224,
+      "sha256": "eb1c4f673ef3cb7f2aaae83a6118c8d845c1fb7ff7cbf6f25f0f75a6e467a8bc",
+      "priority": 0
+    },
+    "tannicht/TA-002/ta-002_blueberry_v1_lod2.glb": {
+      "sha": "269877cbcd3b818819e955ebc55388c9770f14b9",
+      "size": 2968,
+      "sha256": "8881f34f709c3c583b47628b18a8b281f3a0500794b13b9e14dbe5f239fd54e3",
+      "priority": 0
+    },
+    "previews/tannicht/TA-002/preview.jpg": {
+      "sha": "e30870eeb032cb8226877f501413ff36a34e4a0a",
+      "size": 17808,
+      "sha256": "40dcebf9c3a8d1a6096853bb5856953bc452d43d497db54485d2e5143505ceb5",
       "priority": 0
     }
   },
