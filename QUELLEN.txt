@@ -187,3 +187,4 @@ HA-063 | Katze und Möwe sitzend | v1 | prozedurale Eigenproduktion | KI-gestüt
 HE-029 | Pilzgruppe | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
 HE-033 | Holzstapel und Hochsitz | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
 HE-034 | Eichhörnchen und Fuchs | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
+ST-003 | geschlossene Felswand-Stücke und Böschungsreliefs | v3 | prozedurale Eigenproduktion mit ChatGPT, NumPy und Blender | ST-002 v2 F/N/R unverändert wiederverwendet | keine Fremdassets, keine allgemeine Lizenz erteilt
