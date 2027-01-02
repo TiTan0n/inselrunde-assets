@@ -200,3 +200,4 @@ TA-003 | Holz-Atlas, Bretter, Schindeln, Balken und Stirnholz | v1 | Prozedurale
 TA-004 | Schwarzwaldhof mit Walmdach, Balkon und Blumen | v1 | Prozedurale KI-gestützte Eigenproduktion (ChatGPT/Codex, Python) | keine Fremdassets; vorhandene Inselrunde-Texturen ggf. wiederverwendet | keine allgemeine Lizenz erteilt
 TA-005 | Offener Holzschuppen mit Brennholzstapel | v1 | Prozedurale KI-gestützte Eigenproduktion (ChatGPT/Codex, Python) | keine Fremdassets; vorhandene Inselrunde-Texturen ggf. wiederverwendet | keine allgemeine Lizenz erteilt
 TA-001 | gezielte Nachbesserung | v2 | prozedurale Eigenproduktion mit ChatGPT/Codex und Python | GE-001 wiederverwendet | keine Fremdassets, keine allgemeine Lizenz erteilt
+RE-002 | gezielte Nachbesserung | v2 | prozedurale Eigenproduktion mit ChatGPT/Codex und Python | RE-001 wiederverwendet | keine Fremdassets, keine allgemeine Lizenz erteilt

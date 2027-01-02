@@ -46027,40 +46027,41 @@
     },
     {
       "id": "RE-002",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "priority": 0,
       "status": "needs-review",
       "type": "model",
       "purpose": "Rebzeile, 4-m-Segment, zwei Varianten",
       "paths": [
-        "rebenland/RE-002/re-002_vine_a_v1_lod0.glb",
-        "rebenland/RE-002/re-002_vine_a_v1_lod1.glb",
-        "rebenland/RE-002/re-002_vine_a_v1_lod2.glb",
-        "rebenland/RE-002/re-002_vine_b_v1_lod0.glb",
-        "rebenland/RE-002/re-002_vine_b_v1_lod1.glb",
-        "rebenland/RE-002/re-002_vine_b_v1_lod2.glb",
-        "previews/rebenland/RE-002/preview.jpg"
+        "rebenland/RE-002/re-002_vine_a_v2_lod0.glb",
+        "rebenland/RE-002/re-002_vine_a_v2_lod1.glb",
+        "rebenland/RE-002/re-002_vine_a_v2_lod2.glb",
+        "rebenland/RE-002/re-002_vine_b_v2_lod0.glb",
+        "rebenland/RE-002/re-002_vine_b_v2_lod1.glb",
+        "rebenland/RE-002/re-002_vine_b_v2_lod2.glb",
+        "rebenland/RE-002/re-002_canopy_v2_f.png",
+        "previews/rebenland/RE-002/preview_v2.jpg"
       ],
-      "preview": "previews/rebenland/RE-002/preview.jpg",
+      "preview": "previews/rebenland/RE-002/preview_v2.jpg",
       "metersPerUnit": 1,
       "dimensionsMeters": [
         [
           4,
-          1.9,
-          0.6
+          1.899999976158142,
+          0.6000000238418579
         ],
         [
           4,
-          1.9,
-          0.6
+          1.899999976158142,
+          0.6000000238418579
         ]
       ],
       "instanced": true,
       "collider": false,
       "lods": [
         {
-          "path": "rebenland/RE-002/re-002_vine_a_v1_lod0.glb",
-          "triangles": 188,
+          "path": "rebenland/RE-002/re-002_vine_a_v2_lod0.glb",
+          "triangles": 252,
           "dimensionsXYZ": [
             4,
             1.899999976158142,
@@ -46074,8 +46075,8 @@
           "level": 0
         },
         {
-          "path": "rebenland/RE-002/re-002_vine_a_v1_lod1.glb",
-          "triangles": 90,
+          "path": "rebenland/RE-002/re-002_vine_a_v2_lod1.glb",
+          "triangles": 108,
           "dimensionsXYZ": [
             4,
             1.899999976158142,
@@ -46089,7 +46090,7 @@
           "level": 1
         },
         {
-          "path": "rebenland/RE-002/re-002_vine_a_v1_lod2.glb",
+          "path": "rebenland/RE-002/re-002_vine_a_v2_lod2.glb",
           "triangles": 24,
           "dimensionsXYZ": [
             4,
@@ -46104,8 +46105,8 @@
           "level": 2
         },
         {
-          "path": "rebenland/RE-002/re-002_vine_b_v1_lod0.glb",
-          "triangles": 188,
+          "path": "rebenland/RE-002/re-002_vine_b_v2_lod0.glb",
+          "triangles": 252,
           "dimensionsXYZ": [
             4,
             1.899999976158142,
@@ -46119,8 +46120,8 @@
           "level": 0
         },
         {
-          "path": "rebenland/RE-002/re-002_vine_b_v1_lod1.glb",
-          "triangles": 90,
+          "path": "rebenland/RE-002/re-002_vine_b_v2_lod1.glb",
+          "triangles": 108,
           "dimensionsXYZ": [
             4,
             1.899999976158142,
@@ -46134,7 +46135,7 @@
           "level": 1
         },
         {
-          "path": "rebenland/RE-002/re-002_vine_b_v1_lod2.glb",
+          "path": "rebenland/RE-002/re-002_vine_b_v2_lod2.glb",
           "triangles": 24,
           "dimensionsXYZ": [
             4,
@@ -46150,8 +46151,19 @@
         }
       ],
       "license": "LicenseRef-Inselrunde-No-General-Grant",
-      "origin": "Prozedurale Eigenproduktion; RE-001",
-      "limitations": "LOD2 stark reduzierte Blattkarten, Wechsel im Spiel ungeprüft"
+      "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
+      "limitations": "Dichte Blattkarten, zusammenhängende Blattbänder; Alpha-Overdraw und LOD-Wechsel im Spiel ungeprüft",
+      "textures": {
+        "rebenland/RE-002/re-002_canopy_v2_f.png": {
+          "resolution": [
+            1024,
+            1024
+          ],
+          "channels": "RGBA",
+          "slot": "map",
+          "colorSpace": "sRGB"
+        }
+      }
     },
     {
       "id": "RE-003",
@@ -54182,6 +54194,54 @@
       "sha": "4ae2325588ba06c82615a4f000add6a6aa9dccfb",
       "size": 59376,
       "sha256": "92dab859283901fd87af125f9bae2125285bf3dd75d6e77834d8813b995f2adc",
+      "priority": 0
+    },
+    "rebenland/RE-002/re-002_vine_a_v2_lod0.glb": {
+      "sha": "c7794e3569195cc29f695d61d69432a4e0b16e2f",
+      "size": 26528,
+      "sha256": "7d0d581d0d0f037970a41c399ffac46fc35b19c14a44fdd73c947eba7e1b6580",
+      "priority": 0
+    },
+    "rebenland/RE-002/re-002_vine_a_v2_lod1.glb": {
+      "sha": "c0220beeaef9371bcbd6d58d113b5e2f75e6c208",
+      "size": 12976,
+      "sha256": "b5667bf31cfd2623d7942d96e557c00ade0fcc6f8f30011bdae261e825d5279f",
+      "priority": 0
+    },
+    "rebenland/RE-002/re-002_vine_a_v2_lod2.glb": {
+      "sha": "d68341ed2bacd34bd288af6b7680c5cb7e97c4fd",
+      "size": 5008,
+      "sha256": "d39064b0e343755411d8910827113359d13ea3e1a0be77c9e26298bea26a5982",
+      "priority": 0
+    },
+    "rebenland/RE-002/re-002_vine_b_v2_lod0.glb": {
+      "sha": "cfeb5fd643082bd20f666a5e3f63a5e2ba87ce22",
+      "size": 26540,
+      "sha256": "6aa919fdb7700ffe5904a09cc00b5ee9c1d312c3fc64a1fc6d0aa64190d19061",
+      "priority": 0
+    },
+    "rebenland/RE-002/re-002_vine_b_v2_lod1.glb": {
+      "sha": "eb9c93f36f65434693d511d3c28bdf091e7e25eb",
+      "size": 12972,
+      "sha256": "bc25c924871ac623584741aacc33e035daf4fc0081a7def9ea2d2843c54c79b1",
+      "priority": 0
+    },
+    "rebenland/RE-002/re-002_vine_b_v2_lod2.glb": {
+      "sha": "b093ef987cfc98d2c114d7c330a889b91f48247d",
+      "size": 5008,
+      "sha256": "6ef6ff371f3d234fa360ee22f615055b9a51da1ed9c398c6d7e4c838e219a282",
+      "priority": 0
+    },
+    "rebenland/RE-002/re-002_canopy_v2_f.png": {
+      "sha": "fd063f8c45d7fc2871433036b0a6a8355bb675c8",
+      "size": 1310617,
+      "sha256": "1ae1987f010d9dc44013487b0864151e01c2e918faf73b32fda10ce7de4500e3",
+      "priority": 0
+    },
+    "previews/rebenland/RE-002/preview_v2.jpg": {
+      "sha": "2d62854c3d84a9d4b01a42a1a7f88090c8ccf3bf",
+      "size": 83508,
+      "sha256": "78fc2c24115c7029cbac0780a5d1eb204f3fa6ea2166e50a910dbb049509a0d4",
       "priority": 0
     }
   },
