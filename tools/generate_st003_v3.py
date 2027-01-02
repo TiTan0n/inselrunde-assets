@@ -25,6 +25,10 @@ def build(part,level):
         envelope=np.minimum(1,np.minimum(u,1-u)*7)*np.minimum(1,np.minimum(v,1-v)*7)
         z=.018+envelope*(z+.05)
     else:
+        bed2=v*(3.25+seed*.29)+u*(.42+.18*seed)+.26*np.sin(u*9+phase)+.17*np.sin(v*10+u*7)
+        ledge=.5+.5*np.tanh(2.2*np.sin(bed2*2*np.pi))
+        blocks=.15*np.sin(u*13+v*5+phase)+.11*np.cos(u*22-v*13+phase)+.09*np.sin(u*31+v*17)
+        z=.57+blocks+.10*ledge*(.45+.55*np.sin(u*14+v*6+phase)**2)-.08*np.exp(-fissure*10)+.026*np.sin(u*61+v*29)
         z*=0.9+0.1*np.cos(v*np.pi)
         # the foot variant leans back, retaining a broad talus base
         if part=='foot': z*=1-.52*v
