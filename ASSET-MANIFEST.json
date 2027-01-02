@@ -46610,6 +46610,134 @@
       "license": "LicenseRef-Inselrunde-No-General-Grant",
       "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
       "limitations": "HA-022 Bruchstein, RE-005 Schiefer; geschlossenes Tor, kein befahrbarer Durchgang; im Spiel ungeprüft"
+    },
+    {
+      "id": "TA-001",
+      "version": "1.0.0",
+      "priority": 0,
+      "status": "needs-review",
+      "type": "model",
+      "purpose": "Weißtanne, 26 m, zwei Varianten",
+      "paths": [
+        "tannicht/TA-001/ta-001_silverfir_a_v1_lod0.glb",
+        "tannicht/TA-001/ta-001_silverfir_a_v1_lod1.glb",
+        "tannicht/TA-001/ta-001_silverfir_a_v1_lod2.glb",
+        "tannicht/TA-001/ta-001_silverfir_b_v1_lod0.glb",
+        "tannicht/TA-001/ta-001_silverfir_b_v1_lod1.glb",
+        "tannicht/TA-001/ta-001_silverfir_b_v1_lod2.glb",
+        "previews/tannicht/TA-001/preview.jpg"
+      ],
+      "preview": "previews/tannicht/TA-001/preview.jpg",
+      "metersPerUnit": 1,
+      "dimensionsMeters": [
+        [
+          9.17650032043457,
+          26,
+          9.61520004272461
+        ],
+        [
+          9.7253999710083,
+          26,
+          10.275199890136719
+        ]
+      ],
+      "instanced": true,
+      "collider": false,
+      "lods": [
+        {
+          "path": "tannicht/TA-001/ta-001_silverfir_a_v1_lod0.glb",
+          "triangles": 2154,
+          "dimensionsXYZ": [
+            9.17650032043457,
+            26,
+            9.61520004272461
+          ],
+          "boundsMin": [
+            -4.355199813842773,
+            0,
+            -4.722899913787842
+          ],
+          "level": 0
+        },
+        {
+          "path": "tannicht/TA-001/ta-001_silverfir_a_v1_lod1.glb",
+          "triangles": 378,
+          "dimensionsXYZ": [
+            9.112199783325195,
+            26,
+            9.184399604797363
+          ],
+          "boundsMin": [
+            -4.736800193786621,
+            0,
+            -4.439199924468994
+          ],
+          "level": 1
+        },
+        {
+          "path": "tannicht/TA-001/ta-001_silverfir_a_v1_lod2.glb",
+          "triangles": 124,
+          "dimensionsXYZ": [
+            6.920199871063232,
+            26,
+            6.764400005340576
+          ],
+          "boundsMin": [
+            -3.647700071334839,
+            0,
+            -3.1164000034332275
+          ],
+          "level": 2
+        },
+        {
+          "path": "tannicht/TA-001/ta-001_silverfir_b_v1_lod0.glb",
+          "triangles": 2154,
+          "dimensionsXYZ": [
+            9.7253999710083,
+            26,
+            10.275199890136719
+          ],
+          "boundsMin": [
+            -5.283100128173828,
+            0,
+            -5.41480016708374
+          ],
+          "level": 0
+        },
+        {
+          "path": "tannicht/TA-001/ta-001_silverfir_b_v1_lod1.glb",
+          "triangles": 378,
+          "dimensionsXYZ": [
+            10.031800270080566,
+            26,
+            10.011099815368652
+          ],
+          "boundsMin": [
+            -5.31879997253418,
+            0,
+            -5.059500217437744
+          ],
+          "level": 1
+        },
+        {
+          "path": "tannicht/TA-001/ta-001_silverfir_b_v1_lod2.glb",
+          "triangles": 124,
+          "dimensionsXYZ": [
+            7.026700019836426,
+            26,
+            6.878600120544434
+          ],
+          "boundsMin": [
+            -3.547800064086914,
+            0,
+            -3.327199935913086
+          ],
+          "level": 2
+        }
+      ],
+      "license": "LicenseRef-Inselrunde-No-General-Grant",
+      "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
+      "limitations": "GE-001 Fichtenzweige als Tannennadel-Näherung; LOD2 aufgerichtete Blattsprays; im Spiel ungeprüft"
     }
   ],
   "files": {
@@ -53494,6 +53622,48 @@
       "sha": "977a33f42c90d49fb881cb736179fa51e94bc4e2",
       "size": 52182,
       "sha256": "b7b721d1b7c30026746ca40773e2ed4b8c73010fef17b8eb7e312a2604f9b45f",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_silverfir_a_v1_lod0.glb": {
+      "sha": "b010b5a857b86c6f90dd7e132826109760408116",
+      "size": 205664,
+      "sha256": "7b2d1d8058e50afa7bd0193eb2e9957896881e171134131904254bee6fa825fd",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_silverfir_a_v1_lod1.glb": {
+      "sha": "78b6e877e7a1643001008a822e69d8a44b73c918",
+      "size": 38696,
+      "sha256": "ea51dc14d53229ab8ff97aa27bbc6da6230df8686c0357e33455193dde8ae908",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_silverfir_a_v1_lod2.glb": {
+      "sha": "23217875120733c781352f7c95fc89bd50c40f3a",
+      "size": 14816,
+      "sha256": "2381b99124f32552ff7958ddb856de9e27e9105adb548c0b38bdbb05130058be",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_silverfir_b_v1_lod0.glb": {
+      "sha": "ca9b538fccfa3030ff773946f01aa194ee2c9741",
+      "size": 205668,
+      "sha256": "c503b8b8d93f939e423bbadda8a590ca89b75c25283881ddc95e19112f5ba5d1",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_silverfir_b_v1_lod1.glb": {
+      "sha": "e97b83c2cf2c66512ff1ce2d5b34a96f452716a3",
+      "size": 38700,
+      "sha256": "9ddc1e516eb02e2feccf752122c98e4ddbdc599f3a3016301fa2c4145f1a322f",
+      "priority": 0
+    },
+    "tannicht/TA-001/ta-001_silverfir_b_v1_lod2.glb": {
+      "sha": "62fde1b91ce73ddddce3091ecc31ff83ceae967c",
+      "size": 14816,
+      "sha256": "0e28edad536cdc7fb9397a33aa753e49431d1029dae74283c36d2197e4e554db",
+      "priority": 0
+    },
+    "previews/tannicht/TA-001/preview.jpg": {
+      "sha": "8aaa334e93a9327e7c8850814a87bd53eaf05133",
+      "size": 54233,
+      "sha256": "1612169246bdbf2052b5dee6a0142cbd47bf6860ffda32a45b417f0ca8e2f4dc",
       "priority": 0
     }
   },
