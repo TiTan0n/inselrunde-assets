@@ -46968,18 +46968,18 @@
     },
     {
       "id": "TA-005",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "priority": 0,
       "status": "needs-review",
       "type": "model",
       "purpose": "Offener Holzschuppen mit Brennholzstapel",
       "paths": [
-        "tannicht/TA-005/ta-005_woodshed_v1_lod0.glb",
-        "tannicht/TA-005/ta-005_woodshed_v1_lod1.glb",
-        "tannicht/TA-005/ta-005_woodshed_v1_lod2.glb",
-        "previews/tannicht/TA-005/preview.jpg"
+        "tannicht/TA-005/ta-005_woodshed_v2_lod0.glb",
+        "tannicht/TA-005/ta-005_woodshed_v2_lod1.glb",
+        "tannicht/TA-005/ta-005_woodshed_v2_lod2.glb",
+        "previews/tannicht/TA-005/preview_v2.jpg"
       ],
-      "preview": "previews/tannicht/TA-005/preview.jpg",
+      "preview": "previews/tannicht/TA-005/preview_v2.jpg",
       "metersPerUnit": 1,
       "dimensionsMeters": [
         [
@@ -46992,8 +46992,8 @@
       "collider": false,
       "lods": [
         {
-          "path": "tannicht/TA-005/ta-005_woodshed_v1_lod0.glb",
-          "triangles": 1196,
+          "path": "tannicht/TA-005/ta-005_woodshed_v2_lod0.glb",
+          "triangles": 1125,
           "dimensionsXYZ": [
             9,
             4,
@@ -47007,8 +47007,8 @@
           "level": 0
         },
         {
-          "path": "tannicht/TA-005/ta-005_woodshed_v1_lod1.glb",
-          "triangles": 192,
+          "path": "tannicht/TA-005/ta-005_woodshed_v2_lod1.glb",
+          "triangles": 297,
           "dimensionsXYZ": [
             9,
             4,
@@ -47022,7 +47022,7 @@
           "level": 1
         },
         {
-          "path": "tannicht/TA-005/ta-005_woodshed_v1_lod2.glb",
+          "path": "tannicht/TA-005/ta-005_woodshed_v2_lod2.glb",
           "triangles": 42,
           "dimensionsXYZ": [
             9,
@@ -47039,7 +47039,7 @@
       ],
       "license": "LicenseRef-Inselrunde-No-General-Grant",
       "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
-      "limitations": "TA-003 Holzatlas, LOD1/2 vereinfachter Holzstapel; offene Rückseiten der verdeckten Scheite; im Spiel ungeprüft"
+      "limitations": "Vereinfachte Dachstruktur; LOD1 reduzierte Stirnflächen; offene Rückseiten verdeckter Scheite, im Spiel ungeprüft"
     }
   ],
   "files": {
@@ -54242,6 +54242,54 @@
       "sha": "2d62854c3d84a9d4b01a42a1a7f88090c8ccf3bf",
       "size": 83508,
       "sha256": "78fc2c24115c7029cbac0780a5d1eb204f3fa6ea2166e50a910dbb049509a0d4",
+      "priority": 0
+    },
+    "tannicht/TA-005/ta-005_woodshed_v2_lod0.glb": {
+      "sha": "eb71e3bdd66a9ce7086912a84cc09bb933a218f0",
+      "size": 103340,
+      "sha256": "aa8f0161038780ecb43b6fcdd9e264cde61a6cb0241b88042659014570ccc23c",
+      "priority": 0
+    },
+    "tannicht/TA-005/ta-005_woodshed_v2_lod1.glb": {
+      "sha": "9c75554ddafccab9b23e9fabe582f76e60ddd56b",
+      "size": 28564,
+      "sha256": "3fcf62d35ac7e3609df52f7019f8eebb9093423499caa1e5a3ac440a300ad670",
+      "priority": 0
+    },
+    "tannicht/TA-005/ta-005_woodshed_v2_lod2.glb": {
+      "sha": "fc4ce83435db43c814a41cad332050122d012dcb",
+      "size": 6092,
+      "sha256": "d03f154d895c05e0610cb6b4fe0e78a108e42a330286c6b1d645a10bb6340612",
+      "priority": 0
+    },
+    "previews/tannicht/TA-005/preview_v2.jpg": {
+      "sha": "ec82cd09d2604f72df550f07f4adef9895458083",
+      "size": 56931,
+      "sha256": "453b70435f226765ada709e45feff243922d490af744572921e9b02b92cde9d1",
+      "priority": 0
+    },
+    "M2-A-REVISIONS.md": {
+      "sha": "4b6d712066bcaed85c6f94a1e01b5cbcb2166def",
+      "size": 1749,
+      "sha256": "f072223bb63e036521304c9e88d9c2d01df8f843e8d2d3a751bd2d1c3807f8f6",
+      "priority": 0
+    },
+    "tools/m2-a/revise.py": {
+      "sha": "fca54f758ef979c21057cbc4b2920c92d10b0e52",
+      "size": 9019,
+      "sha256": "d6f77efa4fa0becade82450299b97ded1297f642cc598307462d4046918a1967",
+      "priority": 0
+    },
+    "tools/m2-a/preview_revise.py": {
+      "sha": "c414b83cf7f95184efbcef00662ba5ee5db3d53a",
+      "size": 2125,
+      "sha256": "5520c5e5b03ef8c39084e67b8e536c2b11f157dd0a9b3acf7ce7dc75c5aeebc5",
+      "priority": 0
+    },
+    "tools/m2-a/validate_revise.py": {
+      "sha": "8669ec3080a8b006addf61c09c549e5eada8ef93",
+      "size": 2515,
+      "sha256": "7ffa3e5b80cca0583dd7b2b0c27201d8647a5d555bfe2905a0937d042ef15644",
       "priority": 0
     }
   },
