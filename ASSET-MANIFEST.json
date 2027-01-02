@@ -46535,6 +46535,81 @@
       "license": "LicenseRef-Inselrunde-No-General-Grant",
       "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
       "limitations": "HA-014 Putz und RE-005 Schiefer; eigenständige Fenstergeometrie statt HA-012; Fenster nicht transparent; im Spiel ungeprüft"
+    },
+    {
+      "id": "RE-007",
+      "version": "1.0.0",
+      "priority": 0,
+      "status": "needs-review",
+      "type": "model",
+      "purpose": "Kelterscheune mit großem Rundbogentor",
+      "paths": [
+        "rebenland/RE-007/re-007_barn_v1_lod0.glb",
+        "rebenland/RE-007/re-007_barn_v1_lod1.glb",
+        "rebenland/RE-007/re-007_barn_v1_lod2.glb",
+        "previews/rebenland/RE-007/preview.jpg"
+      ],
+      "preview": "previews/rebenland/RE-007/preview.jpg",
+      "metersPerUnit": 1,
+      "dimensionsMeters": [
+        [
+          14,
+          8,
+          9
+        ]
+      ],
+      "instanced": false,
+      "collider": false,
+      "lods": [
+        {
+          "path": "rebenland/RE-007/re-007_barn_v1_lod0.glb",
+          "triangles": 614,
+          "dimensionsXYZ": [
+            14,
+            8,
+            9
+          ],
+          "boundsMin": [
+            -7,
+            0,
+            -4.5
+          ],
+          "level": 0
+        },
+        {
+          "path": "rebenland/RE-007/re-007_barn_v1_lod1.glb",
+          "triangles": 128,
+          "dimensionsXYZ": [
+            14,
+            8,
+            9
+          ],
+          "boundsMin": [
+            -7,
+            0,
+            -4.5
+          ],
+          "level": 1
+        },
+        {
+          "path": "rebenland/RE-007/re-007_barn_v1_lod2.glb",
+          "triangles": 56,
+          "dimensionsXYZ": [
+            14,
+            8,
+            9
+          ],
+          "boundsMin": [
+            -7,
+            0,
+            -4.5
+          ],
+          "level": 2
+        }
+      ],
+      "license": "LicenseRef-Inselrunde-No-General-Grant",
+      "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
+      "limitations": "HA-022 Bruchstein, RE-005 Schiefer; geschlossenes Tor, kein befahrbarer Durchgang; im Spiel ungeprüft"
     }
   ],
   "files": {
@@ -53395,6 +53470,30 @@
       "sha": "1ca70007e45e869b7fc0798a56c589bc1254714c",
       "size": 60861,
       "sha256": "2c929e2562b54fa81ec931702d18de0707afbbc15f3deea520b55bf086349cb3",
+      "priority": 0
+    },
+    "rebenland/RE-007/re-007_barn_v1_lod0.glb": {
+      "sha": "f8ea90afb1c09858b8ed2ec05c892ebd361fa889",
+      "size": 60200,
+      "sha256": "78f56efe29787fee1a9675bd11a163d9a9903192ada1c5145e1e6741a5a1badd",
+      "priority": 0
+    },
+    "rebenland/RE-007/re-007_barn_v1_lod1.glb": {
+      "sha": "54afebac6e92a19fad016f3e187ad4d043ecf5ce",
+      "size": 14768,
+      "sha256": "225cd870cc7f0bed454fead88925bf8add066534f6fe573a27ef609bd9b74e6c",
+      "priority": 0
+    },
+    "rebenland/RE-007/re-007_barn_v1_lod2.glb": {
+      "sha": "6485ef58b61471036762457baeb7d5fe44a9fe5f",
+      "size": 8072,
+      "sha256": "ba5bae87248308c48b7ddd6072d3cbab5a52b0130b530cdf5437b1ac39edf13b",
+      "priority": 0
+    },
+    "previews/rebenland/RE-007/preview.jpg": {
+      "sha": "977a33f42c90d49fb881cb736179fa51e94bc4e2",
+      "size": 52182,
+      "sha256": "b7b721d1b7c30026746ca40773e2ed4b8c73010fef17b8eb7e312a2604f9b45f",
       "priority": 0
     }
   },
