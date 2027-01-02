@@ -46152,6 +46152,134 @@
       "license": "LicenseRef-Inselrunde-No-General-Grant",
       "origin": "Prozedurale Eigenproduktion; RE-001",
       "limitations": "LOD2 stark reduzierte Blattkarten, Wechsel im Spiel ungeprüft"
+    },
+    {
+      "id": "RE-003",
+      "version": "1.0.0",
+      "priority": 0,
+      "status": "needs-review",
+      "type": "model",
+      "purpose": "Trockenmauer, 4-m-Segment und Endstück",
+      "paths": [
+        "rebenland/RE-003/re-003_wall_segment_v1_lod0.glb",
+        "rebenland/RE-003/re-003_wall_segment_v1_lod1.glb",
+        "rebenland/RE-003/re-003_wall_segment_v1_lod2.glb",
+        "rebenland/RE-003/re-003_wall_end_v1_lod0.glb",
+        "rebenland/RE-003/re-003_wall_end_v1_lod1.glb",
+        "rebenland/RE-003/re-003_wall_end_v1_lod2.glb",
+        "previews/rebenland/RE-003/preview.jpg"
+      ],
+      "preview": "previews/rebenland/RE-003/preview.jpg",
+      "metersPerUnit": 1,
+      "dimensionsMeters": [
+        [
+          4,
+          1,
+          0.5
+        ],
+        [
+          0.65,
+          1,
+          0.5
+        ]
+      ],
+      "instanced": true,
+      "collider": false,
+      "lods": [
+        {
+          "path": "rebenland/RE-003/re-003_wall_segment_v1_lod0.glb",
+          "triangles": 472,
+          "dimensionsXYZ": [
+            4,
+            1,
+            0.5
+          ],
+          "boundsMin": [
+            -2,
+            0,
+            -0.25
+          ],
+          "level": 0
+        },
+        {
+          "path": "rebenland/RE-003/re-003_wall_segment_v1_lod1.glb",
+          "triangles": 96,
+          "dimensionsXYZ": [
+            4,
+            1,
+            0.5
+          ],
+          "boundsMin": [
+            -2,
+            0,
+            -0.25
+          ],
+          "level": 1
+        },
+        {
+          "path": "rebenland/RE-003/re-003_wall_segment_v1_lod2.glb",
+          "triangles": 24,
+          "dimensionsXYZ": [
+            4,
+            1,
+            0.5
+          ],
+          "boundsMin": [
+            -2,
+            0,
+            -0.25
+          ],
+          "level": 2
+        },
+        {
+          "path": "rebenland/RE-003/re-003_wall_end_v1_lod0.glb",
+          "triangles": 196,
+          "dimensionsXYZ": [
+            0.6499999761581421,
+            1,
+            0.5
+          ],
+          "boundsMin": [
+            -0.32499998807907104,
+            0,
+            -0.25
+          ],
+          "level": 0
+        },
+        {
+          "path": "rebenland/RE-003/re-003_wall_end_v1_lod1.glb",
+          "triangles": 48,
+          "dimensionsXYZ": [
+            0.6499999761581421,
+            1,
+            0.5
+          ],
+          "boundsMin": [
+            -0.32499998807907104,
+            0,
+            -0.25
+          ],
+          "level": 1
+        },
+        {
+          "path": "rebenland/RE-003/re-003_wall_end_v1_lod2.glb",
+          "triangles": 24,
+          "dimensionsXYZ": [
+            0.6499999761581421,
+            1,
+            0.5
+          ],
+          "boundsMin": [
+            -0.32499998807907104,
+            0,
+            -0.25
+          ],
+          "level": 2
+        }
+      ],
+      "license": "LicenseRef-Inselrunde-No-General-Grant",
+      "origin": "Prozedurale Eigenproduktion; bestehende Texturen wiederverwendet",
+      "limitations": "Bestehende HA-022-Kalksteintextur; Geometrie in LOD2 sehr vereinfacht; nicht im Spiel geprüft"
     }
   ],
   "files": {
@@ -52880,6 +53008,48 @@
       "sha": "35934169d75487141cb60079f0c79c953346d508",
       "size": 61139,
       "sha256": "7d4e65e45393bf00212ee9be61ae17e52e70d2e88dd2dd4e66da116da7682eb6",
+      "priority": 0
+    },
+    "rebenland/RE-003/re-003_wall_segment_v1_lod0.glb": {
+      "sha": "34b693fab8a71942e7b7190d02f413aa99887154",
+      "size": 46148,
+      "sha256": "086b7c38fa5017b5983824e8dad588292249abb59e2f9696a3aceade40e923c8",
+      "priority": 0
+    },
+    "rebenland/RE-003/re-003_wall_segment_v1_lod1.glb": {
+      "sha": "10221076e5d6abf06873fc522d4669f4828b63f5",
+      "size": 10792,
+      "sha256": "e559acb8570b3d632b8de51a436fe9c964fddc2a8a1bb7acce9758c0935e64d1",
+      "priority": 0
+    },
+    "rebenland/RE-003/re-003_wall_segment_v1_lod2.glb": {
+      "sha": "55392c8ae6814b42675740394bda4948b6e73b51",
+      "size": 4016,
+      "sha256": "5a640d7e457667eb6c94ea3366b00dc69c7ee56a9ea306e39408a0a7b81b2143",
+      "priority": 0
+    },
+    "rebenland/RE-003/re-003_wall_end_v1_lod0.glb": {
+      "sha": "ab7654a58836978c2111e9de047bec3a39899309",
+      "size": 20232,
+      "sha256": "26d2d9c7bd0a395945c9a42324ccd6a22a539d12ec2f0b08dde72f658197f075",
+      "priority": 0
+    },
+    "rebenland/RE-003/re-003_wall_end_v1_lod1.glb": {
+      "sha": "0cbf59b56693f1c8d162bac30b0986fad0f27d65",
+      "size": 6308,
+      "sha256": "1df6cd808a1fed3c342615d0397f463edee264b6305b015acc30db37865ddcaa",
+      "priority": 0
+    },
+    "rebenland/RE-003/re-003_wall_end_v1_lod2.glb": {
+      "sha": "3521c470c346f40f9c43d14b163459aa845165f7",
+      "size": 4048,
+      "sha256": "acf966944e2f8bed9c9352424a8ef7c25315f3c8737b5675c5690810245c160e",
+      "priority": 0
+    },
+    "previews/rebenland/RE-003/preview.jpg": {
+      "sha": "0e49984f86836a516720fa94a90e9879e2e96f80",
+      "size": 49779,
+      "sha256": "2e8bdaeb74940af58bb39c9fc17e07f154746c177d7475d9832cd1fba67a974d",
       "priority": 0
     }
   },

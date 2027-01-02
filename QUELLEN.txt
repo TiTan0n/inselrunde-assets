@@ -189,3 +189,4 @@ HE-033 | Holzstapel und Hochsitz | v1 | prozedurale Eigenproduktion | KI-gestüt
 HE-034 | Eichhörnchen und Fuchs | v1 | prozedurale Eigenproduktion | KI-gestützt mit Claude, Python und Blender | keine Fremdassets, keine allgemeine Lizenz erteilt
 RE-001 | Weinlaub-Atlas, vier Karten | v1 | Prozedurale KI-gestützte Eigenproduktion (ChatGPT/Codex, Python) | keine Fremdassets; vorhandene Inselrunde-Texturen ggf. wiederverwendet | keine allgemeine Lizenz erteilt
 RE-002 | Rebzeile, 4-m-Segment, zwei Varianten | v1 | Prozedurale KI-gestützte Eigenproduktion (ChatGPT/Codex, Python) | keine Fremdassets; vorhandene Inselrunde-Texturen ggf. wiederverwendet | keine allgemeine Lizenz erteilt
+RE-003 | Trockenmauer, 4-m-Segment und Endstück | v1 | Prozedurale KI-gestützte Eigenproduktion (ChatGPT/Codex, Python) | keine Fremdassets; vorhandene Inselrunde-Texturen ggf. wiederverwendet | keine allgemeine Lizenz erteilt
